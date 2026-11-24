@@ -1,5 +1,5 @@
 {
-  "paivitetty": "päivitetty 20.11.2026 klo 15.36",
+  "paivitetty": "päivitetty 24.11.2026 klo 17.25",
   "elokuvat": [
     {
       "title": "Ramayana: Rise of a Legend",
@@ -26,7 +26,7 @@
       "runtime": "135 min",
       "imdb_id": "tt0259534",
       "imdb_rating": "9.1",
-      "imdb_votes": "18683"
+      "imdb_votes": "18738"
     },
     {
       "title": "You Can See Everything",
@@ -36,19 +36,9 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F1865b606-bbea-4a1a-b5e2-a485eb94da0d.3a4a0ccb4444102edb3d2df97a19eae2e4d316d1717595bf2c8e3373639c617a.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kino Tapiola",
-          "url": "https://kinotapiola.fi/",
-          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
-        {
           "nimi": "Kino Myyri",
           "url": "",
           "html": "Kino Myyri"
-        },
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         },
         {
           "nimi": "Gilda",
@@ -56,14 +46,19 @@
           "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        },
+        {
           "nimi": "RIVIERA Punavuori",
           "url": "https://rivierakallio.fi/",
           "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
         },
         {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         },
         {
           "nimi": "RIVIERA Kallio",
@@ -71,19 +66,14 @@
           "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
         },
         {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
         },
         {
-          "nimi": "Korjaamo Kino",
-          "url": "https://korjaamo.fi/kino/",
-          "html": "<a href=\"https://korjaamo.fi/kino/\" target=\"_blank\">Korjaamo Kino</a>"
-        },
-        {
-          "nimi": "Cinema Sheryl",
-          "url": "",
-          "html": "Cinema Sheryl"
+          "nimi": "Kino Tapiola",
+          "url": "https://kinotapiola.fi/",
+          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
         },
         {
           "nimi": "Tennispalatsi Helsinki",
@@ -91,14 +81,14 @@
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         },
         {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
           "nimi": "BioRex Redi",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
-        },
-        {
-          "nimi": "Riviera Kallio",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Kallio</a>"
         },
         {
           "nimi": "BioRex Tripla",
@@ -106,19 +96,9 @@
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
         },
         {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
           "nimi": "Kinopalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Maxim Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/maxim",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
         },
         {
           "nimi": "Riviera Punavuori",
@@ -126,9 +106,19 @@
           "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
         },
         {
-          "nimi": "Kino Töölö",
-          "url": "https://kinotoolo.fi/",
-          "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
+          "nimi": "Riviera Kallio",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Kallio</a>"
+        },
+        {
+          "nimi": "Maxim Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/maxim",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
+        },
+        {
+          "nimi": "Bio Rex Lasipalatsi",
+          "url": "https://biorex.fi/",
+          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
         }
       ],
       "year": "2026",
@@ -137,7 +127,7 @@
       "runtime": "175 min",
       "imdb_id": "tt45368240",
       "imdb_rating": "9.0",
-      "imdb_votes": "37588"
+      "imdb_votes": "43846"
     },
     {
       "title": "Kuzma: Fearlessly Cheerful",
@@ -159,7 +149,7 @@
       "runtime": "133 min",
       "imdb_id": "tt43338336",
       "imdb_rating": "8.7",
-      "imdb_votes": "329"
+      "imdb_votes": "334"
     },
     {
       "title": "George Michael: The Faith Tour",
@@ -180,7 +170,7 @@
       "runtime": "113 min",
       "imdb_id": "tt40564737",
       "imdb_rating": "8.6",
-      "imdb_votes": "457"
+      "imdb_votes": "488"
     },
     {
       "title": "Wildwood - Sysimetsä",
@@ -190,14 +180,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fd1e5630b-7bfe-48ee-8c3e-dd67ab0d9c8e.bba413320662af8a063a950e4d9c5bc1c3941d5f714cad76683b77b3a41aa646.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
           "nimi": "Kinopalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         },
         {
           "nimi": "BioRex Redi",
@@ -218,54 +208,11 @@
       "original_title": "Wildwood - Sysimetsä",
       "year": "2026",
       "plot": "",
-      "genre": "Animaatio, Seikkailu, Draama, Fantasia",
+      "genre": "Animaatio, Seikkailu, Fantasia",
       "runtime": "132 min",
       "imdb_id": "tt2056785",
       "imdb_rating": "8.6",
-      "imdb_votes": "31977"
-    },
-    {
-      "title": "Wildwood – Sysimetsä",
-      "search_title": "Wildwood – Sysimetsä",
-      "url": "https://www.kinot.fi/elokuva/wildwood-sysimetsa",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Cinema Sheryl",
-          "url": "",
-          "html": "Cinema Sheryl"
-        }
-      ],
-      "year": "2026",
-      "plot": "",
-      "genre": "Animaatio, Seikkailu, Draama, Fantasia",
-      "runtime": "132 min",
-      "imdb_id": "tt2056785",
-      "imdb_rating": "8.6",
-      "imdb_votes": "31977"
-    },
-    {
-      "title": "Teatteri: The Audience",
-      "search_title": "Teatteri: The Audience",
-      "url": "https://kinoon.fi/esitysajat/teatteri-the-audience?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fecdec9a6-3db0-4525-b0e3-75a5c3ce2d35.9f38955442f1e26faa3bd06df502bb219b98a92b76c2e2eea3d0f81f3b63c71c.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Maxim Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/maxim",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
-        }
-      ],
-      "original_title": "National Theatre Live: The Audience",
-      "year": "2013",
-      "plot": "",
-      "genre": "Draama, Historia",
-      "runtime": "142 min",
-      "imdb_id": "tt3154822",
-      "imdb_rating": "8.5",
-      "imdb_votes": "690"
+      "imdb_votes": "33657"
     },
     {
       "title": "Naza",
@@ -286,7 +233,7 @@
       "runtime": "77 min",
       "imdb_id": "tt44766123",
       "imdb_rating": "8.4",
-      "imdb_votes": "7767"
+      "imdb_votes": "7979"
     },
     {
       "title": "The Odyssey",
@@ -312,7 +259,7 @@
       "runtime": "173 min",
       "imdb_id": "tt33764258",
       "imdb_rating": "8.4",
-      "imdb_votes": "579974"
+      "imdb_votes": "591850"
     },
     {
       "title": "Dyyni: Osa Kaksi",
@@ -334,7 +281,7 @@
       "runtime": "167 min",
       "imdb_id": "tt15239678",
       "imdb_rating": "8.4",
-      "imdb_votes": "807808"
+      "imdb_votes": "808748"
     },
     {
       "title": "La bola negra",
@@ -344,9 +291,9 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F9b96ec19-f68b-4357-91da-131eb55b919b.90ba8db5c532871c93b5a8a20995e0f0e7178f7185c70f2b619055b7ab9f8c21.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
           "nimi": "Kino Engel",
@@ -354,14 +301,9 @@
           "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         },
         {
-          "nimi": "Kino Kulttuurimylly",
-          "url": "",
-          "html": "Kino Kulttuurimylly"
-        },
-        {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+          "nimi": "Korjaamo Kino",
+          "url": "https://korjaamo.fi/kino/",
+          "html": "<a href=\"https://korjaamo.fi/kino/\" target=\"_blank\">Korjaamo Kino</a>"
         },
         {
           "nimi": "Tennispalatsi Helsinki",
@@ -369,9 +311,9 @@
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         },
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
         },
         {
           "nimi": "BioRex Tripla",
@@ -379,19 +321,14 @@
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
         },
         {
-          "nimi": "BioRex Redi",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
-        },
-        {
           "nimi": "Maxim Helsinki",
           "url": "https://www.finnkino.fi/teatterit/maxim",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
         },
         {
-          "nimi": "Bio Rex Lasipalatsi",
-          "url": "https://biorex.fi/",
-          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         },
         {
           "nimi": "Riviera Punavuori",
@@ -407,6 +344,26 @@
           "nimi": "Riviera Kallio",
           "url": "https://rivierakallio.fi/",
           "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Kallio</a>"
+        },
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        },
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
+          "nimi": "Bio Rex Lasipalatsi",
+          "url": "https://biorex.fi/",
+          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
+        },
+        {
+          "nimi": "Kino Kulttuurimylly",
+          "url": "",
+          "html": "Kino Kulttuurimylly"
         }
       ],
       "year": "2026",
@@ -415,7 +372,153 @@
       "runtime": "159 min",
       "imdb_id": "tt35511966",
       "imdb_rating": "8.2",
-      "imdb_votes": "15168"
+      "imdb_votes": "16167"
+    },
+    {
+      "title": "Lyhyt elokuva rakkaudesta",
+      "search_title": "Lyhyt elokuva rakkaudesta",
+      "url": "https://kinoon.fi/esitysajat/lyhyt-elokuva-rakkaudesta?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F95a216dc-7dfe-4ce9-8bbc-40adcf3307dc.e33e27ce443e9342910d36f96fb7f0e6491b45039314964c7233e50f2da7d5bc.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        }
+      ],
+      "original_title": "A Short Film About Love",
+      "year": "1988",
+      "plot": "Viaton neitsyt vakoilee naapuriaan, rakastuu häneen ja siksi alkaa keksiä keinoja, joilla saisi järjestettyä tapaamisen. Pidennetty versio Kymmenen käskyä -sarjan kuudennesta osasta.",
+      "genre": "Draama, Romanssi",
+      "runtime": "87 min",
+      "imdb_id": "tt0095467",
+      "imdb_rating": "8.1",
+      "imdb_votes": "28915"
+    },
+    {
+      "title": "Wild Horse Nine",
+      "search_title": "Wild Horse Nine",
+      "url": "https://kinoon.fi/esitysajat/wild-horse-nine?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Ff43e84fe-992c-47f3-947c-2fd4803ce029.7fa689c24f5384a98dc390ee3fd39f692fc340fa43037cb367857cd04a18cf8d.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        },
+        {
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Maxim Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/maxim",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
+        },
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
+          "nimi": "Bio Rex Lasipalatsi",
+          "url": "https://biorex.fi/",
+          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
+        },
+        {
+          "nimi": "Riviera Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Komedia, Rikos, Trilleri",
+      "runtime": "117 min",
+      "imdb_id": "tt15799564",
+      "imdb_rating": "8.1",
+      "imdb_votes": "26593"
+    },
+    {
+      "title": "Platoon",
+      "search_title": "Platoon",
+      "url": "https://kinoon.fi/esitysajat/platoon?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F6e8bc692-713f-40b9-acfc-1720f9ad5b3a.f02a1673c340d68d7aa0885f314a5fe03b628e173763f8197f999c7f81c63b13.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Maxim Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/maxim",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        }
+      ],
+      "year": "1986",
+      "plot": "Chris Taylor on nuori, naiivi amerikkalainen, joka pian Vietnamiin saavuttuaan joutuu huomaamaan, että hänen on Viet Congin lisäksi taisteltava kalvavaa pelkoa, fyysistä uupumusta ja sisällään kasvavaa vihaa vastaan. Hänen päälliköidensä rajat alkavat hämärtyä heidän keskinäisen kamppailunsa ja vallitsevan sodan välillä. Ristiriidan, kaaoksen ja vihan tunteet tunkeutuvat Tayloriin tukahduttaen hänen todellisuudentajunsa ja puuduttaen hänen tunteensa ihmisen kalleinta omaisuutta - elämää - kohtaan.",
+      "genre": "Draama, Sota, Toiminta",
+      "runtime": "120 min",
+      "imdb_id": "tt0091763",
+      "imdb_rating": "8.0",
+      "imdb_votes": "479879"
+    },
+    {
+      "title": "Muistojeni kahvila",
+      "search_title": "Muistojeni kahvila",
+      "url": "https://kinoon.fi/esitysajat/muistojeni-kahvila?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F78985b43-2269-4afb-94dd-e47e8ab8b70c.717b2cd69af1eff7691949e6ad89874ac5838980274282622f388bd34cf0c4ac.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Maxim Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/maxim",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
+        }
+      ],
+      "original_title": "Le Cafe De Mes Souvenirs",
+      "year": "2021",
+      "plot": "",
+      "genre": "Musiikki, Romanssi",
+      "runtime": "105 min",
+      "imdb_id": "tt10616476",
+      "imdb_rating": "8.0",
+      "imdb_votes": "13"
     },
     {
       "title": "Hadoota",
@@ -440,154 +543,8 @@
       "genre": "Rikos, Komedia, Draama",
       "runtime": "120 min",
       "imdb_id": "tt43638234",
-      "imdb_rating": "8.1",
-      "imdb_votes": "623"
-    },
-    {
-      "title": "Lyhyt elokuva rakkaudesta",
-      "search_title": "Lyhyt elokuva rakkaudesta",
-      "url": "https://kinoon.fi/esitysajat/lyhyt-elokuva-rakkaudesta?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F95a216dc-7dfe-4ce9-8bbc-40adcf3307dc.e33e27ce443e9342910d36f96fb7f0e6491b45039314964c7233e50f2da7d5bc.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        }
-      ],
-      "original_title": "A Short Film About Love",
-      "year": "1988",
-      "plot": "Viaton neitsyt vakoilee naapuriaan, rakastuu häneen ja siksi alkaa keksiä keinoja, joilla saisi järjestettyä tapaamisen. Pidennetty versio Kymmenen käskyä -sarjan kuudennesta osasta.",
-      "genre": "Draama, Romanssi",
-      "runtime": "87 min",
-      "imdb_id": "tt0095467",
-      "imdb_rating": "8.1",
-      "imdb_votes": "28913"
-    },
-    {
-      "title": "Wild Horse Nine",
-      "search_title": "Wild Horse Nine",
-      "url": "https://kinoon.fi/esitysajat/wild-horse-nine?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Ff43e84fe-992c-47f3-947c-2fd4803ce029.7fa689c24f5384a98dc390ee3fd39f692fc340fa43037cb367857cd04a18cf8d.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
-        },
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        },
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://kinotapiola.fi/",
-          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
-        {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
-          "nimi": "Kino Helios",
-          "url": "",
-          "html": "Kino Helios"
-        },
-        {
-          "nimi": "Maxim Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/maxim",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
-        },
-        {
-          "nimi": "BioRex Redi",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
-        },
-        {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "BioRex Tripla",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
-        },
-        {
-          "nimi": "Bio Rex Lasipalatsi",
-          "url": "https://biorex.fi/",
-          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
-        },
-        {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "",
-      "genre": "Komedia, Rikos, Trilleri",
-      "runtime": "117 min",
-      "imdb_id": "tt15799564",
-      "imdb_rating": "8.1",
-      "imdb_votes": "22940"
-    },
-    {
-      "title": "Urpo ja Turpo johtolangan jäljillä",
-      "search_title": "Urpo ja Turpo johtolangan jäljillä",
-      "url": "https://kinoon.fi/esitysajat/urpo-ja-turpo-johtolangan-jaljilla?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8630b33c-9aab-4782-8f2d-46ccf1d76419.66b3555e287566d0b9c2b8eb0eb9d991948305d0e1f7a4c6fc994ac028be6fc4.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        }
-      ],
-      "year": "2018",
-      "plot": "",
-      "genre": "Animaatio, Perhe",
-      "runtime": "53 min",
-      "imdb_id": "tt9064708",
       "imdb_rating": "8.0",
-      "imdb_votes": "12"
-    },
-    {
-      "title": "BTS WORLD TOUR ’ARIRANG’ IN KAOHSIUNG & JAKARTA: LIVE VIEWING",
-      "search_title": "BTS WORLD TOUR ’ARIRANG’ IN KAOHSIUNG & JAKARTA: LIVE VIEWING",
-      "url": "https://kinoon.fi/esitysajat/bts-world-tour-arirang-in-kaohsiung-and-jakarta-live-viewing?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fe3f5c57b-bccd-43ff-a5a1-cf5e56aa2062.7b4b588acc876dab64b46fdf6e64fddbcae68806f672edb832a27364e99a1d49.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "BioRex Tripla",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
-        },
-        {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        }
-      ],
-      "original_title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
-      "year": "2026",
-      "plot": "",
-      "genre": "Musiikki",
-      "runtime": null,
-      "imdb_id": "tt48391060",
-      "imdb_rating": "8.0",
-      "imdb_votes": "54"
+      "imdb_votes": "933"
     },
     {
       "title": "Dyyni: Osa Yksi",
@@ -609,38 +566,29 @@
       "runtime": "155 min",
       "imdb_id": "tt1160419",
       "imdb_rating": "8.0",
-      "imdb_votes": "1104101"
+      "imdb_votes": "1105084"
     },
     {
-      "title": "Godzilla Minus Zero",
-      "search_title": "Godzilla Minus Zero",
-      "url": "https://kinoon.fi/esitysajat/godzilla-minus-zero?scope=helsinki",
+      "title": "Yö",
+      "search_title": "Yö",
+      "url": "https://kinoon.fi/esitysajat/yo?scope=helsinki",
       "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fd9900dca-c9ee-4dac-8e2d-bb908dfc754c.2f46a731c1e68dd6007c74ce9d4afe1e463e3e5d5b3c84f486f569c9f34e5a5f.webp&w=2560&q=75",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fb0cbe486-0ddd-4d87-a256-6c559450a511.10cb1e204917e296a9ba8f36e474829ec154a017f17c46e89ce948194707e370.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+          "nimi": "Kino Regina",
+          "url": "https://kinoregina.fi/",
+          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
         }
       ],
-      "year": "2026",
+      "original_title": "La Notte",
+      "year": "1961",
       "plot": "",
-      "genre": "Science fiction, Kauhu, Toiminta",
-      "runtime": "135 min",
-      "imdb_id": "tt34384661",
+      "genre": "Draama, Romanssi",
+      "runtime": "122 min",
+      "imdb_id": "tt0054130",
       "imdb_rating": "7.9",
-      "imdb_votes": "29683"
+      "imdb_votes": "27175"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -661,7 +609,59 @@
       "runtime": "145 min",
       "imdb_id": "tt22084616",
       "imdb_rating": "7.9",
-      "imdb_votes": "390560"
+      "imdb_votes": "393764"
+    },
+    {
+      "title": "Godzilla Minus Zero",
+      "search_title": "Godzilla Minus Zero",
+      "url": "https://kinoon.fi/esitysajat/godzilla-minus-zero?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fd9900dca-c9ee-4dac-8e2d-bb908dfc754c.2f46a731c1e68dd6007c74ce9d4afe1e463e3e5d5b3c84f486f569c9f34e5a5f.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Science fiction, Kauhu, Toiminta",
+      "runtime": "135 min",
+      "imdb_id": "tt34384661",
+      "imdb_rating": "7.8",
+      "imdb_votes": "32117"
+    },
+    {
+      "title": "The Devils",
+      "search_title": "The Devils",
+      "url": "https://kinoon.fi/esitysajat/the-devils?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F92a01f48-8697-4b16-b72b-8ce7dc78503a.26bc782249ad20b6e75fd7715b8887d75a2febd80007876c6bdf77888f8f4ed9.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        }
+      ],
+      "year": "1971",
+      "plot": "",
+      "genre": "Draama, Historia, Kauhu",
+      "runtime": "112 min",
+      "imdb_id": "tt0066993",
+      "imdb_rating": "7.8",
+      "imdb_votes": "27309"
     },
     {
       "title": "The Secret Reading Club of Kabul",
@@ -703,7 +703,7 @@
       "runtime": "109 min",
       "imdb_id": "tt37287335",
       "imdb_rating": "7.8",
-      "imdb_votes": "436230"
+      "imdb_votes": "439970"
     },
     {
       "title": "Komisario Palmun erehdys",
@@ -725,7 +725,50 @@
       "runtime": "109 min",
       "imdb_id": "tt0054001",
       "imdb_rating": "7.7",
-      "imdb_votes": "2347"
+      "imdb_votes": "2349"
+    },
+    {
+      "title": "Famine-33",
+      "search_title": "Famine-33",
+      "url": "https://kinoon.fi/esitysajat/famine-33?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8ef2b2f6-bc23-4599-9368-5737864948b2.9435ee22b6a911e2256ea667f4a4b43ed54600ccc07bb6034763f8fc21932edb.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        }
+      ],
+      "year": "1991",
+      "plot": "",
+      "genre": "Draama, Historia",
+      "runtime": "92 min",
+      "imdb_id": "tt0104228",
+      "imdb_rating": "7.5",
+      "imdb_votes": "495"
+    },
+    {
+      "title": "Kuolemaantuomittu",
+      "search_title": "Kuolemaantuomittu",
+      "url": "https://kinoon.fi/esitysajat/kuolemaantuomittu?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8a559d1d-ed8e-4123-8361-e26e428ae844.c4b13369cb52c68a3c4e437dc8384140bc6b3415daa5748bb2ec905205d5df63.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Regina",
+          "url": "https://kinoregina.fi/",
+          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
+        }
+      ],
+      "original_title": "Dead Man Walking",
+      "year": "1995",
+      "plot": "",
+      "genre": "Draama",
+      "runtime": "122 min",
+      "imdb_id": "tt0112818",
+      "imdb_rating": "7.5",
+      "imdb_votes": "110249"
     },
     {
       "title": "Nälkäpeli: Elonkorjuun sarastus",
@@ -738,11 +781,6 @@
           "nimi": "Gilda",
           "url": "https://www.kinogilda.fi/",
           "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
-        },
-        {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
         },
         {
           "nimi": "Tennispalatsi Helsinki",
@@ -781,94 +819,8 @@
       "genre": "Science fiction, Toiminta, Seikkailu",
       "runtime": "159 min",
       "imdb_id": "tt32558705",
-      "imdb_rating": "7.7",
-      "imdb_votes": "3518"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "search_title": "The Hunger Games: Sunrise on the Reaping",
-      "url": "https://www.kinot.fi/elokuva/the-hunger-games-sunrise-on-the-reaping",
-      "source": "Kinot.fi",
-      "poster_url": null,
-      "esityspaikat": [
-        {
-          "nimi": "Cinema Sheryl",
-          "url": "",
-          "html": "Cinema Sheryl"
-        }
-      ],
-      "year": "2026",
-      "plot": "Nälkäpeli: Elonkorjuun sarastus sijoittuu tapahtumiin 24 vuotta ennen kuin Katniss Everdeen ilmoittautui vapaaehtoiseksi tribuutiksi, jolloin hänen tuleva ohjaajansa Haymitch Abernathy joutuu osallistumaan Nälkäpeliin. Juhlavuoden kunniaksi peliin valitaan kaksinkertainen määrä tribuutteja ja 50. Nälkäpeli voi alkaa.",
-      "genre": "Science fiction, Toiminta, Seikkailu",
-      "runtime": "159 min",
-      "imdb_id": "tt32558705",
-      "imdb_rating": "7.7",
-      "imdb_votes": "3518"
-    },
-    {
-      "title": "Milanon ihme",
-      "search_title": "Milanon ihme",
-      "url": "https://kinoon.fi/esitysajat/milanon-ihme?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8568ba11-e238-4d2b-adbd-df02d703218e.7ee216ec65d256b05ddf59543a5c074bc31af73e1b4ae4939ae7562bf58c8ed7.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Regina",
-          "url": "https://kinoregina.fi/",
-          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
-        }
-      ],
-      "original_title": "Miracle in Milan",
-      "year": "1951",
-      "plot": "(Miracolo a Milano/Italia 1951) Valloittavan chaplinilainen ja taianomainen fantasiakomedia milanolaisen hökkelikylän köyhien asukkaiden kamppailusta rikkaan rakennuttajan häätöyrityksiä vastaan.",
-      "genre": "Komedia, Fantasia, Draama",
-      "runtime": "97 min",
-      "imdb_id": "tt0043809",
-      "imdb_rating": "7.6",
-      "imdb_votes": "9592"
-    },
-    {
-      "title": "Kuolemaantuomittu",
-      "search_title": "Kuolemaantuomittu",
-      "url": "https://kinoon.fi/esitysajat/kuolemaantuomittu?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8a559d1d-ed8e-4123-8361-e26e428ae844.c4b13369cb52c68a3c4e437dc8384140bc6b3415daa5748bb2ec905205d5df63.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Regina",
-          "url": "https://kinoregina.fi/",
-          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
-        }
-      ],
-      "original_title": "Dead Man Walking",
-      "year": "1995",
-      "plot": "",
-      "genre": "Draama",
-      "runtime": "122 min",
-      "imdb_id": "tt0112818",
       "imdb_rating": "7.5",
-      "imdb_votes": "110225"
-    },
-    {
-      "title": "The Decline of Western Civilization",
-      "search_title": "The Decline of Western Civilization",
-      "url": "https://kinoon.fi/esitysajat/the-decline-of-western-civilization?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F5f733dbf-c7bb-4aea-b8f1-93c3ab1f1b12.cff2947c6536876b27c662486d7f941e035cb53455edc4db017903cb60c82345.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Regina",
-          "url": "https://kinoregina.fi/",
-          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
-        }
-      ],
-      "year": "1981",
-      "plot": "",
-      "genre": "Dokumentti, Musiikki",
-      "runtime": "100 min",
-      "imdb_id": "tt0082252",
-      "imdb_rating": "7.5",
-      "imdb_votes": "5874"
+      "imdb_votes": "25680"
     },
     {
       "title": "Clayface",
@@ -894,7 +846,7 @@
       "runtime": "109 min",
       "imdb_id": "tt34890576",
       "imdb_rating": "7.5",
-      "imdb_votes": "54533"
+      "imdb_votes": "55656"
     },
     {
       "title": "Digger",
@@ -904,14 +856,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F837321d5-6a13-4604-9857-37ad64740808.86317a6b74da69b10cb2134b53252dfbfec6aecf44f013249508d84c089f059b.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
       "year": "2026",
@@ -920,28 +872,28 @@
       "runtime": "129 min",
       "imdb_id": "tt31450459",
       "imdb_rating": "7.5",
-      "imdb_votes": "48426"
+      "imdb_votes": "48759"
     },
     {
-      "title": "Rental Family",
-      "search_title": "Rental Family",
-      "url": "https://kinoon.fi/esitysajat/rental-family?scope=helsinki",
+      "title": "Dua",
+      "search_title": "Dua",
+      "url": "https://kinoon.fi/esitysajat/dua?scope=helsinki",
       "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F745b129e-2e4e-446a-baea-64d9af4bd8ac.654b6eb50de4d8650865d3e7a32dc7ce5d7f74b795e1bfc2f35783d9a08c0b06.webp&w=2560&q=75",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fe0de6a08-2f8c-43c9-bea8-45534dbee45d.5e8c4499e005455aa08189be2b963e744a46fc05c89181c1d3424b30afb16748.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Riviera Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
         }
       ],
-      "year": "2025",
-      "plot": "Tokiossa asuva yksinäinen, huonosti toimeentuleva amerikkalainen näyttelijä ryhtyy työskentelemään japanilaiselle \"vuokraperhe\"-yhtiölle ja näyttelemään erilaisia sijaisrooleja muiden ihmisten elämässä. Matkan varrella hän löytää odottamattomia iloja luodun perheensä sisältä.",
-      "genre": "Komedia, Draama",
-      "runtime": "110 min",
-      "imdb_id": "tt14142060",
-      "imdb_rating": "7.5",
-      "imdb_votes": "69779"
+      "year": "2026",
+      "plot": "",
+      "genre": "Draama",
+      "runtime": "101 min",
+      "imdb_id": "tt38765198",
+      "imdb_rating": "7.4",
+      "imdb_votes": "322"
     },
     {
       "title": "Bram Stoker's Dracula",
@@ -962,7 +914,7 @@
       "runtime": "128 min",
       "imdb_id": "tt0103874",
       "imdb_rating": "7.4",
-      "imdb_votes": "273775"
+      "imdb_votes": "273880"
     },
     {
       "title": "Wicker - Intohimosta punottu",
@@ -972,19 +924,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F5636f445-f251-4c10-b585-db5d4dda422f.a20acc1f5a6845e9593397be13abf331ba75a5507543df8a6008afb73b62702c.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         },
         {
-          "nimi": "BioRex Tripla",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
-        },
-        {
-          "nimi": "Maxim Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/maxim",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
           "nimi": "BioRex Redi",
@@ -992,14 +939,14 @@
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
         },
         {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
         },
         {
-          "nimi": "Riviera Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         },
         {
           "nimi": "Kinopalatsi Helsinki",
@@ -1007,14 +954,9 @@
           "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         },
         {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        },
-        {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+          "nimi": "Maxim Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/maxim",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
         },
         {
           "nimi": "Kino Helios",
@@ -1030,6 +972,11 @@
           "nimi": "Riviera Kallio",
           "url": "https://rivierakallio.fi/",
           "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Kallio</a>"
+        },
+        {
+          "nimi": "Riviera Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
         }
       ],
       "original_title": "Wicker - Intohimosta punottu",
@@ -1039,7 +986,7 @@
       "runtime": "105 min",
       "imdb_id": "tt29611136",
       "imdb_rating": "7.4",
-      "imdb_votes": "9064"
+      "imdb_votes": "9601"
     },
     {
       "title": "Unohdettu saari",
@@ -1049,6 +996,11 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F417eb380-0b87-499b-93b4-f6a6ff007fb1.4999afd87887a2edfbbc163fd3d34f9be58772b8bd2c207847af522a06396ef1.webp&w=2560&q=75",
       "esityspaikat": [
         {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
           "nimi": "Finnkino Itis",
           "url": "https://www.finnkino.fi/teatterit/itis",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
@@ -1057,11 +1009,6 @@
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
       "original_title": "Forgotten Island",
@@ -1071,7 +1018,7 @@
       "runtime": "109 min",
       "imdb_id": "tt36583977",
       "imdb_rating": "7.4",
-      "imdb_votes": "12247"
+      "imdb_votes": "12635"
     },
     {
       "title": "Resident Evil",
@@ -1081,14 +1028,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F9c83febe-b63c-4551-bb71-769c2235719e.4dc49941ee299a1b520d2dd3f862be01f2488023fcdb0f0aba1f731d7bcc02c9.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
           "nimi": "BioRex Tripla",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         }
       ],
       "year": "2026",
@@ -1097,7 +1044,7 @@
       "runtime": "94 min",
       "imdb_id": "tt35538033",
       "imdb_rating": "7.4",
-      "imdb_votes": "172459"
+      "imdb_votes": "177651"
     },
     {
       "title": "The Invite",
@@ -1106,11 +1053,6 @@
       "source": "Kinoon.fi",
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fdistributor%2F3a7755bb-b089-49b2-aec0-6f2166ff5742.jpg&w=2560&q=75",
       "esityspaikat": [
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        },
         {
           "nimi": "Kinopalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
@@ -1123,7 +1065,7 @@
       "runtime": "107 min",
       "imdb_id": "tt14173636",
       "imdb_rating": "7.4",
-      "imdb_votes": "106837"
+      "imdb_votes": "108850"
     },
     {
       "title": "Wicker – Intohimosta punottu",
@@ -1133,9 +1075,19 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "esityspaikat": [
         {
-          "nimi": "RIVIERA Punavuori",
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
+          "nimi": "RIVIERA Kallio",
           "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
         }
       ],
       "year": "2026",
@@ -1144,7 +1096,49 @@
       "runtime": "105 min",
       "imdb_id": "tt29611136",
       "imdb_rating": "7.4",
-      "imdb_votes": "9064"
+      "imdb_votes": "9601"
+    },
+    {
+      "title": "Bram Stoker’s Dracula",
+      "search_title": "Bram Stoker’s Dracula",
+      "url": "https://www.kinot.fi/elokuva/bram-stokers-dracula",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/nHn0P8Ma6T0uKG5h989RjVmcutB.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        }
+      ],
+      "year": "1992",
+      "plot": "Kreivi Dracula matkustaa Transsylvaniasta Lontooseen etsimään 400 vuotta aikaisemmin kuolleen vaimonsa kaksoisolentoa, jotta hän voisi olla ikuisesti rakkaimpansa kanssa.",
+      "genre": "Romanssi, Kauhu",
+      "runtime": "128 min",
+      "imdb_id": "tt0103874",
+      "imdb_rating": "7.4",
+      "imdb_votes": "273880"
+    },
+    {
+      "title": "Animals in War",
+      "search_title": "Animals in War",
+      "url": "https://kinoon.fi/esitysajat/animals-in-war?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F2883bac9-03eb-4c99-afb2-988b5fda275f.2b495e0928ec5e836c51ac6a59d65435d14c40f449621eb6d560de738703cb71.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        }
+      ],
+      "year": "2025",
+      "plot": "",
+      "genre": "Sota, Draama",
+      "runtime": "98 min",
+      "imdb_id": "tt32203874",
+      "imdb_rating": "7.3",
+      "imdb_votes": "124"
     },
     {
       "title": "La Grazia",
@@ -1170,7 +1164,7 @@
       "runtime": "133 min",
       "imdb_id": "tt34886821",
       "imdb_rating": "7.3",
-      "imdb_votes": "12302"
+      "imdb_votes": "12330"
     },
     {
       "title": "Kojootti vs. ACME",
@@ -1192,14 +1186,36 @@
       "runtime": "103 min",
       "imdb_id": "tt1756855",
       "imdb_rating": "7.3",
-      "imdb_votes": "52864"
+      "imdb_votes": "53502"
     },
     {
-      "title": "Dumbo",
-      "search_title": "Dumbo",
-      "url": "https://kinoon.fi/esitysajat/dumbo?scope=helsinki",
+      "title": "Helena Ranta - Sodan viimeinen sana",
+      "search_title": "Helena Ranta - Sodan viimeinen sana",
+      "url": "https://kinoon.fi/esitysajat/helena-ranta-sodan-viimeinen-sana?scope=helsinki",
       "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F0acf571c-9015-4cae-adab-18b56cd3243b.f822cb2577515d294f61c0500ef0a0b6d56e7e51426dddc55185044546171c9e.webp&w=2560&q=75",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8ee05df1-6e0e-4104-8e56-512ea937c47e.44f412b4f69d4e2765d8ebe0bc4f55353e8a8ef1a708ba3287f79063922ebb12.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        }
+      ],
+      "original_title": "Fragments of Humanity",
+      "year": "2022",
+      "plot": "",
+      "genre": "Dokumentti",
+      "runtime": "57 min",
+      "imdb_id": "tt18072078",
+      "imdb_rating": "7.2",
+      "imdb_votes": "15"
+    },
+    {
+      "title": "Häpeä",
+      "search_title": "Häpeä",
+      "url": "https://kinoon.fi/esitysajat/hapea?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F91940465-2337-48f4-8b8f-d24f8a564097.90f68a7f8ebbc6044cbb38c6bac401a901e840ac54f5a361655537a672eb581e.webp&w=2560&q=75",
       "esityspaikat": [
         {
           "nimi": "Kino Regina",
@@ -1207,13 +1223,14 @@
           "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
         }
       ],
-      "year": "1941",
-      "plot": "Tässä on Dumbo! Rouva Jumbon herttainen pieni \"Rakkainpain\" hurmaa kaikki, jotka sen näkevät... kunnes huomataan, että sillä on valtavat veltosti riippuvat korvat. Kaikkein parhaan ystävänsä Timotei-hiiren tuella Dumbo oppii pian, että sen huomiota herättävät korvat tekevät siitä ainutlaatuisen ja erityisen, ja että se pystyy niiden avulla liitelemään maineeseen maailman ainoana lentävänä norsuna.",
-      "genre": "Animaatio, Perhe",
-      "runtime": "64 min",
-      "imdb_id": "tt0033563",
+      "original_title": "Shame",
+      "year": "2011",
+      "plot": "",
+      "genre": "Draama",
+      "runtime": "102 min",
+      "imdb_id": "tt1723811",
       "imdb_rating": "7.2",
-      "imdb_votes": "152517"
+      "imdb_votes": "219675"
     },
     {
       "title": "Me olemme Pariisin orkesteri",
@@ -1226,6 +1243,11 @@
           "nimi": "Kino Engel",
           "url": "https://kinoengel.fi/",
           "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://kinotapiola.fi/",
+          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
         },
         {
           "nimi": "Gilda",
@@ -1250,7 +1272,7 @@
       "runtime": "90 min",
       "imdb_id": "tt39183481",
       "imdb_rating": "7.2",
-      "imdb_votes": "93"
+      "imdb_votes": "96"
     },
     {
       "title": "Järki ja tunteet",
@@ -1260,14 +1282,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F61e7a3c3-74b2-4972-b817-105c0c4c7930.3ee45d33099364cde7b2551f1fa98ebcbd6e00d030c5280da0dbdf7c30b49a25.webp&w=2560&q=75",
       "esityspaikat": [
         {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         },
         {
           "nimi": "Maxim Helsinki",
@@ -1275,24 +1297,14 @@
           "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
         },
         {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
           "nimi": "BioRex Redi",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
-        },
-        {
-          "nimi": "Riviera Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
-        },
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        },
-        {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
           "nimi": "BioRex Tripla",
@@ -1303,6 +1315,21 @@
           "nimi": "Kino Kulttuurimylly",
           "url": "",
           "html": "Kino Kulttuurimylly"
+        },
+        {
+          "nimi": "Riviera Kallio",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Kallio</a>"
+        },
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "Riviera Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
         }
       ],
       "original_title": "Sense and Sensibility",
@@ -1312,7 +1339,7 @@
       "runtime": "132 min",
       "imdb_id": "tt13609648",
       "imdb_rating": "7.2",
-      "imdb_votes": "12927"
+      "imdb_votes": "13497"
     },
     {
       "title": "Tony",
@@ -1322,14 +1349,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F91171c09-2720-4961-adc1-24a4e1ae6666.ae3b759e8dd6cc1faac6ac9d2320e8caacd4187acf31665f6199d0af2ef80afa.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
       "year": "2026",
@@ -1338,7 +1365,28 @@
       "runtime": "107 min",
       "imdb_id": "tt33095251",
       "imdb_rating": "7.2",
-      "imdb_votes": "24769"
+      "imdb_votes": "26366"
+    },
+    {
+      "title": "Seniorikino: Järki ja Tunteet",
+      "search_title": "Seniorikino: Järki ja Tunteet",
+      "url": "https://www.kinot.fi/elokuva/seniorikino-jarki-ja-tunteet",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dHCpquO6VEr8aLVEpgBH6YBpk5D.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Kulttuurimylly",
+          "url": "",
+          "html": "Kino Kulttuurimylly"
+        }
+      ],
+      "year": "2026",
+      "plot": "Isänsä kuoleman jälkeen sisarukset Elinor ja Marianne Dashwood joutuvat jättämään kotinsa ja aloittamaan uuden elämän maaseudulla. He navigoivat seurapiirien tiukkojen odotusten keskellä ja joutuvat samalla vastakkain rakkauden, sydänsurujen ja yhteiskunnallisten normien kanssa. Järjen ja tunteen välillä tasapainoilevat sisarukset etsivät kumpikin omaa tietään rakkauteen ja itsenäisyyteen.",
+      "genre": "Draama, Romanssi",
+      "runtime": "132 min",
+      "imdb_id": "tt13609648",
+      "imdb_rating": "7.2",
+      "imdb_votes": "13497"
     },
     {
       "title": "Tekijätorstai: Miekkailija",
@@ -1360,7 +1408,7 @@
       "runtime": "99 min",
       "imdb_id": "tt2534634",
       "imdb_rating": "7.1",
-      "imdb_votes": "5586"
+      "imdb_votes": "5587"
     },
     {
       "title": "Syyssonaatti",
@@ -1392,6 +1440,58 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8e7eccaa-0509-4303-9947-e8b652818182.175c8791597bbc7b4c98cb5e7dda715b9b0c757708e1e3e97d544b268ba89a9b.webp&w=2560&q=75",
       "esityspaikat": [
         {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        }
+      ],
+      "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "year": "2026",
+      "plot": "",
+      "genre": "Animaatio, Science fiction, Komedia, Perhe",
+      "runtime": "81 min",
+      "imdb_id": "tt36841161",
+      "imdb_rating": "7.1",
+      "imdb_votes": "4228"
+    },
+    {
+      "title": "Lapin sota",
+      "search_title": "Lapin sota",
+      "url": "https://kinoon.fi/esitysajat/lapin-sota?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fc0d3f23c-21fb-48af-9fd5-1c3a89472804.7967b5e2eb6e97ef2c2aa7ebeeee5029f787194f81177f5269667c00a67152e8.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
+          "nimi": "Kino Myyri",
+          "url": "",
+          "html": "Kino Myyri"
+        },
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://kinotapiola.fi/",
+          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        },
+        {
           "nimi": "Korjaamo Kino",
           "url": "https://korjaamo.fi/kino/",
           "html": "<a href=\"https://korjaamo.fi/kino/\" target=\"_blank\">Korjaamo Kino</a>"
@@ -1402,14 +1502,14 @@
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         },
         {
+          "nimi": "Vuotalo",
+          "url": "",
+          "html": "Vuotalo"
+        },
+        {
           "nimi": "Finnkino Itis",
           "url": "https://www.finnkino.fi/teatterit/itis",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
-          "nimi": "BioRex Redi",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
         },
         {
           "nimi": "BioRex Tripla",
@@ -1417,76 +1517,14 @@
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
         },
         {
-          "nimi": "Kino Töölö",
-          "url": "https://kinotoolo.fi/",
-          "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
-        },
-        {
-          "nimi": "Kino Kulttuurimylly",
-          "url": "",
-          "html": "Kino Kulttuurimylly"
-        }
-      ],
-      "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "year": "2026",
-      "plot": "",
-      "genre": "Animaatio, Science fiction, Komedia, Perhe",
-      "runtime": "81 min",
-      "imdb_id": "tt36841161",
-      "imdb_rating": "7.1",
-      "imdb_votes": "4073"
-    },
-    {
-      "title": "Lapin sota",
-      "search_title": "Lapin sota",
-      "url": "https://kinoon.fi/esitysajat/lapin-sota?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fc0d3f23c-21fb-48af-9fd5-1c3a89472804.7967b5e2eb6e97ef2c2aa7ebeeee5029f787194f81177f5269667c00a67152e8.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://kinotapiola.fi/",
-          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
-        {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
           "nimi": "BioRex Redi",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
-        },
-        {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
           "nimi": "Kinopalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "BioRex Tripla",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
-        },
-        {
-          "nimi": "Maxim Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/maxim",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
-        },
-        {
-          "nimi": "Vuotalo",
-          "url": "",
-          "html": "Vuotalo"
         },
         {
           "nimi": "Kino Helios",
@@ -1497,6 +1535,11 @@
           "nimi": "Kino Töölö",
           "url": "https://kinotoolo.fi/",
           "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
+        },
+        {
+          "nimi": "Riviera Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
         }
       ],
       "original_title": "Lapland War",
@@ -1506,7 +1549,7 @@
       "runtime": "155 min",
       "imdb_id": "tt11947656",
       "imdb_rating": "7.1",
-      "imdb_votes": "777"
+      "imdb_votes": "813"
     },
     {
       "title": "Heart of the Beast",
@@ -1532,7 +1575,7 @@
       "runtime": "102 min",
       "imdb_id": "tt7526136",
       "imdb_rating": "7.1",
-      "imdb_votes": "61812"
+      "imdb_votes": "66306"
     },
     {
       "title": "Nalle Puhin elokuva (dub)",
@@ -1554,7 +1597,7 @@
       "runtime": "63 min",
       "imdb_id": "tt1449283",
       "imdb_rating": "7.1",
-      "imdb_votes": "31654"
+      "imdb_votes": "31670"
     },
     {
       "title": "Primavera",
@@ -1575,51 +1618,135 @@
       "runtime": "111 min",
       "imdb_id": "tt33586629",
       "imdb_rating": "7.1",
-      "imdb_votes": "2105"
+      "imdb_votes": "2121"
     },
     {
-      "title": "Polttava hurmio",
-      "search_title": "Polttava hurmio",
-      "url": "https://kinoon.fi/esitysajat/polttava-hurmio?scope=helsinki",
+      "title": "Grey Bees",
+      "search_title": "Grey Bees",
+      "url": "https://kinoon.fi/esitysajat/grey-bees?scope=helsinki",
       "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fda91526a-0c5d-4b2b-8a20-cf6749c6dfce.1ae9869c167df48a080050b0f961133f3f1dd8809a8aa4ade2bbeae268f71d08.webp&w=2560&q=75",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Ff17ae262-2ebb-4d6f-9359-2e450c33cef3.789244bff0ee465bd45d84e89fcfed064ab020e336e6dd2a372c00b2c8936719.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kino Regina",
-          "url": "https://kinoregina.fi/",
-          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
-      "original_title": "Mahler",
-      "year": "1974",
+      "original_title": "Сірі Бджоли",
+      "year": "2025",
       "plot": "",
-      "genre": "Draama, Musiikki",
-      "runtime": "115 min",
-      "imdb_id": "tt0071797",
+      "genre": "Draama",
+      "runtime": "102 min",
+      "imdb_id": "tt31065370",
       "imdb_rating": "7.0",
-      "imdb_votes": "3417"
+      "imdb_votes": "211"
     },
     {
-      "title": "Leffabrunssi: Paholainen pukeutuu Pradaan",
-      "search_title": "Leffabrunssi: Paholainen pukeutuu Pradaan",
-      "url": "https://kinoon.fi/esitysajat/leffabrunssi-paholainen-pukeutuu-pradaan?scope=helsinki",
+      "title": "To the Victory!",
+      "search_title": "To the Victory!",
+      "url": "https://kinoon.fi/esitysajat/to-the-victory?scope=helsinki",
       "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Ff65cc0ed-cd43-4687-8dc2-eecffe210181.f7cbcbec344162ad8e0a878a755ba77a7a4d66ae4bc5caa2ecf9b827064a97e1.webp&w=2560&q=75",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F1227e756-d981-4181-afcd-95a03faddca0.1192f6ec704c2ed4c0691025ae9e234516c26ac56a8864d24af19f3a7394cddd.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Riviera Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
-      "original_title": "The Devil Wears Prada",
-      "year": "2006",
-      "plot": "Toimittajan urasta haaveileva Andrea päätyy avustajaksi Runway-muotilehteen, jota palvottu ja pelottava Miranda Priestly johtaa rautaisin ottein. Andrean idealismi karisee nopeasti, kun hän yrittää selvitä pomon antamista tehtävistä, jotka tuntuvat välillä mahdottomilta. Mutta muodin edelläkävijöillä on myös etuja, joista tavikset voivat vain haaveilla.",
-      "genre": "Draama, Komedia",
+      "original_title": "За перемогу!",
+      "year": "2026",
+      "plot": "",
+      "genre": "Komedia, Draama, Science fiction",
       "runtime": "105 min",
-      "imdb_id": "tt0458352",
-      "imdb_rating": "7.0",
-      "imdb_votes": "577720"
+      "imdb_id": "tt37661902",
+      "imdb_rating": "6.9",
+      "imdb_votes": "123"
+    },
+    {
+      "title": "Shame and Money",
+      "search_title": "Shame and Money",
+      "url": "https://kinoon.fi/esitysajat/shame-and-money?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fc3b80970-86f2-4711-8f44-95cab60cb041.03517cc2927e26051d55da8766ee4cf077d0df3ee994725fab1a7f106217ac19.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Draama",
+      "runtime": "129 min",
+      "imdb_id": "tt39140264",
+      "imdb_rating": "6.9",
+      "imdb_votes": "294"
+    },
+    {
+      "title": "No Rest for the Wicked",
+      "search_title": "No Rest for the Wicked",
+      "url": "https://kinoon.fi/esitysajat/no-rest-for-the-wicked?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F7deadb29-12de-4dcd-85be-9270aeb79bff.d00afbdf2e05ad042b75e1f6a4c67b860001eaf304d3e44400df3cd10b607ad5.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "Bio Rex Lasipalatsi",
+          "url": "https://biorex.fi/",
+          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Romanssi, Draama, Kauhu, Fantasia",
+      "runtime": "103 min",
+      "imdb_id": "tt35669487",
+      "imdb_rating": "6.9",
+      "imdb_votes": "416"
+    },
+    {
+      "title": "Anipunk 3 REWIND: EVANGELION:3.33 YOU CAN (NOT) REDO.",
+      "search_title": "Anipunk 3 REWIND: EVANGELION:3.33 YOU CAN (NOT) REDO.",
+      "url": "https://kinoon.fi/esitysajat/anipunk-3-rewind-evangelion-3-33-you-can-not-redo?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/img/posters-baked/ec8a11e2-1195-49c6-b318-a61607c19e6a/1024.webp",
+      "esityspaikat": [
+        {
+          "nimi": "Teatteri Union",
+          "url": "",
+          "html": "Teatteri Union"
+        }
+      ],
+      "original_title": "Evangelion: 3.0 You Can (Not) Redo",
+      "year": "2012",
+      "plot": "",
+      "genre": "Animaatio, Science fiction, Toiminta, Draama",
+      "runtime": "96 min",
+      "imdb_id": "tt0860907",
+      "imdb_rating": "6.9",
+      "imdb_votes": "22819"
     },
     {
       "title": "Paper Tiger",
@@ -1629,9 +1756,9 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F21046fcf-5bd5-4d25-9cc8-dcb78adde6a6.6e7ff59abb301d813a063eb5127a0a22e44f14722e7c93d47a823d4279255f35.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kino Tapiola",
-          "url": "https://kinotapiola.fi/",
-          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+          "nimi": "RIVIERA Kallio",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
         },
         {
           "nimi": "Gilda",
@@ -1639,19 +1766,14 @@
           "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        },
+        {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Riviera Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
-        },
-        {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         },
         {
           "nimi": "BioRex Tripla",
@@ -1664,9 +1786,9 @@
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
         },
         {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         },
         {
           "nimi": "Riviera Kallio",
@@ -1685,34 +1807,24 @@
       "runtime": "115 min",
       "imdb_id": "tt34385689",
       "imdb_rating": "6.9",
-      "imdb_votes": "1658"
+      "imdb_votes": "1993"
     },
     {
-      "title": "Joulupukin salainen paja",
-      "search_title": "Joulupukin salainen paja",
-      "url": "https://kinoon.fi/esitysajat/joulupukin-salainen-paja?scope=helsinki",
+      "title": "Primetime",
+      "search_title": "Primetime",
+      "url": "https://kinoon.fi/esitysajat/primetime?scope=helsinki",
       "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F7108cf69-9083-476e-b123-d29ffed85806.6d62d19e9f622faf408f391da752ed5b2c904ebae0c3ba59bc564c792c416185.webp&w=2560&q=75",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F495bc885-fa3e-4b4b-8f0c-85960a1a8251.3f9f93e4bc4be605f5565740e22ede2166aa7d1778610abb5ad7590e458e1891.webp&w=2560&q=75",
       "esityspaikat": [
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://kinotapiola.fi/",
-          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
-        {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
         {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         },
         {
-          "nimi": "Kino Kulttuurimylly",
-          "url": "",
-          "html": "Kino Kulttuurimylly"
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
         },
         {
           "nimi": "BioRex Redi",
@@ -1723,16 +1835,40 @@
           "nimi": "BioRex Tripla",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
+          "nimi": "Riviera Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
+        },
+        {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
+          "nimi": "Riviera Kallio",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Kallio</a>"
         }
       ],
-      "original_title": "Julenissens verksted",
       "year": "2026",
       "plot": "",
-      "genre": "Komedia, Perhe, Animaatio",
-      "runtime": "75 min",
-      "imdb_id": "tt41475646",
-      "imdb_rating": "6.9",
-      "imdb_votes": "30"
+      "genre": "Trilleri, Draama, Rikos",
+      "runtime": "110 min",
+      "imdb_id": "tt34206385",
+      "imdb_rating": "6.8",
+      "imdb_votes": "50740"
     },
     {
       "title": "Ebenezer: Saiturin joulu",
@@ -1742,14 +1878,51 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F4fead76b-4f0e-48d0-8292-3ec6386c0aec.4bf4e30fa9fbd2c3bd8d185afafe0f9f80050bc6d39d7436d391b94fd07659f2.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kino Kulttuurimylly",
-          "url": "",
-          "html": "Kino Kulttuurimylly"
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        }
+      ],
+      "original_title": "Ebenezer: Saiturin joulu",
+      "year": "2009",
+      "plot": "Ebenezer Scrooge (Jim Carrey) aloittaa joululoman tavanomaisen saidasti ja halveksuen, haukkuen uskollista alaistaan (Gary Oldman) ja iloista sukulaispoikaa (Colin Firth). Kun Menneiden joulujen henki, Nykyisen joulun henki ja Tulevien joulujen henki vievät hänet silmiä avaavalle matkalle ja paljastavat totuuksia, joita vanha Scrooge on haluton kohtaamaan, hänen täytyy avata sydämensä kumotakseen vuosien pahantahtoisuuden ennen kuin on liian myöhäistä.",
+      "genre": "Animaatio, Perhe, Fantasia, Draama",
+      "runtime": "98 min",
+      "imdb_id": "tt1067106",
+      "imdb_rating": "6.8",
+      "imdb_votes": "143278"
+    },
+    {
+      "title": "Joulupukin salainen paja",
+      "search_title": "Joulupukin salainen paja",
+      "url": "https://kinoon.fi/esitysajat/joulupukin-salainen-paja?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F7108cf69-9083-476e-b123-d29ffed85806.6d62d19e9f622faf408f391da752ed5b2c904ebae0c3ba59bc564c792c416185.webp&w=2560&q=75",
+      "esityspaikat": [
         {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
         },
         {
           "nimi": "Finnkino Itis",
@@ -1762,19 +1935,19 @@
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
         },
         {
-          "nimi": "BioRex Redi",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+          "nimi": "Kino Kulttuurimylly",
+          "url": "",
+          "html": "Kino Kulttuurimylly"
         }
       ],
-      "original_title": "Ebenezer: Saiturin joulu",
-      "year": "2009",
-      "plot": "Ebenezer Scrooge (Jim Carrey) aloittaa joululoman tavanomaisen saidasti ja halveksuen, haukkuen uskollista alaistaan (Gary Oldman) ja iloista sukulaispoikaa (Colin Firth). Kun Menneiden joulujen henki, Nykyisen joulun henki ja Tulevien joulujen henki vievät hänet silmiä avaavalle matkalle ja paljastavat totuuksia, joita vanha Scrooge on haluton kohtaamaan, hänen täytyy avata sydämensä kumotakseen vuosien pahantahtoisuuden ennen kuin on liian myöhäistä.",
-      "genre": "Animaatio, Perhe, Fantasia, Draama",
-      "runtime": "98 min",
-      "imdb_id": "tt1067106",
+      "original_title": "Julenissens verksted",
+      "year": "2026",
+      "plot": "",
+      "genre": "Komedia, Perhe, Animaatio",
+      "runtime": "75 min",
+      "imdb_id": "tt41475646",
       "imdb_rating": "6.8",
-      "imdb_votes": "143181"
+      "imdb_votes": "41"
     },
     {
       "title": "Two Seasons, Two Strangers",
@@ -1784,14 +1957,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F94f55e77-b0c2-4348-aa8f-8a43a7c76a0b.2efaa9ea0a3b5f8f6e26b34486b522bcd2269a3d32e5c4d6b9825d33aa9a0226.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
           "nimi": "Kino Engel",
           "url": "https://kinoengel.fi/",
           "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
       "original_title": "Tabi to hibi",
@@ -1801,7 +1974,7 @@
       "runtime": "89 min",
       "imdb_id": "tt37538491",
       "imdb_rating": "6.8",
-      "imdb_votes": "927"
+      "imdb_votes": "936"
     },
     {
       "title": "Baletti: Manon",
@@ -1819,6 +1992,11 @@
           "nimi": "Finnkino Itis",
           "url": "https://www.finnkino.fi/teatterit/itis",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Maxim Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/maxim",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
         }
       ],
       "original_title": "Royal Ballet & Opera 2026/27: Manon",
@@ -1838,19 +2016,9 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fb967e056-406c-4da2-be72-477c11a2b189.5a8f9487338b92fc97aed4c6a4c6a4de72ea9758bd01ac844cc921eb95b02bbf.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         },
         {
           "nimi": "Gilda",
@@ -1858,14 +2026,34 @@
           "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         },
         {
           "nimi": "BioRex Tripla",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Kino Helios",
+          "url": "",
+          "html": "Kino Helios"
+        },
+        {
+          "nimi": "Riviera Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Punavuori</a>"
         }
       ],
       "original_title": "Tell Everyone",
@@ -1876,6 +2064,27 @@
       "imdb_id": "tt0409670",
       "imdb_rating": "6.7",
       "imdb_votes": "15"
+    },
+    {
+      "title": "Tommy",
+      "search_title": "Tommy",
+      "url": "https://kinoon.fi/esitysajat/tommy?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fce93cbb4-529a-43f5-ad29-ede8b8eb3063.97998544b65bd6ef91f8f5c9564f979f72048347c5236d3b875460e443907d8b.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Regina",
+          "url": "https://kinoregina.fi/",
+          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
+        }
+      ],
+      "year": "1975",
+      "plot": "The Whon / Pete Townshendin kulttimaineeseen noussut, maailman ensimmäinen rock-ooppera siirtyi Ken Russelin ohjaamana klassikkoelokuvien joukkoon. Tommyn (The Whon vokalisti Roger Daltrey) lapsuutta ravistelee traumaattinen kokemus, jonka seurauksena hän menettää kuulonsa, näkönsä ja puhekykynsä. Äiti  ja isäpuoli  yrittävät kaikin keinoin luoda yhteyden mykkään, sokeaan ja kuuroon Tommyyn, joka joutuu vammojensa takia julman hyväksikäytön uhriksi. Häntä yrittävät parantaa niin saarnamies (Eric Clapton) kuin psykedelisiä huumeita tarjoava Acid Queenkin (Tina Turner). Spesialisti (Jack Nicholson) toteaa Tommyn vammat psykosomaattisiksi. Mutta kun Tommy ensimmäisen kerran laskee kätensä flipperi-pelikoneen kannelle, hänen elämänsä muuttuu! Synnynnäiset lahjansa löydettyään Tommystä tulee flipperi-guru, joka päihittää jopa hallitsevan lajimestarin (Elton John) ja nousee tuhansien rakastamaksi supertähdeksi.",
+      "genre": "Draama, Musiikki",
+      "runtime": "111 min",
+      "imdb_id": "tt0073812",
+      "imdb_rating": "6.6",
+      "imdb_votes": "24916"
     },
     {
       "title": "Intohimon vallassa",
@@ -1899,27 +2108,6 @@
       "imdb_votes": "162"
     },
     {
-      "title": "Hirtettyjen kettujen metsä",
-      "search_title": "Hirtettyjen kettujen metsä",
-      "url": "https://kinoon.fi/esitysajat/hirtettyjen-kettujen-metsa?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8df8f02e-97da-466a-8e85-fb3f68bd3585.c2b9fef29f3d63ae872be67f87bc0e2ba1be961a51e8d0b7fd503bd4592f77e7.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        }
-      ],
-      "year": "1986",
-      "plot": "Hirtettyjen kettujen metsä on Jouko Suikkarin vuonna 1986 käsikirjoittama ja ohjaama tv-elokuva, joka perustuu Arto Paasilinnan samannimiseen romaaniin.",
-      "genre": "Komedia",
-      "runtime": "99 min",
-      "imdb_id": "tt0091206",
-      "imdb_rating": "6.6",
-      "imdb_votes": "67"
-    },
-    {
       "title": "Dry Leaf",
       "search_title": "Dry Leaf",
       "url": "https://kinoon.fi/esitysajat/dry-leaf?scope=helsinki",
@@ -1927,14 +2115,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F9c0e7b4a-8b27-4d7b-98e6-3119bb12d943.0830d6a25e480c376379973fd52fb9c8fce4ea3a7eb12fc73265fcceb9f1cd57.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
           "nimi": "Cinema Orion",
           "url": "https://cinemaorion.fi/",
           "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
       "year": "2026",
@@ -1943,28 +2131,7 @@
       "runtime": "187 min",
       "imdb_id": "tt37537636",
       "imdb_rating": "6.6",
-      "imdb_votes": "403"
-    },
-    {
-      "title": "Tartuffe",
-      "search_title": "Tartuffe",
-      "url": "https://kinoon.fi/esitysajat/tartuffe?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8105a1ea-a6e0-4d24-9eb5-a4f98b7adddc.b4c67892320e9b67516056ffedf003f683213350f36a2ee6c89a7c932ce1a54b.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Regina",
-          "url": "https://kinoregina.fi/",
-          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
-        }
-      ],
-      "year": "1978",
-      "plot": "",
-      "genre": "Komedia, TV Movie",
-      "runtime": "114 min",
-      "imdb_id": "tt0228925",
-      "imdb_rating": "6.6",
-      "imdb_votes": "57"
+      "imdb_votes": "407"
     },
     {
       "title": "Pikkuli ja Tähtipeura",
@@ -1974,29 +2141,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F975ee839-c115-445c-bd24-09895da4e0b6.2ff55844dc46d35d765297a856c965026bdfd2e1986789ec3c0b84a32736504f.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
           "nimi": "Finnkino Itis",
           "url": "https://www.finnkino.fi/teatterit/itis",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         },
         {
-          "nimi": "Kino Helios",
-          "url": "",
-          "html": "Kino Helios"
-        },
-        {
-          "nimi": "Kino Kulttuurimylly",
-          "url": "",
-          "html": "Kino Kulttuurimylly"
-        },
-        {
-          "nimi": "BioRex Tripla",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         }
       ],
       "original_title": "Pikkuli and Starlight Reindeer",
@@ -2016,14 +2168,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F118b6b23-b13d-4250-b861-cbc71254b34a.40334c6e4864852c8dfd1aff4f3bd250922cea591c1e95beeb02f72f58c1345a.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         }
       ],
       "original_title": "Lilla spöket Laban busar vidare",
@@ -2033,7 +2185,59 @@
       "runtime": "62 min",
       "imdb_id": "tt43714599",
       "imdb_rating": "6.6",
-      "imdb_votes": "24"
+      "imdb_votes": "25"
+    },
+    {
+      "title": "A shelter Among the Clouds",
+      "search_title": "A shelter Among the Clouds",
+      "url": "https://kinoon.fi/esitysajat/a-shelter-among-the-clouds?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F6acadaa0-f372-4d11-be5f-736fcf35644b.aff1909313c925c785ec834d3e42223ade74970e01592cd981399cfc03b84bbe.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        }
+      ],
+      "year": "2019",
+      "plot": "",
+      "genre": "Draama",
+      "runtime": "85 min",
+      "imdb_id": "tt7522778",
+      "imdb_rating": "6.5",
+      "imdb_votes": "155"
+    },
+    {
+      "title": "Hope",
+      "search_title": "Hope",
+      "url": "https://kinoon.fi/esitysajat/hope?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F9c97b161-09f5-4928-94a2-91c0e98f1dbf.91d6be498a1b23ae8f54160fa36c16a51546ddabcae48c5167721da0e2bf0dc8.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
+          "nimi": "Bio Rex Lasipalatsi",
+          "url": "https://biorex.fi/",
+          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "Syrjäinen eteläkorealainen rannikkokylä, nimeltään Hope Harbor, sijaitsee lähellä Pohjois-Korean vastaista demilitarisoitua vyöhykettä (DMZ). Kun rajut maastopalot katkaisevat kylän kaikki tietoliikenneyhteydet, kylä jää täysin eristyksiin muusta maailmasta. Samaan aikaan kylässä alkaa tapahtua raakoja hyökkäyksiä: eläimiä silvotaan ja asukkaita löydetään paloiteltuina kapeilta kujilta. Hermostunut paikallispoliisipäällikkö Bum-seok ja hänen reipas apulaisensa Sung-ae ryhtyvät tutkimaan tilannetta. Samaan aikaan Bum-seokin serkun, äkkipikaisen Sung-ki-nimisen miehen, johtama paikallinen metsästysseurue suuntaa vuoristometsiin jäljittämään petoa. Metsästäjät luulevat aluksi ajavansa takaa eksynyttä tiikeriä, mutta pian he huomaavatkin muuttuneensa itse saaliiksi. He törmäävät viidakossa munanmuotoiseen, hopeiseen avaruusalukseen. Kylää terrorisoiva kuolematon ja käsittämättömän nopea olento onkin peräisin ulkoavaruudesta.",
+      "genre": "Science fiction, Mysteeri, Toiminta",
+      "runtime": "157 min",
+      "imdb_id": "tt27369017",
+      "imdb_rating": "6.5",
+      "imdb_votes": "36775"
     },
     {
       "title": "Faust",
@@ -2054,7 +2258,7 @@
       "runtime": "140 min",
       "imdb_id": "tt1437357",
       "imdb_rating": "6.5",
-      "imdb_votes": "6088"
+      "imdb_votes": "6089"
     },
     {
       "title": "How to Rob a Bank",
@@ -2069,19 +2273,14 @@
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         },
         {
-          "nimi": "BioRex Redi",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
-        },
-        {
           "nimi": "Finnkino Itis",
           "url": "https://www.finnkino.fi/teatterit/itis",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         },
         {
-          "nimi": "BioRex Tripla",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
         }
       ],
       "year": "2026",
@@ -2090,49 +2289,7 @@
       "runtime": "122 min",
       "imdb_id": "tt35866986",
       "imdb_rating": "6.5",
-      "imdb_votes": "4058"
-    },
-    {
-      "title": "Mandy",
-      "search_title": "Mandy",
-      "url": "https://kinoon.fi/esitysajat/mandy?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F26e82e6f-e8a5-433f-b1df-583a4a994a6d.5cb6109dee88a93cef4aadf4459f96e4eada61388f14e8d2ad0c219dd579e970.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Bio Rex Lasipalatsi",
-          "url": "https://biorex.fi/",
-          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
-        }
-      ],
-      "year": "2018",
-      "plot": "Yhdysvaltojen luoteisosa vuonna 1983. Omiin oloihinsa vetäytyneet Red Miller ja Mandy Bloom viettävät rakkaudentäyteistä ja rauhallista elämää. Kun sadistisen Jeremiah Sandin johtama kultti tuhoaa raa'asti heidän männyntuoksuisen valkamansa, Redin on pakko lähteä epätoden tuntuiselle, veriselle ja tulen terästämälle kostoretkelle.",
-      "genre": "Fantasia, Toiminta, Kauhu",
-      "runtime": "122 min",
-      "imdb_id": "tt6998518",
-      "imdb_rating": "6.5",
-      "imdb_votes": "100346"
-    },
-    {
-      "title": "Cast of Shadows",
-      "search_title": "Cast of Shadows",
-      "url": "https://kinoon.fi/esitysajat/cast-of-shadows?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F6a2a57d7-d27e-493a-bd45-17b6258266c7.51b788e71788a3704f80b9b28e416d12d45f1f47b63f98759fce0d5037bf376f.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        }
-      ],
-      "year": "2025",
-      "plot": "",
-      "genre": "Dokumentti",
-      "runtime": "121 min",
-      "imdb_id": "tt35618555",
-      "imdb_rating": "6.4",
-      "imdb_votes": "8"
+      "imdb_votes": "5066"
     },
     {
       "title": "Klara ja aurinko",
@@ -2142,14 +2299,19 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F1e425c67-3a35-4ecf-a1e6-224a5e28d28c.6c0a334d679827374cc84d7781ba9df9e921f618c473b676f89cbfddb7264d5b.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+          "nimi": "RIVIERA Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
         },
         {
           "nimi": "BioRex Redi",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         },
         {
           "nimi": "Riviera Punavuori",
@@ -2169,54 +2331,7 @@
       "runtime": "116 min",
       "imdb_id": "tt14371256",
       "imdb_rating": "6.4",
-      "imdb_votes": "2956"
-    },
-    {
-      "title": "Punaista lunta",
-      "search_title": "Punaista lunta",
-      "url": "https://kinoon.fi/esitysajat/punaista-lunta?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8d5b4a2c-35c7-42ac-8daf-18f419efc273.f20b8cf4401d662ef3e42864511df009bea773efd00c40aef665b7aae8dc416a.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "BioRex Redi",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
-        },
-        {
-          "nimi": "BioRex Tripla",
-          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
-          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
-        },
-        {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
-        }
-      ],
-      "original_title": "Red Snow",
-      "year": "1952",
-      "plot": "",
-      "genre": "Science fiction, Toiminta, Trilleri, Draama, Seikkailu",
-      "runtime": "75 min",
-      "imdb_id": "tt0045075",
-      "imdb_rating": "6.4",
-      "imdb_votes": "89"
+      "imdb_votes": "2985"
     },
     {
       "title": "Leviticus",
@@ -2237,7 +2352,7 @@
       "runtime": "88 min",
       "imdb_id": "tt39143902",
       "imdb_rating": "6.4",
-      "imdb_votes": "22844"
+      "imdb_votes": "23150"
     },
     {
       "title": "Kaunarikuume",
@@ -2269,9 +2384,9 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F39633529-881a-4871-af5e-78903de60552.f6976c372868e6ade8ab6a174dcd03f84d9fcb9ef9a395b89d071f1e42f963af.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Maxim Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/maxim",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
+          "nimi": "Kino Myyri",
+          "url": "",
+          "html": "Kino Myyri"
         },
         {
           "nimi": "Kinopalatsi Helsinki",
@@ -2279,19 +2394,24 @@
           "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         },
         {
+          "nimi": "Maxim Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/maxim",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
+        },
+        {
           "nimi": "Kino Kulttuurimylly",
           "url": "",
           "html": "Kino Kulttuurimylly"
         }
       ],
-      "original_title": "Berlin Hero",
+      "original_title": "Der Held vom Bahnhof Friedrichstraße",
       "year": "2025",
       "plot": "Berliiniläinen videovuokraamon omistaja Micha Hartung on ajautumassa konkurssiin, kun hänestä tulee tahtomattaan sankari yhdessä yössä. Berliinin muurin murtumisen 30-vuotispäivänä kunnianhimoinen toimittaja Alexander Landmann esittää Michan nerona, joka oli vastuussa Itä-Saksan historian suurimmasta joukkopaosta. Michasta tulee huijari vasten tahtoaan, ja hän ajautuu julkisuuden valokeilaan. Huomiolla on kuitenkin hyvätkin puolensa, sillä hän tapaa unelmiensa naisen Paulan. Tämä orastava rakkaustarina uhkaa kuitenkin kaatua väärinkäsitysten ja valheiden myllerrykseen.",
       "genre": "Komedia",
       "runtime": "112 min",
       "imdb_id": "tt35010081",
       "imdb_rating": "6.3",
-      "imdb_votes": "705"
+      "imdb_votes": "707"
     },
     {
       "title": "Presidentin kyyditys",
@@ -2313,7 +2433,7 @@
       "runtime": "87 min",
       "imdb_id": "tt39373791",
       "imdb_rating": "6.3",
-      "imdb_votes": "293"
+      "imdb_votes": "294"
     },
     {
       "title": "Autofiktio",
@@ -2323,14 +2443,14 @@
       "poster_url": "https://kinoon.fi/img/posters-baked/fe1c179e-86f5-4b38-8fe5-ee4cc26be46f/1024.webp",
       "esityspaikat": [
         {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        },
-        {
           "nimi": "Kinopalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         }
       ],
       "original_title": "Amarga Navidad",
@@ -2340,7 +2460,7 @@
       "runtime": "111 min",
       "imdb_id": "tt28088049",
       "imdb_rating": "6.3",
-      "imdb_votes": "6031"
+      "imdb_votes": "6122"
     },
     {
       "title": "Marsupilami",
@@ -2361,7 +2481,7 @@
       "runtime": "99 min",
       "imdb_id": "tt33029380",
       "imdb_rating": "6.3",
-      "imdb_votes": "2427"
+      "imdb_votes": "2450"
     },
     {
       "title": "Kätyrit ja Monsterit",
@@ -2383,7 +2503,7 @@
       "runtime": "90 min",
       "imdb_id": "tt32890033",
       "imdb_rating": "6.3",
-      "imdb_votes": "38328"
+      "imdb_votes": "38659"
     },
     {
       "title": "The magic faraway tree",
@@ -2393,11 +2513,6 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Ff7e4951d-a1f3-4701-9649-9fcacde55940.9ba6af95ed07b46fcb671e1e00cae362f89d82c75e675563f280f4d19ba35ba8.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
-        {
           "nimi": "BioRex Tripla",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
@@ -2406,6 +2521,11 @@
           "nimi": "BioRex Redi",
           "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
           "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
       "year": "2026",
@@ -2414,28 +2534,29 @@
       "runtime": "110 min",
       "imdb_id": "tt7734244",
       "imdb_rating": "6.2",
-      "imdb_votes": "7187"
+      "imdb_votes": "7274"
     },
     {
-      "title": "Audition",
-      "search_title": "Audition",
-      "url": "https://www.kinot.fi/elokuva/audition",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/nINUr5FANZ6DHv0SQ8rbUEO7g1T.jpg",
+      "title": "Rölli ja metsänhenki",
+      "search_title": "Rölli ja metsänhenki",
+      "url": "https://kinoon.fi/esitysajat/rolli-ja-metsanhenki?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fd2edf4a9-84ac-4abb-a90e-d43189b09fc6.2bc7a395ef199f0394006db599e694d54b937ba411d21bac5fbbd1d94e0eccd0.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Cinema Sheryl",
-          "url": "",
-          "html": "Cinema Sheryl"
+          "nimi": "Kino Regina",
+          "url": "https://kinoregina.fi/",
+          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
         }
       ],
-      "year": "2007",
-      "plot": "",
-      "genre": "Komedia",
-      "runtime": "20 min",
-      "imdb_id": "tt0976088",
+      "original_title": "Rollo and the Spirit of the Woods",
+      "year": "2001",
+      "plot": "Hirmuisten röllien heimo rantautuu uuteen maahan, lempeiden menninkäisten asuttamaan kylään. Menninkäiset pelästyvät remuavaa joukkoa ja pakenevat metsään. Urhea Milli uskaltautuu röllien asuttamaan kylään ja ystävystyy Röllin, rölleistä kilteimmän, kanssa.Mutta muut röllit yrittävät kaikin keinoin estää heidän ystävyytensä. Monenmoista jännitystä riittää ennen kuin röllit ja menninkäiset oppivat elämään sovussa toistensa kanssa.",
+      "genre": "Fantasia, Perhe",
+      "runtime": "92 min",
+      "imdb_id": "tt0249131",
       "imdb_rating": "6.2",
-      "imdb_votes": "38"
+      "imdb_votes": "1294"
     },
     {
       "title": "Lisztomania",
@@ -2456,7 +2577,7 @@
       "runtime": "103 min",
       "imdb_id": "tt0073298",
       "imdb_rating": "6.1",
-      "imdb_votes": "3560"
+      "imdb_votes": "3568"
     },
     {
       "title": "Sydäntalvi",
@@ -2478,28 +2599,7 @@
       "runtime": "98 min",
       "imdb_id": "tt7574556",
       "imdb_rating": "6.1",
-      "imdb_votes": "25433"
-    },
-    {
-      "title": "Kari Juusosen juhlanäytös: Niko – Lentäjän poika",
-      "search_title": "Kari Juusosen juhlanäytös: Niko – Lentäjän poika",
-      "url": "https://www.kinot.fi/elokuva/kari-juusosen-juhlanaytos-niko-lentajan-poika",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/n7K1uR3YAzZtVgk84zEJJCjsiON.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
-        }
-      ],
-      "year": "2008",
-      "plot": "Koko perheen elokuva kertoo poropoika Nikosta, joka uskoo isänsä olevan yksi joulupukin kuuluisista lentävistä poroista. Isäänsä Niko ei ole koskaan tavannut, mutta haaveilee yhtä kaikki lentämään oppimisesta. Palatessaan omista salaisista lentoharjoituksistaan Niko johdattaa vahingossa kaikkien pelkäämän Mustan Suden kotilaumansa kimppuun. Niko lähtee vaaralliselle matkalle halki Lapin erämaan etsiäkseen oikean isänsä ja tullakseen tämän kaltaiseksi lentäjäsankariksi.",
-      "genre": "Animaatio, Perhe, Seikkailu, Draama, Fantasia",
-      "runtime": "80 min",
-      "imdb_id": "tt0885415",
-      "imdb_rating": "6.1",
-      "imdb_votes": "4375"
+      "imdb_votes": "25520"
     },
     {
       "title": "Verityn varjo",
@@ -2508,11 +2608,6 @@
       "source": "Kinoon.fi",
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fd8a96f3e-91c0-45ee-b3ff-6523e30dee30.65482cd071dff41d0f5566af660b4e55eee66d50dbed128c40ecda1aa719c2d4.webp&w=2560&q=75",
       "esityspaikat": [
-        {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
-        },
         {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
@@ -2531,29 +2626,7 @@
       "runtime": "117 min",
       "imdb_id": "tt32261958",
       "imdb_rating": "6.0",
-      "imdb_votes": "39552"
-    },
-    {
-      "title": "Practical Magic: Lumotut sisaret",
-      "search_title": "Practical Magic: Lumotut sisaret",
-      "url": "https://kinoon.fi/esitysajat/practical-magic-lumotut-sisaret?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F804778de-f706-456e-9189-fd4698a4f0b9.40b3b546a48715ee1f88c61e64c1803f6798a29d7cd3a3ba28702bb50ac7a994.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Tennispalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        }
-      ],
-      "original_title": "Practical Magic 2",
-      "year": "2026",
-      "plot": "",
-      "genre": "Romanssi, Fantasia, Komedia",
-      "runtime": "130 min",
-      "imdb_id": "tt32588798",
-      "imdb_rating": "6.0",
-      "imdb_votes": "20221"
+      "imdb_votes": "40951"
     },
     {
       "title": "Ryhmä Hau: Dinoelokuva",
@@ -2563,14 +2636,14 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F42d0bdbc-e7b8-48ad-9946-7fea6436f4de.ebcd8a93ee8e6923b33a7323652073d8a30babe52a3dfb8861e28ede1116f16c.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
         }
       ],
       "original_title": "PAW Patrol: The Dino Movie",
@@ -2580,14 +2653,14 @@
       "runtime": "88 min",
       "imdb_id": "tt29356163",
       "imdb_rating": "6.0",
-      "imdb_votes": "3109"
+      "imdb_votes": "3155"
     },
     {
-      "title": "Jubilee",
-      "search_title": "Jubilee",
-      "url": "https://kinoon.fi/esitysajat/jubilee?scope=helsinki",
+      "title": "A Couch in New York",
+      "search_title": "A Couch in New York",
+      "url": "https://kinoon.fi/esitysajat/a-couch-in-new-york?scope=helsinki",
       "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F69c6832a-b343-4f89-99e1-a3b030a7dadc.b75b9f94c71cb7841349d038c636f2bbd4f2b7c272049124d92dcc965488617a.webp&w=2560&q=75",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Faf60d418-15c9-419c-a85b-4ce66f31adc7.7d43b9d977a3545f27ee65b5c7c8f6233ab511e93d6bff2ceb90409ab9a4fd72.webp&w=2560&q=75",
       "esityspaikat": [
         {
           "nimi": "Kino Regina",
@@ -2595,35 +2668,92 @@
           "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
         }
       ],
-      "year": "1978",
-      "plot": "",
-      "genre": "Komedia, Draama, Fantasia, Musiikki",
-      "runtime": "106 min",
-      "imdb_id": "tt0076240",
+      "year": "1996",
+      "plot": "Juliette Binochen tähdittämä lämminhenkinen komedia esittää kertoo toisilleen tuntemattomista new yorkilaispsykiatri Henrystä ja pariisilaistanssija Beatricestä, jotka vaihtavat keskenään asuntoja. Henry odottaa Pariisin vilkasta kulttuurielämää ja ennen kaikkea kaipaamaansa irrottautumista onnettomista ja valittavista asiakkaistaan. Henry joutuu kuitenkin karistelemaan Beatricen entisiä kosijoita pariisilaisasunnon ovelta ja palaa kaikessa hiljaisuudessa takaisin New Yorkiin huomatakseen ettei mikään ole entisellään. Hänen kotivastaanotoltaan saapuvat asiakkaat näyttävät onnellisilta ja jopa hänen koiransa on onnellisempi. Henry tahtoo tietää Beatricen onnellisuuden salaisuuden ja varaa ajan omalle sohvalleen.",
+      "genre": "Romanssi, Komedia",
+      "runtime": "104 min",
+      "imdb_id": "tt0118018",
       "imdb_rating": "5.9",
-      "imdb_votes": "4120"
+      "imdb_votes": "2560"
     },
     {
-      "title": "Kinokonsertti: Moana, auringon poika",
-      "search_title": "Kinokonsertti: Moana, auringon poika",
-      "url": "https://kinoon.fi/esitysajat/kinokonsertti-moana-auringon-poika?scope=helsinki",
+      "title": "Kuin lammas laatikossa",
+      "search_title": "Kuin lammas laatikossa",
+      "url": "https://kinoon.fi/esitysajat/kuin-lammas-laatikossa?scope=helsinki",
       "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fda4f8660-306d-4693-8420-66e0d9729eba.18d4ec9070f0ab1aca154fa7f68488488e02f40d1583a80c92f523c0662dbd71.webp&w=2560&q=75",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F27064b1a-66e7-4ab9-94eb-6e80597d8523.ee7306bec5c6d867ab922ad914588db69cd4c5701ab8225110681d0eb206e6b6.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "Maxim Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/maxim",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/maxim\" target=\"_blank\">Maxim Helsinki</a>"
+        },
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         }
       ],
-      "original_title": "Moana",
+      "original_title": "Sheep in the Box",
       "year": "2026",
-      "plot": "Moana vastaa meren kutsuun ja lähtee ensimmäistä kertaa Motunui-saarensa riutan ulkopuolelle yhdessä pahamaineisen puolijumalan Mauin kanssa unohtumattomalle matkalle palauttamaan kansansa vaurauden.",
-      "genre": "Perhe, Fantasia, Komedia, Seikkailu",
-      "runtime": "115 min",
-      "imdb_id": "tt27419466",
+      "plot": "",
+      "genre": "Draama, Science fiction",
+      "runtime": "126 min",
+      "imdb_id": "tt38551209",
+      "imdb_rating": "5.9",
+      "imdb_votes": "1393"
+    },
+    {
+      "title": "Uusi ihminen",
+      "search_title": "Uusi ihminen",
+      "url": "https://kinoon.fi/esitysajat/uusi-ihminen?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F18a1c6a1-b243-4b6a-a0bb-00f9b3753929.ad1ae9b3c69c92669ede9a4f641cc48eaef58c358529f18611e13040105cdac1.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Regina",
+          "url": "https://kinoregina.fi/",
+          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
+        }
+      ],
+      "original_title": "The New Man",
+      "year": "2016",
+      "plot": "",
+      "genre": "Draama, Dokumentti, Komedia",
+      "runtime": "75 min",
+      "imdb_id": "tt4150444",
       "imdb_rating": "5.8",
-      "imdb_votes": "24826"
+      "imdb_votes": "21"
     },
     {
       "title": "Matka Piemonteen",
@@ -2633,9 +2763,9 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Ffece2869-8354-4474-8939-e1f0fcec4615.064211f26b3712ef9dbe9a2a96afa6f6db5e23304d9dec8433cedc77a5271ae1.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
           "nimi": "Tennispalatsi Helsinki",
@@ -2643,9 +2773,9 @@
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
         },
         {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
       "original_title": "Resan till Piemonte",
@@ -2655,7 +2785,59 @@
       "runtime": null,
       "imdb_id": "tt38890302",
       "imdb_rating": "5.8",
-      "imdb_votes": "108"
+      "imdb_votes": "109"
+    },
+    {
+      "title": "Billie maailmojen välissä",
+      "search_title": "Billie maailmojen välissä",
+      "url": "https://kinoon.fi/esitysajat/billie-maailmojen-valissa?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F12c17120-66cc-40c8-8ee3-585dea7bf8a9.9d91a392f43de5719ccf90e417b8a8b69ef1b39a08d05a7daa096827a329c1b9.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Kino Töölö",
+          "url": "https://kinotoolo.fi/",
+          "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
+        },
+        {
+          "nimi": "Kino Helios",
+          "url": "",
+          "html": "Kino Helios"
+        }
+      ],
+      "original_title": "Hexed",
+      "year": "1993",
+      "plot": "",
+      "genre": "Komedia, Trilleri",
+      "runtime": "93 min",
+      "imdb_id": "tt0107107",
+      "imdb_rating": "5.6",
+      "imdb_votes": "1950"
     },
     {
       "title": "Yön lapsi",
@@ -2665,19 +2847,9 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F02272242-2b56-421e-b138-b0c7e3fc05d0.50d019ce1efb05441fc368914db3095274b05eb2c3fdf9e1d6484e7e3be0775b.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Finnkino Itis",
-          "url": "https://www.finnkino.fi/teatterit/itis",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
-        },
-        {
           "nimi": "Tennispalatsi Helsinki",
           "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
           "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
-        },
-        {
-          "nimi": "Kino Helios",
-          "url": "",
-          "html": "Kino Helios"
         },
         {
           "nimi": "Riviera Punavuori",
@@ -2692,7 +2864,7 @@
       "runtime": "92 min",
       "imdb_id": "tt34383465",
       "imdb_rating": "5.6",
-      "imdb_votes": "3946"
+      "imdb_votes": "4013"
     },
     {
       "title": "Rakkautta ja virtahepoja",
@@ -2722,28 +2894,6 @@
       "imdb_votes": "80"
     },
     {
-      "title": "Uskottomuus",
-      "search_title": "Uskottomuus",
-      "url": "https://kinoon.fi/esitysajat/uskottomuus?scope=helsinki",
-      "source": "Kinoon.fi",
-      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F84cdd9a2-d8a5-4243-a618-27c58d06c58c.4ed22d1dcf9ea5c878a36c55059e2f0462190b0dbbeab3a8eec489e4af508321.webp&w=2560&q=75",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Regina",
-          "url": "https://kinoregina.fi/",
-          "html": "<a href=\"https://kinoregina.fi/\" target=\"_blank\">Kino Regina</a>"
-        }
-      ],
-      "original_title": "Fear",
-      "year": "2026",
-      "plot": "",
-      "genre": "Draama, Trilleri",
-      "runtime": "72 min",
-      "imdb_id": "tt38789002",
-      "imdb_rating": "5.5",
-      "imdb_votes": "26"
-    },
-    {
       "title": "Other Mommy",
       "search_title": "Other Mommy",
       "url": "https://kinoon.fi/esitysajat/other-mommy?scope=helsinki",
@@ -2762,7 +2912,7 @@
       "runtime": "94 min",
       "imdb_id": "tt36586020",
       "imdb_rating": "5.3",
-      "imdb_votes": "25373"
+      "imdb_votes": "27561"
     },
     {
       "title": "Pirjo i Sverige",
@@ -2787,6 +2937,105 @@
       "imdb_votes": "80"
     },
     {
+      "title": "Nox",
+      "search_title": "Nox",
+      "url": "https://kinoon.fi/esitysajat/nox?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fd84cf4d7-3e0a-4827-99c6-55c173e4f71e.fc9de3974cee7af99fb474a56bc4c77ad7c54b829f0bf596c8c9afadf191f354.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Komedia, Trilleri",
+      "runtime": "66 min",
+      "imdb_id": "tt39196483",
+      "imdb_rating": "5.0",
+      "imdb_votes": "20"
+    },
+    {
+      "title": "Punaista lunta",
+      "search_title": "Punaista lunta",
+      "url": "https://kinoon.fi/esitysajat/punaista-lunta?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F8d5b4a2c-35c7-42ac-8daf-18f419efc273.f20b8cf4401d662ef3e42864511df009bea773efd00c40aef665b7aae8dc416a.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "Bio Rex Lasipalatsi",
+          "url": "https://biorex.fi/",
+          "html": "<a href=\"https://biorex.fi/\" target=\"_blank\">Bio Rex Lasipalatsi</a>"
+        },
+        {
+          "nimi": "Riviera Kallio",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">Riviera Kallio</a>"
+        }
+      ],
+      "original_title": "Red Snow",
+      "year": "2021",
+      "plot": "Jos olisit aloitteleva, hylkäämiskirjeistä turhautunut vampyyriromanssikirjojen kirjoittaja, olisitko iloissasi vai peloissasi, jos kohtaisit vampyyrin tosielämässä? Olivia Romo joutuu tämän kysymyksen eteen, kun ilmielävä (?) vampyyri nimeltä Luke mäjähtää lepakon hahmossa hänen yksityisen retriittimökkinsä ikkunaan Tahoejärvellä. Hoivatessaan pahoin loukkaantunutta verenimijää hän käyttää tilaisuutta hyväkseen kupatakseen Lukelta vereviä yksityiskohtia luomistyötään varten. Mutta pian Olivialle selviää, että vampyyrit saalistavat laumoissa, eivätkä ne kaikki ole yhtä mukavia kuin hänen väliaikainen suojattinsa.",
+      "genre": "Kauhu, Komedia",
+      "runtime": "80 min",
+      "imdb_id": "tt12059016",
+      "imdb_rating": "5.0",
+      "imdb_votes": "2435"
+    },
+    {
+      "title": "Cold November",
+      "search_title": "Cold November",
+      "url": "https://kinoon.fi/esitysajat/cold-november?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F7ab0d95b-ca97-49eb-900b-4dbfb7ad727d.96f2c6b926a136861c4a7945e24a32bf42d62858af48fa89b0255dd6f9e7ba8d.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        }
+      ],
+      "year": "2018",
+      "plot": "",
+      "genre": "Draama, Perhe, Trilleri",
+      "runtime": "92 min",
+      "imdb_id": "tt4712516",
+      "imdb_rating": "4.5",
+      "imdb_votes": "228"
+    },
+    {
       "title": "Hetki ennen valoa",
       "search_title": "Hetki ennen valoa",
       "url": "https://kinoon.fi/esitysajat/hetki-ennen-valoa?scope=helsinki",
@@ -2794,9 +3043,9 @@
       "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F0194382c-0eb2-41f8-9842-9759360d46eb.91044ea39668a47fc09a7715b8e1915053675f871f00437f563e8d1bd1fd7cb7.webp&w=2560&q=75",
       "esityspaikat": [
         {
-          "nimi": "Kinopalatsi Helsinki",
-          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
-          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
+          "nimi": "Kino Tapiola",
+          "url": "https://kinotapiola.fi/",
+          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
         },
         {
           "nimi": "Tennispalatsi Helsinki",
@@ -2807,6 +3056,11 @@
           "nimi": "Kino Töölö",
           "url": "https://kinotoolo.fi/",
           "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
+        },
+        {
+          "nimi": "Kinopalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/kinopalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/kinopalatsi\" target=\"_blank\">Kinopalatsi Helsinki</a>"
         }
       ],
       "original_title": "Blue Baby",
@@ -2816,7 +3070,7 @@
       "runtime": "90 min",
       "imdb_id": "tt18376800",
       "imdb_rating": "4.5",
-      "imdb_votes": "631"
+      "imdb_votes": "632"
     },
     {
       "title": "Minotaur",
@@ -2837,7 +3091,65 @@
       "runtime": "93 min",
       "imdb_id": "tt0415160",
       "imdb_rating": "3.7",
-      "imdb_votes": "5657"
+      "imdb_votes": "5661"
+    },
+    {
+      "title": "NV-festariuusinnat: Adult Supervision – Arkipelag ja Buffet Infinity",
+      "search_title": "NV-festariuusinnat: Adult Supervision – Arkipelag ja Buffet Infinity",
+      "url": "https://kinoon.fi/esitysajat/arkipelag-ja-buffet-infinity?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2F3b91ddc5-4467-4e76-a6b5-a1d0ae6b3483.3703333ad0d9dcd0e8fcd1cab5d7def81b1624376a8ead42dfc68fd7242c7e2d.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Teatteri Union",
+          "url": "",
+          "html": "Teatteri Union"
+        }
+      ],
+      "imdb_rating": "N/A",
+      "imdb_votes": "N/A"
+    },
+    {
+      "title": "Uusin painajainen perheessä",
+      "search_title": "Uusin painajainen perheessä",
+      "url": "https://kinoon.fi/esitysajat/uusin-painajainen-perheessa?scope=helsinki",
+      "source": "Kinoon.fi",
+      "poster_url": "https://kinoon.fi/_next/image?url=https%3A%2F%2Fbqomlakoqzjwtrqzdvtl.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fposters%2Fc904da6c-13e8-4006-b66b-66c47734c882.2771a84e61747507be2679de15c9add45eb451448e8c9631be1a357c54c776ef.webp&w=2560&q=75",
+      "esityspaikat": [
+        {
+          "nimi": "Tennispalatsi Helsinki",
+          "url": "https://www.finnkino.fi/teatterit/tennispalatsi",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/tennispalatsi\" target=\"_blank\">Tennispalatsi Helsinki</a>"
+        },
+        {
+          "nimi": "BioRex Redi",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-redi/\" target=\"_blank\">BioRex Redi</a>"
+        },
+        {
+          "nimi": "BioRex Tripla",
+          "url": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
+          "html": "<a href=\"https://biorex.fi/elokuvateatterit/helsinki-tripla/\" target=\"_blank\">BioRex Tripla</a>"
+        },
+        {
+          "nimi": "Finnkino Itis",
+          "url": "https://www.finnkino.fi/teatterit/itis",
+          "html": "<a href=\"https://www.finnkino.fi/teatterit/itis\" target=\"_blank\">Finnkino Itis</a>"
+        },
+        {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        }
+      ],
+      "original_title": "Focker In-Law",
+      "year": "2026",
+      "plot": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
+      "genre": "Komedia, Romanssi",
+      "runtime": "105 min",
+      "imdb_id": "tt34966140",
+      "imdb_rating": "N/A",
+      "imdb_votes": "N/A"
     },
     {
       "title": "Elokuvan historia -luento: teuvo tulio ja suomalainen riippumaton elokuva",
@@ -2890,7 +3202,7 @@
         }
       ],
       "year": "2026",
-      "plot": "",
+      "plot": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
       "genre": "Komedia, Draama, Trilleri",
       "runtime": "141 min",
       "imdb_id": "tt36408401",
@@ -2944,54 +3256,6 @@
       "plot": "Liisa Akimofin pienelokuva Riikka Purrasta ja persuista. Akimof hommasi kameran ja pyöri Purran ja persujen maailmassa puoli vuotta elokuusta 2025 alkaen. Lopputuloksena syntyi vauhdikas, jopa hauska DIY-dokkari, jossa idealistinen vihervassari hämmästelee politiikan tekemisen arkea ampumaradalla, eduskunnassa, Brysselissä, turuilla ja toreilla. Elokuva syöksyy kriisistä toiseen ja kuulee myös antifasisteja, vassareita ja yksinäistä sivistysporvaria. Median graindaamiselle annetaan kasvot.",
       "genre": "Dokumentti",
       "runtime": "93 min",
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A"
-    },
-    {
-      "title": "Perhekino: Joulupukin Salainen Paja",
-      "search_title": "Perhekino: Joulupukin Salainen Paja",
-      "url": "https://www.kinot.fi/elokuva/perhekino-joulupukin-salainen-paja",
-      "source": "Kinot.fi",
-      "poster_url": null,
-      "esityspaikat": [
-        {
-          "nimi": "Kino Kulttuurimylly",
-          "url": "",
-          "html": "Kino Kulttuurimylly"
-        }
-      ],
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A"
-    },
-    {
-      "title": "Kari Juusosen juhlanäytös: Lyhytelokuvia",
-      "search_title": "Kari Juusosen juhlanäytös: Lyhytelokuvia",
-      "url": "https://www.kinot.fi/elokuva/kari-juusosen-juhlanaytos-lyhytelokuvia",
-      "source": "Kinot.fi",
-      "poster_url": null,
-      "esityspaikat": [
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
-        }
-      ],
-      "imdb_rating": "N/A",
-      "imdb_votes": "N/A"
-    },
-    {
-      "title": "KynnysKINO",
-      "search_title": "KynnysKINO",
-      "url": "https://www.kinot.fi/elokuva/kynnyskino",
-      "source": "Kinot.fi",
-      "poster_url": null,
-      "esityspaikat": [
-        {
-          "nimi": "WHS Union",
-          "url": "",
-          "html": "WHS Union"
-        }
-      ],
       "imdb_rating": "N/A",
       "imdb_votes": "N/A"
     }
