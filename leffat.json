@@ -1,5 +1,5 @@
 {
-  "paivitetty": "päivitetty 16.12.2026 klo 02.05",
+  "paivitetty": "päivitetty 18.12.2026 klo 12.18",
   "elokuvat": [
     {
       "title": "You Can See Everything",
@@ -9,9 +9,9 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
       "esityspaikat": [
         {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         },
         {
           "nimi": "Gilda",
@@ -19,9 +19,14 @@
           "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+          "nimi": "RIVIERA Kallio",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
+        },
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
         }
       ],
       "year": "2026",
@@ -30,7 +35,28 @@
       "runtime": "175 min",
       "imdb_id": "tt45368240",
       "imdb_rating": "8.6",
-      "imdb_votes": "90388"
+      "imdb_votes": "93766"
+    },
+    {
+      "title": "Die Hard (1988)",
+      "search_title": "Die Hard (1988)",
+      "url": "https://www.kinot.fi/elokuva/die-hard-1988",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tpS01NvZU4wA53SiWZsoGFya9cO.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "RIVIERA Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+        }
+      ],
+      "year": "1988",
+      "plot": "Korkealla, Los Angelesin kattojen yläpuolella, terroristiryhmä on vallannut pilvenpiirtäjän, ottanut sen työntekijöitä panttivangiksi ja julistaneet sodan. Mutta heiltä on jäänyt yksi ihminen huomaamatta... vapaata viettävä poliisi. Yksin... väsynyt... ja kaikkien ainoa toivo. Hän on New York Cityn etsivä John McClane, joka on hiljattain saapunut kaupunkiin viettämään joulua hänestä etääntyneen vaimonsa kanssa. Mutta McClanen odottaessa vaimon toimistojuhlien päättymistä, terroristit iskevät ja valtaavat rakennuksen. Terroristijohtaja Hans Gruberin ja tämän raa'an kätyrin kootessa panttivankeja McClane onnistuu poistumaan huomaamatta. Aseistettuna ainoastaan virka-aseellaan ja oveluudellaan, McClane alkaa yksinäisen sotansa.",
+      "genre": "Toiminta, Trilleri",
+      "runtime": "132 min",
+      "imdb_id": "tt0095016",
+      "imdb_rating": "8.2",
+      "imdb_votes": "1049355"
     },
     {
       "title": "La Bola Negra",
@@ -40,9 +66,29 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
       "esityspaikat": [
         {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
+          "nimi": "RIVIERA Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+        },
+        {
           "nimi": "Kino Engel",
           "url": "https://kinoengel.fi/",
           "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://kinotapiola.fi/",
+          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
         }
       ],
       "year": "2026",
@@ -51,7 +97,7 @@
       "runtime": "159 min",
       "imdb_id": "tt35511966",
       "imdb_rating": "8.1",
-      "imdb_votes": "22920"
+      "imdb_votes": "23745"
     },
     {
       "title": "Wild Horse Nine",
@@ -60,11 +106,6 @@
       "source": "Kinot.fi",
       "poster_url": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
       "esityspaikat": [
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://kinotapiola.fi/",
-          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
         {
           "nimi": "Gilda",
           "url": "https://www.kinogilda.fi/",
@@ -77,91 +118,115 @@
       "runtime": "117 min",
       "imdb_id": "tt15799564",
       "imdb_rating": "8.1",
-      "imdb_votes": "36161"
+      "imdb_votes": "36874"
     },
     {
-      "title": "Seniorikino: La Bola Negra",
-      "search_title": "Seniorikino: La Bola Negra",
-      "url": "https://www.kinot.fi/elokuva/seniorikino-la-bola-negra",
+      "title": "Dyyni: Osa kolme",
+      "search_title": "Dyyni: Osa kolme",
+      "url": "https://www.kinot.fi/elokuva/dyyni-osa-kolme",
       "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
       "esityspaikat": [
         {
-          "nimi": "Kino Kulttuurimylly",
-          "url": "",
-          "html": "Kino Kulttuurimylly"
-        }
-      ],
-      "year": "2026",
-      "plot": "",
-      "genre": "Draama, Sota",
-      "runtime": "159 min",
-      "imdb_id": "tt35511966",
-      "imdb_rating": "8.1",
-      "imdb_votes": "22920"
-    },
-    {
-      "title": "Club kid",
-      "search_title": "Club kid",
-      "url": "https://www.kinot.fi/elokuva/club-kid",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "esityspaikat": [
+          "nimi": "RIVIERA Kallio",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
+        },
+        {
+          "nimi": "RIVIERA Punavuori",
+          "url": "https://rivierakallio.fi/",
+          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+        },
         {
           "nimi": "Kino Konepaja",
           "url": "https://kinokonepaja.fi/",
           "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "",
-      "genre": "Komedia, Draama",
-      "runtime": "122 min",
-      "imdb_id": "tt38058097",
-      "imdb_rating": "8.1",
-      "imdb_votes": "7567"
-    },
-    {
-      "title": "Metallica ‘Master Of Puppets’ (40th Anniversary)",
-      "search_title": "Metallica ‘Master Of Puppets’ (40th Anniversary)",
-      "url": "https://www.kinot.fi/elokuva/metallica-master-of-puppets-40th-anniversary",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/eSCq6vr0TpdYE3LhEm8IErpcgka.jpg",
-      "esityspaikat": [
+        },
         {
           "nimi": "Gilda",
           "url": "https://www.kinogilda.fi/",
           "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://kinotapiola.fi/",
+          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        },
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
         }
       ],
-      "year": "2007",
-      "plot": "Recorded live in Canada in August 2012 and featured in the motion picture Metallica Through the Never.",
-      "genre": "Musiikki, Dokumentti",
-      "runtime": "52 min",
-      "imdb_id": "tt7584698",
-      "imdb_rating": "8.0",
-      "imdb_votes": "N/A"
+      "year": "2026",
+      "plot": "",
+      "genre": "Science fiction, Seikkailu",
+      "runtime": "150 min",
+      "imdb_id": "tt31378509",
+      "imdb_rating": "7.9",
+      "imdb_votes": "21144"
     },
     {
-      "title": "La Grazia",
-      "search_title": "La Grazia",
-      "url": "https://www.kinot.fi/elokuva/la-grazia",
+      "title": "Dune: Part Three",
+      "search_title": "Dune: Part Three",
+      "url": "https://www.kinot.fi/elokuva/dune-part-three",
       "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/g8x2zmPvlmYobahJRb7enPDa1ZU.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
       "esityspaikat": [
+        {
+          "nimi": "Cinema Sheryl",
+          "url": "",
+          "html": "Cinema Sheryl"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Science fiction, Seikkailu",
+      "runtime": "150 min",
+      "imdb_id": "tt31378509",
+      "imdb_rating": "7.9",
+      "imdb_votes": "21144"
+    },
+    {
+      "title": "Fatherland",
+      "search_title": "Fatherland",
+      "url": "https://www.kinot.fi/elokuva/fatherland",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://kinotapiola.fi/",
+          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        },
+        {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
         {
           "nimi": "Kino Engel",
           "url": "https://kinoengel.fi/",
           "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
+          "nimi": "Kino Myyri",
+          "url": "",
+          "html": "Kino Myyri"
         }
       ],
-      "year": "2025",
+      "year": "2026",
       "plot": "",
-      "genre": "Draama",
-      "runtime": "133 min",
-      "imdb_id": "tt34886821",
+      "genre": "Draama, Historia",
+      "runtime": "82 min",
+      "imdb_id": "tt37304295",
       "imdb_rating": "7.3",
-      "imdb_votes": "12504"
+      "imdb_votes": "7452"
     },
     {
       "title": "Me olemme Pariisin orkesteri",
@@ -182,59 +247,7 @@
       "runtime": "90 min",
       "imdb_id": "tt39183481",
       "imdb_rating": "7.2",
-      "imdb_votes": "101"
-    },
-    {
-      "title": "Wicker – Intohimosta punottu",
-      "search_title": "Wicker – Intohimosta punottu",
-      "url": "https://www.kinot.fi/elokuva/wicker-intohimosta-punottu",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "RIVIERA Kallio",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "",
-      "genre": "Romanssi, Fantasia, Komedia",
-      "runtime": "105 min",
-      "imdb_id": "tt29611136",
-      "imdb_rating": "7.2",
-      "imdb_votes": "18819"
-    },
-    {
-      "title": "Maan Laulu",
-      "search_title": "Maan Laulu",
-      "url": "https://www.kinot.fi/elokuva/maan-laulu",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7vGURPSEALjwPTBGEkaGwokVDrP.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Töölö",
-          "url": "https://kinotoolo.fi/",
-          "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
-        },
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        },
-        {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
-        }
-      ],
-      "year": "2023",
-      "plot": "",
-      "genre": "Dokumentti",
-      "runtime": "99 min",
-      "imdb_id": "tt23638508",
-      "imdb_rating": "7.1",
-      "imdb_votes": "1265"
+      "imdb_votes": "103"
     },
     {
       "title": "Kana",
@@ -247,11 +260,6 @@
           "nimi": "Cinema Orion",
           "url": "https://cinemaorion.fi/",
           "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        },
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
         }
       ],
       "year": "1995",
@@ -263,16 +271,37 @@
       "imdb_votes": "17"
     },
     {
-      "title": "Lapin sota",
-      "search_title": "Lapin sota",
-      "url": "https://www.kinot.fi/elokuva/lapin-sota",
+      "title": "Erikoisnäytös: Maan laulu",
+      "search_title": "Erikoisnäytös: Maan laulu",
+      "url": "https://www.kinot.fi/elokuva/erikoisnaytos-maan-laulu",
       "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bxUSBHaEDkk7FG4FXychnKdDRsZ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7vGURPSEALjwPTBGEkaGwokVDrP.jpg",
       "esityspaikat": [
         {
           "nimi": "Kino Myyri",
           "url": "",
           "html": "Kino Myyri"
+        }
+      ],
+      "year": "2023",
+      "plot": "",
+      "genre": "Dokumentti",
+      "runtime": "99 min",
+      "imdb_id": "tt23638508",
+      "imdb_rating": "7.1",
+      "imdb_votes": "1266"
+    },
+    {
+      "title": "Arne lähtee avaruuteen",
+      "search_title": "Arne lähtee avaruuteen",
+      "url": "https://www.kinot.fi/elokuva/arne-lahtee-avaruuteen",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/scu2CaaqSNhrBSkCfH4nLIFhtIW.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         },
         {
           "nimi": "Gilda",
@@ -281,12 +310,12 @@
         }
       ],
       "year": "2026",
-      "plot": "Nuori sotamies Heikki taistelee Karjalan kannaksella ystävänsä Paulin kanssa. Komppaniaan liittyy vankilasta vapautunut Arvo, jonka maailmankuva haastaa muiden käsitykset sodasta ja velvollisuudesta. Aselepo herättää toivon kotiinpaluusta, mutta pian selviää, että Suomen on käännyttävä entisiä saksalaisia liittolaisiaan vastaan Lapissa. Samaan aikaan Rovaniemellä saksalaisten tulkkina työskentelevä Saara joutuu valitsemaan tulevaisuutensa: jäädä Suomeen vai paeta Saksaan rakastettunsa, majuri Duisbergin, kanssa.",
-      "genre": "Draama, Historia, Sota",
-      "runtime": "155 min",
-      "imdb_id": "tt11947656",
+      "plot": "",
+      "genre": "Science fiction, Komedia, Draama",
+      "runtime": "100 min",
+      "imdb_id": "tt36958806",
       "imdb_rating": "7.1",
-      "imdb_votes": "943"
+      "imdb_votes": "242"
     },
     {
       "title": "Kerro kaikille",
@@ -307,149 +336,14 @@
       "runtime": "112 min",
       "imdb_id": "tt37355471",
       "imdb_rating": "7.0",
-      "imdb_votes": "296"
-    },
-    {
-      "title": "Two Seasons, Two Strangers",
-      "search_title": "Two Seasons, Two Strangers",
-      "url": "https://www.kinot.fi/elokuva/two-seasons-two-strangers",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/kdJ6IsweeNqx4gRcWWmCaX2bgeW.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
-        }
-      ],
-      "year": "2025",
-      "plot": "",
-      "genre": "Draama",
-      "runtime": "89 min",
-      "imdb_id": "tt37538491",
-      "imdb_rating": "6.8",
-      "imdb_votes": "984"
-    },
-    {
-      "title": "Dyyni: Osa kolme",
-      "search_title": "Dyyni: Osa kolme",
-      "url": "https://www.kinot.fi/elokuva/dyyni-osa-kolme",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/lm0pfF0HSLsSpFlhGCmR6Bhl8EE.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Gilda",
-          "url": "https://www.kinogilda.fi/",
-          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
-        },
-        {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
-        },
-        {
-          "nimi": "RIVIERA Kallio",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
-        },
-        {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        },
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://kinotapiola.fi/",
-          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
-        },
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        }
-      ],
-      "year": "2023",
-      "plot": "Louvresta Buckinghamin palatsiin, Pariisin katuojista La Rochellen piiritykseen... Uskonsotien jakamassa kuningaskunnassa, jota uhkaa brittiläinen hyökkäys, joukko miehiä ja naisia lyövät miekansa yhteen ja sitovat kohtalonsa Ranskan kohtaloon.",
-      "genre": "Seikkailu, Toiminta, Draama, Historia",
-      "runtime": "121 min",
-      "imdb_id": "tt12672536",
-      "imdb_rating": "6.7",
-      "imdb_votes": "28012"
-    },
-    {
-      "title": "Vinyl Sessions – Orion (Master of Puppets)",
-      "search_title": "Vinyl Sessions – Orion (Master of Puppets)",
-      "url": "https://www.kinot.fi/elokuva/vinyl-sessions-orion-master-of-puppets",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/N2ddXhBX5kqwA9flbm2yqFtX6b.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        }
-      ],
-      "year": "2024",
-      "plot": "Vilkkaan mielikuvituksen vaivaama poika kohtaa pelkonsa ja lähtee ikimuistoiselle matkalle yön selkään. Seurakseen hän saa hilpeän, jättimäisen olion nimeltä Pimeys.",
-      "genre": "Animaatio, Perhe, Komedia, Fantasia, Seikkailu",
-      "runtime": "90 min",
-      "imdb_id": "tt28066777",
-      "imdb_rating": "6.3",
-      "imdb_votes": "20154"
-    },
-    {
-      "title": "Autofiktio",
-      "search_title": "Autofiktio",
-      "url": "https://www.kinot.fi/elokuva/autofiktio",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tn50Bw2XMBaEHbXsLrutDPIQ6op.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "",
-      "genre": "Draama, Komedia",
-      "runtime": "111 min",
-      "imdb_id": "tt28088049",
-      "imdb_rating": "6.2",
-      "imdb_votes": "6617"
-    },
-    {
-      "title": "Dune: Part Three",
-      "search_title": "Dune: Part Three",
-      "url": "https://www.kinot.fi/elokuva/dune-part-three",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/a3q8NkM8uTh9E23VsbUOdDSbBeN.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Cinema Sheryl",
-          "url": "",
-          "html": "Cinema Sheryl"
-        }
-      ],
-      "year": "2024",
-      "plot": "",
-      "genre": "Animaatio, Science fiction, Toiminta",
-      "runtime": "99 min",
-      "imdb_id": "tt30150917",
-      "imdb_rating": "6.1",
-      "imdb_votes": "6203"
+      "imdb_votes": "297"
     },
     {
       "title": "Avengers: Doomsday",
       "search_title": "Avengers: Doomsday",
       "url": "https://www.kinot.fi/elokuva/avengers-doomsday",
       "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/cKUmTyXgmhv8cMRCY9RYTKcAeTn.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vDnMrO3dVzhtDjdw0hrasPoqdSR.jpg",
       "esityspaikat": [
         {
           "nimi": "Gilda",
@@ -457,28 +351,81 @@
           "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
         },
         {
-          "nimi": "Kino Töölö",
-          "url": "https://kinotoolo.fi/",
-          "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
-        },
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://kinotapiola.fi/",
-          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
+          "nimi": "Cinema Sheryl",
+          "url": "",
+          "html": "Cinema Sheryl"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Science fiction, Toiminta, Seikkailu",
+      "runtime": "152 min",
+      "imdb_id": "tt21357150",
+      "imdb_rating": "7.0",
+      "imdb_votes": "51605"
+    },
+    {
+      "title": "Eka Gei Sokari",
+      "search_title": "Eka Gei Sokari",
+      "url": "https://www.kinot.fi/elokuva/eka-gei-sokari",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jwjrcs4SF8Rhig80h5kpocnbL88.jpg",
+      "esityspaikat": [
         {
           "nimi": "Kino Myyri",
           "url": "",
           "html": "Kino Myyri"
         }
       ],
-      "year": "2008",
-      "plot": "Iso-Britannia 2007. \"Reaper virukseksi\" ristitty tappava tauti niittää tuhoa. Uhreja on jo satojatuhansia. Epätoivoinen hallitus evakuoi mahdollisimman monta eloonjäänyttä saastuneelta alueelta ja rakentaa sitten muurin, joka estää muiden pakenemisen. Kolmekymmentä vuotta myöhemmin muuri on edelleen pystyssä ja uhrit lähes unohdettuja, kunnes alkaa uusi epidemia. Hallitus päättää lähettää asiantuntijatiimin majuri Eden Sinclairin johdolla muurien sisäpuolelle etsimään vastalääkettä vitsaukseen.",
-      "genre": "Toiminta, Trilleri, Science fiction",
+      "year": "2026",
+      "plot": "",
+      "genre": "Draama, Historia",
+      "runtime": "115 min",
+      "imdb_id": "tt9866682",
+      "imdb_rating": "6.6",
+      "imdb_votes": "24"
+    },
+    {
+      "title": "Pikkuli ja Tähtipeura",
+      "search_title": "Pikkuli ja Tähtipeura",
+      "url": "https://www.kinot.fi/elokuva/pikkuli-ja-tahtipeura",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7L2tulrjRypEndPbX5zNesbwPEz.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Töölö",
+          "url": "https://kinotoolo.fi/",
+          "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "Pikkuli sekä muu Aurinkonummen metsän väki on valmistautumassa jouluun, mutta aikuiset alkavat riidellä ja peruvat koko joulun. Pikkuli ystävineen päättää pelastaa tilanteen ja lähtee lumiseen metsään löytääkseen avuksi tarujen Tähtipeuran. Revontulien loimutessa sinnikäs retkue kohtaa monia seikkailuja, tavoitteenaan pelastaa kaikkien joulu.",
+      "genre": "Animaatio, Perhe",
+      "runtime": "80 min",
+      "imdb_id": "tt48314447",
+      "imdb_rating": "6.6",
+      "imdb_votes": "21"
+    },
+    {
+      "title": "Katti hatussa",
+      "search_title": "Katti hatussa",
+      "url": "https://www.kinot.fi/elokuva/katti-hatussa",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Myyri",
+          "url": "",
+          "html": "Kino Myyri"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Animaatio, Fantasia, Seikkailu, Perhe, Komedia",
       "runtime": "108 min",
-      "imdb_id": "tt0483607",
-      "imdb_rating": "5.9",
-      "imdb_votes": "83016"
+      "imdb_id": "tt2321555",
+      "imdb_rating": "6.5",
+      "imdb_votes": "3149"
     },
     {
       "title": "Matka Piemonteen",
@@ -488,9 +435,9 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/f5c9wYasVdcuF2h1CYRbf9T34gY.jpg",
       "esityspaikat": [
         {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://rivierakallio.fi/",
-          "html": "<a href=\"https://rivierakallio.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+          "nimi": "Kino Kulttuurimylly",
+          "url": "",
+          "html": "Kino Kulttuurimylly"
         }
       ],
       "year": "2026",
@@ -499,7 +446,7 @@
       "runtime": null,
       "imdb_id": "tt38890302",
       "imdb_rating": "5.8",
-      "imdb_votes": "117"
+      "imdb_votes": "119"
     },
     {
       "title": "Minotaur",
@@ -509,24 +456,14 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/nwSYtZNc42WaqOzkMpSuZ4NElJr.jpg",
       "esityspaikat": [
         {
+          "nimi": "Gilda",
+          "url": "https://www.kinogilda.fi/",
+          "html": "<a href=\"https://www.kinogilda.fi/\" target=\"_blank\">Gilda</a>"
+        },
+        {
           "nimi": "Kino Engel",
           "url": "https://kinoengel.fi/",
           "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        },
-        {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        },
-        {
-          "nimi": "Kino Töölö",
-          "url": "https://kinotoolo.fi/",
-          "html": "<a href=\"https://kinotoolo.fi/\" target=\"_blank\">Kino Töölö</a>"
-        },
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
         }
       ],
       "year": "2006",
@@ -535,7 +472,39 @@
       "runtime": "93 min",
       "imdb_id": "tt0415160",
       "imdb_rating": "3.7",
-      "imdb_votes": "5668"
+      "imdb_votes": "5667"
+    },
+    {
+      "title": "Kuin lammas laatikossa",
+      "search_title": "Kuin lammas laatikossa",
+      "url": "https://www.kinot.fi/elokuva/kuin-lammas-laatikossa",
+      "source": "Kinot.fi",
+      "poster_url": null,
+      "esityspaikat": [
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        }
+      ],
+      "imdb_rating": "N/A",
+      "imdb_votes": "N/A"
+    },
+    {
+      "title": "Joulupukin salainen paja",
+      "search_title": "Joulupukin salainen paja",
+      "url": "https://www.kinot.fi/elokuva/joulupukin-salainen-paja",
+      "source": "Kinot.fi",
+      "poster_url": null,
+      "esityspaikat": [
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://kinotapiola.fi/",
+          "html": "<a href=\"https://kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        }
+      ],
+      "imdb_rating": "N/A",
+      "imdb_votes": "N/A"
     }
   ]
 }
