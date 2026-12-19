@@ -10,43 +10,41 @@ on:
 jobs:
   scrape-movies:
     runs-on: ubuntu-latest
-    
+
     permissions:
       contents: write
-    
+
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v3
+      uses: actions/checkout@v4
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
-      
+
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v5
       with:
         python-version: '3.12'
-        
-    - name: Cache dependencies
-      uses: actions/cache@v3
-      with:
-        path: ~/.cache/pip
-        key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
-        
+
     - name: Install dependencies
       run: |
-        pip install playwright beautifulsoup4 requests
-        playwright install chromium
-        playwright install-deps
-        
+        pip install requests
+
     - name: Run scraper
       env:
         OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
         TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
       run: |
         python leffat.py
-        
+
     - name: Commit and push if changed
       run: |
         git config --global user.name 'GitHub Actions Bot'
         git config --global user.email 'actions@github.com'
         git add leffat.json
-        git diff --quiet && git diff --staged --quiet || (git commit -m "🎬 Päivitetty $(date +'%Y-%m-%d %H:%M')" && git push)
+        if git diff --staged --quiet; then
+          echo "Ei muutoksia leffat.json-tiedostossa."
+        else
+          git commit -m "🎬 Päivitetty $(date +'%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
+          git push
+        fi
