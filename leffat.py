@@ -1,17 +1,32 @@
-import os
-import sys
+import csv
+import gzip
+import html
 import json
+import os
 import re
+import sys
+import time
 import urllib.parse
 from datetime import datetime
-from bs4 import BeautifulSoup
-import requests
-import gzip
-import csv
-from playwright.sync_api import sync_playwright
+from zoneinfo import ZoneInfo
 
-OMDB_API_KEY = os.getenv('OMDB_API_KEY')
-TMDB_API_KEY = os.getenv('TMDB_API_KEY')
+import requests
+
+OMDB_API_KEY = os.getenv("OMDB_API_KEY")
+TMDB_API_KEY = os.getenv("TMDB_API_KEY")
+
+KINOT_BASE = "https://www.kinot.fi"
+KINOT_SHOWS_API = f"{KINOT_BASE}/wp-json/kinot-shows/v1"
+KINOT_MOVIES_API = f"{KINOT_BASE}/wp-json/kinot-movies/v1"
+
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+)
+
+MIN_MOVIES_ABS = 25
+MIN_RATIO_OF_PREV = 0.40
+PREV_CHECK_THRESHOLD = 50
 
 THEATRE_URL_MAP = {
     "Tennispalatsi": "https://www.finnkino.fi/teatterit/tennispalatsi",
@@ -27,94 +42,179 @@ THEATRE_URL_MAP = {
     "Regina": "https://kinoregina.fi/",
     "Kino Engel": "https://kinoengel.fi/",
     "Engel": "https://kinoengel.fi/",
-    "Riviera Kallio": "https://rivierakallio.fi/",
-    "Riviera Punavuori": "https://rivierakallio.fi/",
-    "Riviera": "https://rivierakallio.fi/",
+    "Riviera Kallio": "https://www.rivieracinemas.fi/",
+    "Riviera Punavuori": "https://www.rivieracinemas.fi/",
+    "Riviera": "https://www.rivieracinemas.fi/",
     "Kino Konepaja": "https://kinokonepaja.fi/",
-    "BioRex Tripla": "https://biorex.fi/elokuvateatterit/helsinki-tripla/",
-    "BioRex Redi": "https://biorex.fi/elokuvateatterit/helsinki-redi/",
-    "BioRex Lasipalatsi": "https://biorex.fi/elokuvateatterit/helsinki-lasipalatsi/",
+    "BioRex Tripla": "https://biorex.fi/elokuvateatterit/biorex-tripla-helsinki/",
+    "BioRex Redi": "https://biorex.fi/elokuvateatterit/biorex-redi-helsinki/",
     "Bio Rex": "https://biorex.fi/",
-    "Kino Tapiola": "https://kinotapiola.fi/",
-    "Kino Töölö": "https://kinotoolo.fi/",
+    "Kino Tapiola": "https://www.kinotapiola.fi/",
+    "Kino Töölö": "https://korjaamokino.fi/",
+    "Korjaamo Kino": "https://korjaamokino.fi/",
     "Kino K-13": "https://kino-k13.fi/",
-    "Gilda": "https://www.kinogilda.fi/",
-    "Korjaamo Kino": "https://korjaamo.fi/kino/",
-    "Kino Laika": "https://kinolaika.fi/"
+    "Kino Laika": "https://kinolaika.fi/",
 }
+
+EVENT_PREFIX_PATTERN = re.compile(
+    r"^(?:"
+    r"NV\d*\s*[:\-–]\s*|"
+    r"Night\s+Visions(?:\s+\d+)?\s*[:\-–]\s*|"
+    r"R&A\s*[:\-–]\s*|"
+    r"KAVI(?:\s+esittää)?\s*[:\-–]\s*|"
+    r"Kino\s*[:\-–]\s*|"
+    r"Päätöselokuva\s*[:\-–]\s*|"
+    r"Avajaiselokuva\s*[:\-–]\s*|"
+    r"Yllätyselokuva\s*[:\-–]\s*|"
+    r"Erikoisnäytös\s*[:\-–]\s*|"
+    r"Ennakkonäytös\s*[:\-–]\s*|"
+    r"Tekijätorstai\s*[:\-–]\s*|"
+    r"Klassikko(?:näytös)?\s*[:\-–]\s*|"
+    r"Kuukauden\s+elokuva\s*[:\-–]\s*|"
+    r"Senioribio\s*[:\-–]\s*|"
+    r"Seniorikino\s*[:\-–]\s*|"
+    r"Junior\s+Cin[eé]\s*[:\-–]\s*|"
+    r"Vauvakino\s*[:\-–]\s*"
+    r")+",
+    flags=re.IGNORECASE,
+)
+
+SORTED_THEATRE_KEYS = sorted(THEATRE_URL_MAP.keys(), key=len, reverse=True)
+
+
+def make_session():
+    s = requests.Session()
+    s.headers.update(
+        {
+            "User-Agent": USER_AGENT,
+            "Accept": "application/json,text/html,*/*;q=0.8",
+            "Accept-Language": "fi-FI,fi;q=0.9,en;q=0.8",
+        }
+    )
+    return s
+
+
+def get_json(session, url, params=None, timeout=20, retries=2):
+    last_err = None
+    for attempt in range(retries + 1):
+        try:
+            resp = session.get(url, params=params, timeout=timeout)
+            resp.raise_for_status()
+            return resp.json()
+        except Exception as e:
+            last_err = e
+            if attempt < retries:
+                time.sleep(0.6 * (attempt + 1))
+    raise last_err
+
 
 def resolve_theatre_url(name, direct_url=None):
     if direct_url and direct_url.startswith("http"):
         return direct_url
-    for key, url in THEATRE_URL_MAP.items():
-        if key.lower() in name.lower():
-            return url
-    return direct_url if direct_url else ""
+    n_low = (name or "").lower()
+    for key in SORTED_THEATRE_KEYS:
+        if key.lower() in n_low:
+            return THEATRE_URL_MAP[key]
+    return ""
+
+
+def build_venue_obj(theatre_name):
+    clean_name = re.sub(r"\s+", " ", str(theatre_name or "").replace(">", "")).strip()
+    if not clean_name:
+        return None
+    theatre_url = resolve_theatre_url(clean_name)
+    return {
+        "nimi": clean_name,
+        "url": theatre_url,
+        "html": (
+            f'<a href="{html.escape(theatre_url, quote=True)}" target="_blank">'
+            f"{html.escape(clean_name)}</a>"
+            if theatre_url
+            else html.escape(clean_name)
+        ),
+    }
+
 
 def is_invalid_title(title):
     if not title:
         return True
-    t = title.strip().lower()
+    t = str(title).strip().lower()
     return "juliste uupuu" in t or t in {"ei julistetta", "n/a"}
+
+
+def has_event_prefix(title):
+    return bool(EVENT_PREFIX_PATTERN.match((title or "").strip()))
+
+
+def extract_year_and_clean_title(raw_title):
+    """Poistaa lopusta suluissa olevan vuosiluvun, esim. 'Die Hard (1988)' -> ('Die Hard', '1988')."""
+    t = re.sub(r"\s+", " ", html.unescape(str(raw_title or ""))).strip()
+    year = None
+    m = re.search(r"\s*\((19\d{2}|20\d{2})\)\s*$", t)
+    if m:
+        candidate_title = t[: m.start()].strip(" -–—")
+        if len(candidate_title) >= 2:
+            t = candidate_title
+            year = m.group(1)
+    return t, year
+
+
+def clean_html_text(raw_html, max_len=420):
+    if not raw_html:
+        return None
+    txt = re.sub(r"<[^>]+>", " ", str(raw_html))
+    txt = re.sub(r"\s+", " ", html.unescape(txt)).strip()
+    if not txt:
+        return None
+    if len(txt) > max_len:
+        txt = txt[: max_len - 3].rsplit(" ", 1)[0].rstrip(".,;:") + "..."
+    return txt
+
+
+def extract_poster_url(poster_obj):
+    raw = ""
+    if isinstance(poster_obj, dict):
+        raw = poster_obj.get("url") or ""
+    elif isinstance(poster_obj, str):
+        raw = poster_obj
+    raw = raw.strip()
+    if not raw:
+        return None
+    full = urllib.parse.urljoin(f"{KINOT_BASE}/", raw)
+    low = full.lower()
+    if "notavailable" in low or "placeholder" in low:
+        return None
+    return full
+
 
 def clean_title_for_search(title):
     if not title:
         return ""
-    
-    # 1. Poistetaan sulkeissa ja hakasulkeissa olevat lisätiedot, esim. (ennakkokuuntelu)
-    cleaned = re.sub(r'[\(\[].*?[\)\]]', '', title)
-
-    # 2. Poistetaan tunnetut festivaali-, sarja- ja erikoisnäytösetuliitteet alusta (myös ketjutettuna)
-    prefix_pattern = re.compile(
-        r'^(?:'
-        r'NV\d*\s*[:\-–]\s*|'
-        r'Night\s+Visions(?:\s+\d+)?\s*[:\-–]\s*|'
-        r'R&A\s*[:\-–]\s*|'
-        r'KAVI(?:\s+esittää)?\s*[:\-–]\s*|'
-        r'Kino\s*[:\-–]\s*|'
-        r'Päätöselokuva\s*[:\-–]\s*|'
-        r'Avajaiselokuva\s*[:\-–]\s*|'
-        r'Yllätyselokuva\s*[:\-–]\s*|'
-        r'Erikoisnäytös\s*[:\-–]\s*|'
-        r'Ennakkonäytös\s*[:\-–]\s*|'
-        r'Tekijätorstai\s*[:\-–]\s*|'
-        r'Klassikko(?:näytös)?\s*[:\-–]\s*|'
-        r'Kuukauden\s+elokuva\s*[:\-–]\s*|'
-        r'Senioribio\s*[:\-–]\s*|'
-        r'Vauvakino\s*[:\-–]\s*'
-        r')+',
-        flags=re.IGNORECASE
-    )
-    cleaned = prefix_pattern.sub('', cleaned)
-
-    # 3. Poistetaan lopusta oheistapahtumat, esim. "& Renny Harlin Masterclass"
+    cleaned = re.sub(r"[\(\[].*?[\)\]]", "", str(title))
+    cleaned = EVENT_PREFIX_PATTERN.sub("", cleaned)
     cleaned = re.sub(
-        r'\s+(?:&|\+)\s+.*?(?:masterclass|keskustelu|tekijävierailu|q&a|live).*$',
-        '',
+        r"\s+(?:&|\+)\s+.*?(?:masterclass|keskustelu|tekijävierailu|q&a|live).*$",
+        "",
         cleaned,
-        flags=re.IGNORECASE
+        flags=re.IGNORECASE,
     )
-
-    # 4. Poistetaan formaatti- ja tekniikkamerkinnät (2D, 3D, 4K, IMAX, dub, jne.)
     cleaned = re.sub(
-        r'\b(2D|3D|4K|IMAX|dub|dubattu|orig|kavi|sing-along|preview|ennakko|restauroitu|restoration)\b',
-        '',
+        r"\b(2D|3D|4K|IMAX|dub|dubattu|orig|kavi|sing-along|preview|ennakko|restauroitu|restoration)\b",
+        "",
         cleaned,
-        flags=re.IGNORECASE
+        flags=re.IGNORECASE,
     )
-
-    # 5. Siistitään ylimääräiset välilyönnit ja reunaviivat
-    cleaned = re.sub(r'\s+', ' ', cleaned).strip(' -–—:/')
+    cleaned = re.sub(r"\s+", " ", cleaned).strip(" -–—:/")
     return cleaned
 
+
 def build_search_titles(raw_title, original_title=None):
-    """Generoi hakuvaihtoehdot tärkeysjärjestyksessä."""
     candidates = []
 
     def add_candidate(t):
         if not t:
             return
-        c = t.strip(' -–—:/')
+        c = t.strip(" -–—:/")
         if len(c) >= 2 and c.lower() not in [x.lower() for x in candidates]:
             candidates.append(c)
 
@@ -126,267 +226,356 @@ def build_search_titles(raw_title, original_title=None):
     if fin_clean:
         add_candidate(fin_clean)
 
-    # Jos nimessä on teemasarjan numero + kaksoispiste (esim. "Verenimijät 2: Fascination")
-    series_match = re.match(r'^.+?\s+\d+\s*:\s*(.+)$', fin_clean)
+    series_match = re.match(r"^.+?\s+\d+\s*:\s*(.+)$", fin_clean)
     if series_match:
         add_candidate(series_match.group(1))
 
-    # Jos nimessä on väliviivalla erotettu kaksoisnimi (esim. "Gaua - The Night" tai "Wicker - Intohimosta punottu")
     for base in [orig_clean, fin_clean]:
         if not base:
             continue
-        if re.search(r'\s+[-–—]\s+', base):
-            parts = [p.strip() for p in re.split(r'\s+[-–—]\s+', base) if p.strip()]
+        if re.search(r"\s+[-–—]\s+", base):
+            parts = [p.strip() for p in re.split(r"\s+[-–—]\s+", base) if p.strip()]
             for p in parts:
                 if len(p) >= 3:
                     add_candidate(p)
-        if ':' in base:
-            parts = [p.strip() for p in base.split(':') if p.strip()]
-            # Kokeillaan sekä loppuosaa (esim. teemasarjan jälkeen) että alkuosaa (esim. pääotsikko ennen alaotsikkoa)
+        if ":" in base:
+            parts = [p.strip() for p in base.split(":") if p.strip()]
             if len(parts) >= 2:
                 add_candidate(parts[-1])
                 add_candidate(parts[0])
 
     return candidates
 
-def get_kinoon_movies(page):
-    print("Haetaan Kinoon.fi elokuvia...")
-    movies, seen_titles = [], set()
-    try:
-        page.goto("https://kinoon.fi/helsinki/elokuvat-ja-esitysajat", wait_until="networkidle", timeout=45000)
-        
-        # Hyväksytään evästeet kerran heti alussa
+
+def add_venue_unique(movie, theatre_name):
+    venue = build_venue_obj(theatre_name)
+    if not venue:
+        return
+    existing = {v["nimi"].strip().lower() for v in movie.get("esityspaikat", [])}
+    if venue["nimi"].strip().lower() not in existing:
+        movie.setdefault("esityspaikat", []).append(venue)
+
+
+def make_movie_record(raw_title, slug="", source="Kinot.fi", poster_url=None, fallback_plot=None):
+    display_title, title_year = extract_year_and_clean_title(raw_title)
+    page_url = f"{KINOT_BASE}/elokuva/{slug}/" if slug else ""
+    rec = {
+        "title": display_title,
+        "search_title": display_title,
+        "url": page_url,
+        "source": source,
+        "poster_url": poster_url,
+        "esityspaikat": [],
+    }
+    if title_year:
+        rec["year"] = title_year
+    if fallback_plot:
+        rec["_fallback_plot"] = fallback_plot
+    return rec
+
+
+def fetch_kinot_movies(session):
+    print("Haetaan Kinot.fi-elokuvat ja näytökset REST API:sta...")
+    movies_raw = get_json(session, f"{KINOT_SHOWS_API}/movies", timeout=20)
+    if not isinstance(movies_raw, list) or not movies_raw:
+        raise RuntimeError(f"Kinot.fi /movies palautti odottamattoman vastauksen: {type(movies_raw).__name__}")
+
+    dates_raw = get_json(session, f"{KINOT_SHOWS_API}/dates", timeout=20)
+    if not isinstance(dates_raw, list) or not dates_raw:
+        raise RuntimeError(f"Kinot.fi /dates palautti odottamattoman vastauksen: {type(dates_raw).__name__}")
+
+    dates = [d.get("date") for d in dates_raw if isinstance(d, dict) and d.get("date")]
+    movies_by_slug = {}
+
+    for item in movies_raw:
+        if not isinstance(item, dict):
+            continue
+        title = item.get("movie_title") or ""
+        slug = (item.get("movie_slug") or "").strip()
+        if is_invalid_title(title):
+            continue
+        key = slug or re.sub(r"\s+", "-", title.lower())
+        if key not in movies_by_slug:
+            movies_by_slug[key] = make_movie_record(title, slug=slug, source="Kinot.fi")
+
+    print(f" -> /movies: {len(movies_by_slug)} elokuvaa, /dates: {len(dates)} päivää")
+
+    failed_dates = 0
+    total_shows = 0
+    limit = 200
+
+    for d_str in dates:
+        offset = 0
+        seen_show_ids = set()
         try:
-            btn = page.locator('button', has_text=re.compile(r"Hyväksy|Salli|Kyllä|Accept", re.IGNORECASE)).first
-            if btn.is_visible(timeout=3000):
-                btn.click()
-                page.wait_for_timeout(500)
-        except Exception:
-            pass
+            for _ in range(10):
+                batch = get_json(
+                    session,
+                    f"{KINOT_SHOWS_API}/shows",
+                    params={"limit": limit, "offset": offset, "theater": "all", "date": d_str},
+                    timeout=20,
+                )
+                if not isinstance(batch, list) or not batch:
+                    break
 
-        page.wait_for_selector('[data-film-card-id]', timeout=20000)
-        
-        prev_height = 0
-        for _ in range(10):
-            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-            page.wait_for_timeout(1000)
-            curr_height = page.evaluate("document.body.scrollHeight")
-            if curr_height == prev_height:
-                break
-            prev_height = curr_height
+                new_in_batch = 0
+                for sh in batch:
+                    if not isinstance(sh, dict):
+                        continue
+                    sid = sh.get("id")
+                    if sid is not None:
+                        sid_s = str(sid)
+                        if sid_s in seen_show_ids:
+                            continue
+                        seen_show_ids.add(sid_s)
+                    new_in_batch += 1
+                    total_shows += 1
 
-        soup = BeautifulSoup(page.content(), 'html.parser')
-        
-        for card in soup.find_all('div', attrs={'data-film-card-id': True}):
-            try:
-                link = card.find('a')
-                if not link:
-                    continue
-                
-                title = ""
-                img = card.find('img')
-                
-                # 1. Kuvan alt-teksti (kunhan ei ole "Juliste uupuu")
-                if img and img.get('alt') and not is_invalid_title(img.get('alt')):
-                    title = img['alt'].strip()
-                
-                # 2. Varsinaiset otsikkotagit (h1-h4) ennen p/span-elementtejä
-                if not title:
-                    heading = card.find(['h1', 'h2', 'h3', 'h4'])
-                    if heading and not is_invalid_title(heading.get_text(strip=True)):
-                        title = heading.get_text(strip=True)
-                
-                # 3. Varalla p/span, mutta ohitetaan "Juliste uupuu :(" ja ikärajat
-                if not title:
-                    for elem in card.find_all(['p', 'span']):
-                        txt = elem.get_text(strip=True)
-                        if txt and not is_invalid_title(txt) and len(txt) > 2:
-                            title = txt
-                            break
-                
-                if is_invalid_title(title) or title in seen_titles:
-                    continue
-                
-                seen_titles.add(title)
-                url = "https://kinoon.fi" + link.get('href', '')
-                
-                poster_url = img.get('src', '') if img else ''
-                if poster_url and not poster_url.startswith('http'):
-                    poster_url = "https://kinoon.fi" + poster_url
-                
-                movies.append({
-                    "title": title,
-                    "search_title": title,
-                    "url": url,
-                    "source": "Kinoon.fi",
-                    "poster_url": poster_url or None,
-                    "esityspaikat": []
-                })
-            except Exception:
-                continue
-    except Exception as e:
-        print(f"Virhe Kinoon.fi datan haussa: {e}")
-    return movies
-
-def get_kinot_movies(page):
-    print("Haetaan Kinot.fi elokuvia...")
-    movies = []
-    try:
-        page.goto("https://www.kinot.fi/", wait_until="networkidle", timeout=30000)
-        page.wait_for_selector('.show-item', timeout=15000)
-        soup = BeautifulSoup(page.content(), 'html.parser')
-        
-        for item in soup.find_all('div', class_='show-item'):
-            try:
-                link_elem = item.find('a')
-                url = "https://www.kinot.fi" + link_elem['href'] if link_elem and link_elem.has_attr('href') else ""
-                text_wrapper = item.find('div', class_='text-wrapper')
-                if not text_wrapper:
-                    continue
-                texts = list(text_wrapper.stripped_strings)
-                if len(texts) >= 3:
-                    title, theatre_name = texts[0], texts[2].replace('>', '').strip()
+                    title = sh.get("movie_title") or ""
+                    slug = (sh.get("movie_slug") or "").strip()
                     if is_invalid_title(title):
                         continue
-                    theatre_url = resolve_theatre_url(theatre_name)
-                    movies.append({
-                        "title": title,
-                        "search_title": title,
-                        "url": url,
-                        "source": "Kinot.fi",
-                        "poster_url": None,
-                        "esityspaikat": [{
-                            "nimi": theatre_name,
-                            "url": theatre_url,
-                            "html": f'<a href="{theatre_url}" target="_blank">{theatre_name}</a>' if theatre_url else theatre_name
-                        }]
-                    })
-            except Exception:
-                continue
-    except Exception as e:
-        print(f"Virhe Kinot.fi datan haussa: {e}")
-    return movies
+                    key = slug or re.sub(r"\s+", "-", title.lower())
+                    if key not in movies_by_slug:
+                        movies_by_slug[key] = make_movie_record(title, slug=slug, source="Kinot.fi")
 
-def get_kinoon_details(page, movie_url):
-    venues, original_title, year, seen_venues = [], None, None, set()
-    try:
-        page.goto(movie_url, wait_until="domcontentloaded", timeout=15000)
-        try:
-            page.wait_for_selector('h1, .fdp-reveal-title', timeout=4000)
-        except Exception:
-            pass
-        
-        soup = BeautifulSoup(page.content(), 'html.parser')
-        for div in soup.find_all('div', class_=lambda x: x and 'flex items-center gap-3 px-3 py-3' in x):
-            theatre_span = div.find('span', class_=lambda x: x and 'text-zinc-200' in x)
-            if theatre_span:
-                t_name = theatre_span.get_text(strip=True)
-                if t_name not in seen_venues:
-                    seen_venues.add(t_name)
-                    t_link = resolve_theatre_url(t_name)
-                    venues.append({
-                        "nimi": t_name,
-                        "url": t_link,
-                        "html": f'<a href="{t_link}" target="_blank">{t_name}</a>' if t_link else t_name
-                    })
-        
-        title_container = soup.find('div', class_=lambda x: x and 'fdp-reveal-title' in x)
-        if title_container:
-            for sub in title_container.find_all(['span', 'p'], class_=lambda x: x and ('text-zinc-200' in x or 'text-zinc-300' in x)):
-                sub_text = sub.get_text(strip=True)
-                # Varmistetaan ettei alkuperäisnimeksi napata pelkkää vuosilukua tai kestoa
-                if sub_text and not re.match(r'^\d{4}$', sub_text) and not re.search(r'\b\d+\s*min\b', sub_text.lower()):
-                    original_title = sub_text
+                    rec = movies_by_slug[key]
+                    if not rec.get("poster_url"):
+                        p_url = extract_poster_url(sh.get("movie_poster"))
+                        if p_url:
+                            rec["poster_url"] = p_url
+                    if not rec.get("_fallback_plot"):
+                        desc = clean_html_text(sh.get("movie_description"))
+                        if desc:
+                            rec["_fallback_plot"] = desc
+
+                    t_title = sh.get("theater_title")
+                    if t_title:
+                        add_venue_unique(rec, t_title)
+
+                if len(batch) < limit or new_in_batch == 0:
                     break
-            
-            # Poistetaan pääotsikko ennen vuosiluvun etsimistä (jotta esim. "TC 2000" ei tulkitse vuotta 2000 julkaisuvuodeksi)
-            h1_text = title_container.find('h1').get_text() if title_container.find('h1') else ""
-            meta_text = title_container.get_text().replace(h1_text, "")
-            year_match = re.search(r'\b(19\d{2}|20\d{2})\b', meta_text)
-            if year_match:
-                year = year_match.group(0)
-    except Exception:
-        pass
-    return venues, original_title, year
+                offset += len(batch)
+        except Exception as e:
+            failed_dates += 1
+            print(f"  [!] Kinot.fi päivä {d_str} epäonnistui: {e}")
+
+    print(f" -> Näytöskutsuista luettu {total_shows} näytöstä ({failed_dates} epäonnistunutta päivää).")
+
+    if dates and failed_dates > len(dates) // 2:
+        raise RuntimeError(f"Liian moni Kinot.fi-päivähaku epäonnistui ({failed_dates}/{len(dates)}).")
+
+    # Täydennetään puuttuvat julisteet/esityspaikat suoraan slugilla (älä käytä ?id=-parametria!)
+    patched = 0
+    for key, rec in movies_by_slug.items():
+        slug = ""
+        if rec.get("url") and "/elokuva/" in rec["url"]:
+            slug = rec["url"].rstrip("/").split("/")[-1]
+        if not slug:
+            continue
+
+        if not rec.get("poster_url") or not rec.get("_fallback_plot"):
+            try:
+                detail = get_json(session, f"{KINOT_MOVIES_API}/movie", params={"slug": slug}, timeout=15)
+                if isinstance(detail, dict) and detail.get("movie_slug") == slug:
+                    if not rec.get("poster_url"):
+                        p_url = extract_poster_url(detail.get("movie_poster"))
+                        if p_url:
+                            rec["poster_url"] = p_url
+                    if not rec.get("_fallback_plot"):
+                        desc = clean_html_text(detail.get("movie_description"))
+                        if desc:
+                            rec["_fallback_plot"] = desc
+                    patched += 1
+            except Exception:
+                pass
+
+        if not rec.get("esityspaikat"):
+            try:
+                m_shows = get_json(session, f"{KINOT_MOVIES_API}/shows", params={"movie_slug": slug}, timeout=15)
+                if isinstance(m_shows, dict):
+                    for day_list in m_shows.values():
+                        if isinstance(day_list, list):
+                            for sh in day_list:
+                                if isinstance(sh, dict) and sh.get("theater_title"):
+                                    add_venue_unique(rec, sh["theater_title"])
+            except Exception:
+                pass
+
+    if patched:
+        print(f" -> Täydennetty juliste/kuvaustiedot {patched} elokuvalle /movie?slug= -haulla.")
+
+    return list(movies_by_slug.values())
+
+
+def merge_movie_records(primary, other):
+    existing_theatres = {v["nimi"].strip().lower() for v in primary.get("esityspaikat", [])}
+    for venue in other.get("esityspaikat", []):
+        v_key = venue["nimi"].strip().lower()
+        if v_key not in existing_theatres:
+            primary.setdefault("esityspaikat", []).append(venue)
+            existing_theatres.add(v_key)
+
+    for field in ("poster_url", "url", "year", "plot", "genre", "runtime", "_fallback_plot"):
+        if not primary.get(field) and other.get(field):
+            primary[field] = other[field]
+
+    if parse_rating_float(primary.get("imdb_rating")) < parse_rating_float(other.get("imdb_rating")):
+        primary["imdb_rating"] = other.get("imdb_rating")
+        primary["imdb_votes"] = other.get("imdb_votes")
+
 
 def merge_duplicates(movie_list):
-    merged = {}
+    """Yhdistää duplikaatit ennen API-hakuja siivotun nimen perusteella."""
+    groups = {}
     for movie in movie_list:
         if is_invalid_title(movie.get("title")):
             continue
         key = clean_title_for_search(movie["search_title"]).lower()
         if not key or is_invalid_title(key):
             continue
-            
-        if key in merged:
-            existing_theatres = {t["nimi"] for t in merged[key].get("esityspaikat", [])}
-            for venue in movie.get("esityspaikat", []):
-                if venue["nimi"] not in existing_theatres:
-                    merged[key]["esityspaikat"].append(venue)
-                    existing_theatres.add(venue["nimi"])
-            if not merged[key]["poster_url"] and movie["poster_url"]:
-                merged[key]["poster_url"] = movie["poster_url"]
-            if not merged[key].get("url") and movie.get("url"):
-                merged[key]["url"] = movie["url"]
-        else:
-            merged[key] = movie
-    return list(merged.values())
+        groups.setdefault(key, []).append(movie)
 
-def load_imdb_ratings():
+    merged = []
+    for items in groups.values():
+        items.sort(
+            key=lambda m: (
+                has_event_prefix(m.get("title")),
+                not bool(m.get("poster_url")),
+                -len(m.get("esityspaikat", [])),
+                len(m.get("title") or ""),
+            )
+        )
+        base = dict(items[0])
+        base["esityspaikat"] = list(items[0].get("esityspaikat", []))
+        for other in items[1:]:
+            merge_movie_records(base, other)
+        merged.append(base)
+    return merged
+
+
+def merge_duplicates_by_imdb_id(movie_list):
+    """Yhdistää saman IMDb-tunnuksen jakavat erikieliset kortit (esim. Dyyni / Dune)."""
+    by_imdb = {}
+    without_imdb = []
+    merged_groups = 0
+
+    for movie in movie_list:
+        imdb_id = str(movie.get("imdb_id") or "").strip()
+        if re.fullmatch(r"tt\d+", imdb_id):
+            by_imdb.setdefault(imdb_id, []).append(movie)
+        else:
+            without_imdb.append(movie)
+
+    result = []
+    for imdb_id, items in by_imdb.items():
+        if len(items) == 1:
+            result.append(items[0])
+            continue
+        merged_groups += 1
+        titles_seen = [m.get("title") for m in items]
+        items.sort(
+            key=lambda m: (
+                has_event_prefix(m.get("title")),
+                not bool(m.get("poster_url")),
+                -len(m.get("esityspaikat", [])),
+                len(m.get("title") or ""),
+            )
+        )
+        base = dict(items[0])
+        base["esityspaikat"] = list(items[0].get("esityspaikat", []))
+        for other in items[1:]:
+            merge_movie_records(base, other)
+        print(f"  🔗 Yhdistetty IMDb {imdb_id}: {titles_seen} -> '{base['title']}' ({len(base['esityspaikat'])} paikkaa)")
+        result.append(base)
+
+    result.extend(without_imdb)
+    if merged_groups:
+        print(f" -> Yhdistettiin yhteensä {merged_groups} duplikaattiryhmää IMDb-tunnuksen perusteella.")
+    return result
+
+
+def parse_rating_float(val):
+    if val is None:
+        return -1.0
+    s = str(val).strip().replace(",", ".")
+    if not s or s.upper() == "N/A":
+        return -1.0
+    try:
+        return float(s)
+    except ValueError:
+        return -1.0
+
+
+def parse_votes_int(val):
+    if val is None:
+        return 0
+    s = str(val).strip().replace(",", "").replace(" ", "")
+    if not s or s.upper() == "N/A":
+        return 0
+    try:
+        return int(s)
+    except ValueError:
+        return 0
+
+
+def load_imdb_ratings(session):
     print("\n📥 Ladataan IMDb:n virallista arvosanatietokantaa (n. 7 MB)...")
     url = "https://datasets.imdbws.com/title.ratings.tsv.gz"
-    res = requests.get(url, timeout=30)
-    content = gzip.decompress(res.content).decode('utf-8')
+    res = session.get(url, timeout=45)
+    res.raise_for_status()
+    content = gzip.decompress(res.content).decode("utf-8")
     ratings = {}
-    reader = csv.reader(content.splitlines(), delimiter='\t')
-    next(reader)
+    reader = csv.reader(content.splitlines(), delimiter="\t")
+    next(reader, None)
     for row in reader:
         if len(row) == 3:
             ratings[row[0]] = {"rating": row[1], "votes": row[2]}
     print(f"✅ Ladattu arvosanat {len(ratings):,} elokuvalle/sarjalle!")
     return ratings
 
-def search_tmdb_best_match(search_title, expected_year, ratings_db):
-    """Hakee TMDB:stä ja suosii osumaa, jolta löytyy IMDb-tunniste ja arvosana."""
+
+def search_tmdb_best_match(session, search_title, expected_year, ratings_db):
     if not TMDB_API_KEY:
         return None
     try:
         search_params = {"api_key": TMDB_API_KEY, "query": search_title, "language": "fi-FI"}
         if expected_year:
             search_params["primary_release_year"] = expected_year
-        
-        res = requests.get("https://api.themoviedb.org/3/search/movie", params=search_params, timeout=5).json()
+
+        res = session.get("https://api.themoviedb.org/3/search/movie", params=search_params, timeout=10).json()
         results = res.get("results") or []
 
-        # Jos vuodella rajattu haku ei tuota tulosta, haetaan ilman vuodelle pakotettua rajausta
         if not results and expected_year:
             search_params.pop("primary_release_year", None)
-            res = requests.get("https://api.themoviedb.org/3/search/movie", params=search_params, timeout=5).json()
+            res = session.get("https://api.themoviedb.org/3/search/movie", params=search_params, timeout=10).json()
             results = res.get("results") or []
 
         if not results:
             return None
 
         fallback_candidate = None
-        # Tarkistetaan enintään 4 kärkiosumaa, jotta ei jäädä jumiin arvioimattomaan lyhytelokuvaan
         for candidate in results[:4]:
-            detail_url = f"https://api.themoviedb.org/3/movie/{candidate['id']}?api_key={TMDB_API_KEY}&language=fi-FI"
-            detail_res = requests.get(detail_url, timeout=5).json()
+            detail_url = f"https://api.themoviedb.org/3/movie/{candidate['id']}"
+            detail_res = session.get(
+                detail_url,
+                params={"api_key": TMDB_API_KEY, "language": "fi-FI"},
+                timeout=10,
+            ).json()
             imdb_id = detail_res.get("imdb_id")
 
             if fallback_candidate is None:
                 fallback_candidate = (candidate, detail_res, imdb_id)
 
-            # Jos tällä osumalla on jo arvosana IMDb-datasetissä, valitaan se heti
             if imdb_id and imdb_id in ratings_db:
                 return (candidate, detail_res, imdb_id)
 
-        # Jos millään kärkiosumalla ei ollut arvosanaa mutta jollain oli imdb_id, palautetaan ensimmäinen
         return fallback_candidate
     except Exception:
         return None
 
-def fetch_metadata_via_dataset(movie_list, ratings_db):
+
+def fetch_metadata_via_dataset(session, movie_list, ratings_db):
     print("\nHaetaan elokuvien lisätiedot API-rajapinnoista (TMDB ensin, sitten OMDb) ja arvosanat datasetistä...")
     cache = {}
 
@@ -394,13 +583,18 @@ def fetch_metadata_via_dataset(movie_list, ratings_db):
         raw_title = movie["search_title"]
         orig_title = movie.get("original_title", "")
         expected_year = movie.get("year")
-        
+
         titles_to_try = build_search_titles(raw_title, orig_title)
         primary_clean = titles_to_try[0] if titles_to_try else raw_title
 
         cache_key = f"{primary_clean.lower()}_{expected_year}"
         if cache_key in cache:
-            movie.update(cache[cache_key])
+            cached = dict(cache[cache_key])
+            if movie.get("poster_url"):
+                cached.pop("poster_url", None)
+            if not cached.get("plot") and movie.get("_fallback_plot"):
+                cached["plot"] = movie["_fallback_plot"]
+            movie.update(cached)
             print(f"  [{i}/{len(movie_list)}] Osuma välimuistista: '{primary_clean}' -> Arvosana: {movie.get('imdb_rating')}")
             continue
 
@@ -411,28 +605,30 @@ def fetch_metadata_via_dataset(movie_list, ratings_db):
 
         # VAIHE 1: TMDB
         for search_title in titles_to_try:
-            match = search_tmdb_best_match(search_title, expected_year, ratings_db)
+            match = search_tmdb_best_match(session, search_title, expected_year, ratings_db)
             if match:
                 best_match, detail_res, found_imdb_id = match
-                updates["year"] = best_match.get("release_date", "")[:4] if best_match.get("release_date") else expected_year
+                rel_year = (best_match.get("release_date") or "")[:4]
+                if rel_year:
+                    updates["year"] = rel_year
+                elif expected_year and not updates.get("year"):
+                    updates["year"] = expected_year
                 updates["plot"] = detail_res.get("overview") or best_match.get("overview")
                 updates["genre"] = ", ".join([g["name"] for g in detail_res.get("genres", [])])
                 updates["runtime"] = f"{detail_res.get('runtime')} min" if detail_res.get("runtime") else None
-                
+
                 if not movie.get("poster_url") and best_match.get("poster_path"):
                     updates["poster_url"] = f"https://image.tmdb.org/t/p/w500{best_match.get('poster_path')}"
 
                 if found_imdb_id:
                     imdb_id = found_imdb_id
                     id_source = f"TMDB ('{search_title}')"
-                    # Jos löytyi jo arvosanallinen osuma, lopetetaan hakeminen
                     if imdb_id in ratings_db:
                         break
 
-        # VAIHE 2: OMDb - Jos TMDB ei löytänyt IMDb ID:tä tai arvosanaa
+        # VAIHE 2: OMDb
         if (not imdb_id or imdb_id not in ratings_db) and OMDB_API_KEY:
             for search_title in titles_to_try:
-                # Kokeillaan ensin vuosiluvulla ja tarvittaessa ilman vuosilukua
                 years_to_try = [expected_year, None] if expected_year else [None]
                 found_in_omdb = False
                 for y in years_to_try:
@@ -440,8 +636,11 @@ def fetch_metadata_via_dataset(movie_list, ratings_db):
                         params = {"apikey": OMDB_API_KEY, "t": search_title, "plot": "short"}
                         if y:
                             params["y"] = y
-                        res = requests.get(f"http://www.omdbapi.com/?{urllib.parse.urlencode(params)}", timeout=5).json()
-                        
+                        res = session.get(
+                            f"http://www.omdbapi.com/?{urllib.parse.urlencode(params)}",
+                            timeout=10,
+                        ).json()
+
                         if res.get("Response") == "True" and res.get("imdbID"):
                             imdb_id = res.get("imdbID")
                             id_source = f"OMDb ('{search_title}')"
@@ -464,7 +663,7 @@ def fetch_metadata_via_dataset(movie_list, ratings_db):
                 if found_in_omdb:
                     break
 
-        # VAIHE 3: Hae tarkka arvosana virallisesta datasetistä (tai OMDb-varahausta)
+        # VAIHE 3: IMDb-arvosana
         rating_source = "Ei ID:tä"
         if imdb_id:
             updates["imdb_id"] = imdb_id
@@ -484,92 +683,123 @@ def fetch_metadata_via_dataset(movie_list, ratings_db):
         else:
             updates["imdb_rating"] = "N/A"
             updates["imdb_votes"] = "N/A"
-            
+
+        if not updates.get("plot") and movie.get("_fallback_plot"):
+            updates["plot"] = movie["_fallback_plot"]
+
+        if expected_year and not updates.get("year"):
+            updates["year"] = expected_year
+
         movie.update(updates)
-        cache[cache_key] = updates
+        cache[cache_key] = dict(updates)
         print(f"  [{i}/{len(movie_list)}] {raw_title} -> Haku: {titles_to_try} -> ⭐ {updates.get('imdb_rating')} ({rating_source})")
 
-def run_terminal_test():
-    """Testaa kuvakaappausten ongelmanimet nopeasti terminaalissa ilman selainta."""
-    test_titles = [
-        "NV26: Hard Boiled 4k",
-        "NV26: Swamp Thing",
-        "NV26: Faces of Death",
-        "NV26: Dernsie: The Amazing Life of Bruce Dern",
-        "NV26: Phí Phông: The Blood Demon",
-        "NV26: Gaua - The Night",
-        "NV26: The Beast & Renny Harlin Masterclass",
-        "NV26: Mineshaft: The Cruising Murders",
-        "NV26: Body Blow",
-        "NV26: Rosebush Pruning",
-        "NV26: Onslaught",
-        "NV26: Buffet Infinity",
-        "Tekijätorstai: Tove",
-        "Verenimijät 2: Fascination",
-        "Wicker - Intohimosta punottu",
-        "Ebenezer: Saiturin joulu",
-        "Juliste uupuu :("
-    ]
-    print("🧪 Ajetaan terminaalitesti ongelmanimille...\n")
-    test_movies = [{"title": t, "search_title": t, "esityspaikat": [], "poster_url": None} for t in test_titles]
-    test_movies = merge_duplicates(test_movies)
-    
-    ratings_db = load_imdb_ratings()
-    fetch_metadata_via_dataset(test_movies, ratings_db)
+
+def load_previous_count(path="leffat.json"):
+    if not os.path.exists(path):
+        return 0
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, list):
+            return len(data)
+        if isinstance(data, dict):
+            return len(data.get("elokuvat") or [])
+    except Exception:
+        return 0
+    return 0
+
+
+def format_updated_timestamp():
+    try:
+        now = datetime.now(ZoneInfo("Europe/Helsinki"))
+    except Exception:
+        now = datetime.now()
+    return now.strftime("päivitetty %d.%m.%Y klo %H.%M")
+
+
+def run_source_test(session):
+    print("🧪 Testataan Kinot.fi REST API ilman IMDb/TMDB-avaimia...\n")
+    raw_movies = fetch_kinot_movies(session)
+    unique_movies = merge_duplicates(raw_movies)
+    with_poster = sum(1 for m in unique_movies if m.get("poster_url"))
+    with_venues = sum(1 for m in unique_movies if m.get("esityspaikat"))
+    all_venues = sorted({v["nimi"] for m in unique_movies for v in m.get("esityspaikat", [])})
+    print(f"\n📊 Yhteenveto: {len(unique_movies)} uniikkia elokuvaa | juliste: {with_poster}/{len(unique_movies)} | teatteritiedoilla: {with_venues}/{len(unique_movies)}")
+    print(f"📍 Löydetyt teatterit ({len(all_venues)}): {all_venues}")
+    print("\nEsimerkkejä siivotuista nimistä:")
+    for m in unique_movies[:15]:
+        v_names = [v["nimi"] for v in m.get("esityspaikat", [])]
+        print(f"  - {m['title']} (year={m.get('year', '-')}) | juliste={'OK' if m.get('poster_url') else 'PUUTTUU'} | teatterit={v_names[:3]}")
+    for kw in ("die hard", "dune", "dyyni", "bola negra", "maan laulu"):
+        hits = [m for m in unique_movies if kw in m["title"].lower()]
+        if hits:
+            print(f"  [Haku '{kw}']: {[(h['title'], h.get('year')) for h in hits]}")
+
 
 def main():
-    if "--test" in sys.argv:
-        run_terminal_test()
+    allow_drop = "--allow-drop" in sys.argv
+    session = make_session()
+
+    if "--test-sources" in sys.argv:
+        run_source_test(session)
         return
 
     print("🎬 Elokuvahaku käynnistyy...\n")
+    prev_count = load_previous_count("leffat.json")
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            viewport={'width': 1920, 'height': 1080}
+    try:
+        all_movies = fetch_kinot_movies(session)
+    except Exception as e:
+        print(f"\n❌ Lähteiden haku epäonnistui, leffat.json jätetään ennalleen: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    unique_movies = merge_duplicates(all_movies)
+    print(f"\n📊 Ennen IMDb-hakua: {len(unique_movies)} uniikkia elokuvaa.")
+
+    if len(unique_movies) < MIN_MOVIES_ABS and not allow_drop:
+        print(
+            f"❌ Ylikirjoitussuoja: löytyi vain {len(unique_movies)} elokuvaa (raja {MIN_MOVIES_ABS}). "
+            f"leffat.json jätetään ennalleen.",
+            file=sys.stderr,
         )
-        page = context.new_page()
-        
-        all_movies = get_kinoon_movies(page) + get_kinot_movies(page)
-        if not all_movies:
-            browser.close()
-            return
-            
-        unique_movies = merge_duplicates(all_movies)
-        print(f"\n📊 Yhteensä {len(unique_movies)} uniikkia elokuvaa. Etsitään tiedot teatterisivuilta...")
-        
-        for i, movie in enumerate(unique_movies, 1):
-            if movie.get("source") == "Kinoon.fi" and movie.get("url"):
-                venues, orig_title, year = get_kinoon_details(page, movie["url"])
-                if orig_title:
-                    movie["original_title"] = orig_title
-                if year:
-                    movie["year"] = year
-                    
-                existing_theatres = {t["nimi"] for t in movie.get("esityspaikat", [])}
-                for venue in venues:
-                    if venue["nimi"] not in existing_theatres:
-                        movie["esityspaikat"].append(venue)
-                        existing_theatres.add(venue["nimi"])
-                        
-        browser.close()
-        
-    ratings_db = load_imdb_ratings()
-    fetch_metadata_via_dataset(unique_movies, ratings_db)
-    
+        sys.exit(1)
+
+    ratings_db = load_imdb_ratings(session)
+    fetch_metadata_via_dataset(session, unique_movies, ratings_db)
+
+    unique_movies = merge_duplicates_by_imdb_id(unique_movies)
+
+    if prev_count >= PREV_CHECK_THRESHOLD and len(unique_movies) < int(prev_count * MIN_RATIO_OF_PREV) and not allow_drop:
+        print(
+            f"❌ Ylikirjoitussuoja: elokuvamäärä romahti {prev_count} -> {len(unique_movies)} "
+            f"(alle {int(MIN_RATIO_OF_PREV * 100)} %). leffat.json jätetään ennalleen.",
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
     unique_movies.sort(
-        key=lambda x: float(x.get("imdb_rating", 0)) if x.get("imdb_rating") and x.get("imdb_rating") != "N/A" else -1.0,
-        reverse=True
+        key=lambda x: (
+            -parse_rating_float(x.get("imdb_rating")),
+            -parse_votes_int(x.get("imdb_votes")),
+            (x.get("title") or "").lower(),
+        )
     )
-    
-    paivitetty_teksti = datetime.now().strftime("päivitetty %d.%m.%Y klo %H.%M")
-    
-    with open("leffat.json", "w", encoding="utf-8") as f:
-        json.dump({"paivitetty": paivitetty_teksti, "elokuvat": unique_movies}, f, ensure_ascii=False, indent=2)
-    
-    print("\n✅ Valmis! Tiedosto tallennettu nimellä 'leffat.json'")
+
+    clean_output = []
+    for m in unique_movies:
+        clean_output.append({k: v for k, v in m.items() if not k.startswith("_")})
+
+    paivitetty_teksti = format_updated_timestamp()
+    tmp_path = "leffat.json.tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
+        json.dump({"paivitetty": paivitetty_teksti, "elokuvat": clean_output}, f, ensure_ascii=False, indent=2)
+    os.replace(tmp_path, "leffat.json")
+
+    with_rating = sum(1 for m in clean_output if parse_rating_float(m.get("imdb_rating")) > 0)
+    with_poster = sum(1 for m in clean_output if m.get("poster_url"))
+    print(f"\n✅ Valmis! Tallennettu {len(clean_output)} elokuvaa (IMDb: {with_rating}, juliste: {with_poster}) -> leffat.json")
+
 
 if __name__ == "__main__":
     main()
