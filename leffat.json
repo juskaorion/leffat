@@ -1,5 +1,5 @@
 {
-  "paivitetty": "päivitetty 22.12.2026 klo 15.46",
+  "paivitetty": "päivitetty 25.12.2026 klo 15.23",
   "elokuvat": [
     {
       "title": "The Royal Opera: Jumalten tuho",
@@ -20,7 +20,7 @@
       "runtime": "160 min",
       "imdb_id": "tt2077886",
       "imdb_rating": "8.8",
-      "imdb_votes": "11122"
+      "imdb_votes": "11123"
     },
     {
       "title": "You Can See Everything",
@@ -33,21 +33,6 @@
           "nimi": "Gilda",
           "url": "",
           "html": "Gilda"
-        },
-        {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
-        },
-        {
-          "nimi": "RIVIERA Kallio",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
-        },
-        {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
         },
         {
           "nimi": "Kino Engel",
@@ -65,9 +50,24 @@
           "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
         },
         {
+          "nimi": "RIVIERA Kallio",
+          "url": "https://www.rivieracinemas.fi/",
+          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
+        },
+        {
           "nimi": "Kino Töölö",
           "url": "https://korjaamokino.fi/",
           "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
+        },
+        {
+          "nimi": "RIVIERA Punavuori",
+          "url": "https://www.rivieracinemas.fi/",
+          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+        },
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
         }
       ],
       "year": "2026",
@@ -76,7 +76,7 @@
       "runtime": "175 min",
       "imdb_id": "tt45368240",
       "imdb_rating": "8.6",
-      "imdb_votes": "98451"
+      "imdb_votes": "100595"
     },
     {
       "title": "George Michael: The Faith Tour",
@@ -96,8 +96,8 @@
       "genre": "Musiikki, Dokumentti",
       "runtime": "101 min",
       "imdb_id": "tt40564737",
-      "imdb_rating": "8.6",
-      "imdb_votes": "858"
+      "imdb_rating": "8.5",
+      "imdb_votes": "901"
     },
     {
       "title": "The Royal Opera: Cosi fan Tutte",
@@ -124,6 +124,27 @@
       "imdb_id": "tt0255906",
       "imdb_rating": "8.5",
       "imdb_votes": "49"
+    },
+    {
+      "title": "Apocalypse Now – Final Cut",
+      "search_title": "Apocalypse Now – Final Cut",
+      "url": "https://www.kinot.fi/elokuva/apocalypse-now-final-cut/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/J7B7ypotcB4xvsNkeYHieQZZgHbrqk-metacjNyNC5qcGc-.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Cinema Sheryl",
+          "url": "",
+          "html": "Cinema Sheryl"
+        }
+      ],
+      "year": "1979",
+      "plot": "Saigon, Vietnam. Yksinäisessä hotellihuoneessa nuori kapteeni Willard käy yhden miehen sotaansa, joka ei pääty koskaan. Willardin harhaisen illanvieton keskeyttää kuitenkin ovelta kuuluva koputus. Kapteenille tarjotaan erittäin vaarallista tehtävää suoraan pimeyden sydämeen. Hänen tulee etsiä käsiinsä amerikkalainen eversti Kurtz, jonka olinpaikasta ei ole varmaa tietoa. Kurtz on todellinen legenda erikoisjoukkojen keskuudessa, rohkea ja päättäväinen sotilasjohtaja. Mutta nyt on aihetta epäillä, että eversti on mennyt liian pitkälle. Viidakossa hulluus on aina vain yhden askeleen päässä...",
+      "genre": "Draama, Sota",
+      "runtime": "147 min",
+      "imdb_id": "tt0078788",
+      "imdb_rating": "8.4",
+      "imdb_votes": "784490"
     },
     {
       "title": "The Royal Ballet: Swan Lake",
@@ -154,14 +175,14 @@
       "poster_url": "https://www.kinot.fi/app/uploads/2026/06/the-odyssey_poster-scaled.jpg",
       "esityspaikat": [
         {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
-        },
-        {
           "nimi": "Gilda",
           "url": "",
           "html": "Gilda"
+        },
+        {
+          "nimi": "RIVIERA Punavuori",
+          "url": "https://www.rivieracinemas.fi/",
+          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
         }
       ],
       "year": "2026",
@@ -170,28 +191,7 @@
       "runtime": "173 min",
       "imdb_id": "tt33764258",
       "imdb_rating": "8.3",
-      "imdb_votes": "636643"
-    },
-    {
-      "title": "Die Hard",
-      "search_title": "Die Hard",
-      "url": "https://www.kinot.fi/elokuva/die-hard-1988/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2018/11/die-hard.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
-        }
-      ],
-      "year": "1988",
-      "plot": "Korkealla, Los Angelesin kattojen yläpuolella, terroristiryhmä on vallannut pilvenpiirtäjän, ottanut sen työntekijöitä panttivangiksi ja julistaneet sodan. Mutta heiltä on jäänyt yksi ihminen huomaamatta... vapaata viettävä poliisi. Yksin... väsynyt... ja kaikkien ainoa toivo. Hän on New York Cityn etsivä John McClane, joka on hiljattain saapunut kaupunkiin viettämään joulua hänestä etääntyneen vaimonsa kanssa. Mutta McClanen odottaessa vaimon toimistojuhlien päättymistä, terroristit iskevät ja valtaavat rakennuksen. Terroristijohtaja Hans Gruberin ja tämän raa'an kätyrin kootessa panttivankeja McClane onnistuu poistumaan huomaamatta. Aseistettuna ainoastaan virka-aseellaan ja oveluudellaan, McClane alkaa yksinäisen sotansa.",
-      "genre": "Toiminta, Trilleri",
-      "runtime": "132 min",
-      "imdb_id": "tt0095016",
-      "imdb_rating": "8.2",
-      "imdb_votes": "1050647"
+      "imdb_votes": "639232"
     },
     {
       "title": "Amélie",
@@ -212,7 +212,7 @@
       "runtime": "123 min",
       "imdb_id": "tt0211915",
       "imdb_rating": "8.2",
-      "imdb_votes": "852171"
+      "imdb_votes": "852283"
     },
     {
       "title": "Big Lebowski: Brunssi-näytös",
@@ -233,7 +233,7 @@
       "runtime": "117 min",
       "imdb_id": "tt0118715",
       "imdb_rating": "8.1",
-      "imdb_votes": "930205"
+      "imdb_votes": "930356"
     },
     {
       "title": "Wild Horse Nine",
@@ -279,7 +279,7 @@
       "runtime": "117 min",
       "imdb_id": "tt15799564",
       "imdb_rating": "8.1",
-      "imdb_votes": "37723"
+      "imdb_votes": "38361"
     },
     {
       "title": "I Play Rocky",
@@ -320,7 +320,105 @@
       "runtime": "128 min",
       "imdb_id": "tt11995650",
       "imdb_rating": "8.1",
-      "imdb_votes": "30411"
+      "imdb_votes": "32855"
+    },
+    {
+      "title": "The Royal Opera: Götterdämmerung",
+      "search_title": "The Royal Opera: Götterdämmerung",
+      "url": "https://www.kinot.fi/elokuva/the-royal-opera-gotterdammerung/",
+      "source": "Kinot.fi",
+      "poster_url": "https://image.tmdb.org/t/p/w500/A4qmBpN4szs0Rw7t9S5LOnUIVHP.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://www.kinotapiola.fi/",
+          "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        }
+      ],
+      "year": "1990",
+      "plot": "Kino Tapiolassa ooppera- ja baletti-iltoihin kuuluu laadukkaan ohjelmiston lisäksi myös oikea oopperatunnelma: Takit jätetään narikkaan, saliin otetaan mukaan käsiohjelma ja väliajalle saa ennakkotilattua haluamansa herkut! Viinibaarimme palvelee ennen näytöstä sekä väliajalla, ja myös alkoholijuomat saa ottaa mukaan saliin kaikissa näytöksissämme. The Royal Opera: Götterdämmerung Kesto: 5h 50min / 350min, kaksi...",
+      "genre": "Musiikki",
+      "runtime": "281 min",
+      "imdb_id": "tt0285164",
+      "imdb_rating": "8.1",
+      "imdb_votes": "150"
+    },
+    {
+      "title": "La Bola Negra",
+      "search_title": "La Bola Negra",
+      "url": "https://www.kinot.fi/elokuva/la-bola-negra/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/11/ce798799-a499-4fc7-b9eb-bb11170e7d74.jpeg",
+      "esityspaikat": [
+        {
+          "nimi": "Gilda",
+          "url": "",
+          "html": "Gilda"
+        },
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "RIVIERA Punavuori",
+          "url": "https://www.rivieracinemas.fi/",
+          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+        },
+        {
+          "nimi": "RIVIERA Kallio",
+          "url": "https://www.rivieracinemas.fi/",
+          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
+        },
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://www.kinotapiola.fi/",
+          "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        },
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
+          "nimi": "Kino Töölö",
+          "url": "https://korjaamokino.fi/",
+          "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
+        },
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "Cannesin pääkilpasarjan parhaan ohjauksen palkinnon voittanut La bola negra on kansainvälisen lehdistön mukaan ”vaikuttava”, ”tyrmäävä”, ”kautta aikojen tärkein historiallinen queer-kuvaelma”. Elokuvan taustalla on Espanjan sisällissodassa teloitetun runoilijan Federico García Lorcan hahmo ja hänen keskeneräiseksi jäänyt romaaninsa. Tarinassa kuvataan kolmen homoseksuaalin kohtaloita vuosina 1932, 1937 ja 2017...",
+      "genre": "Draama, Sota",
+      "runtime": "159 min",
+      "imdb_id": "tt35511966",
+      "imdb_rating": "8.0",
+      "imdb_votes": "25896"
+    },
+    {
+      "title": "Anipunk 3 REWIND: EVANGELION:3.0+1.11 THRICE UPON A TIME",
+      "search_title": "Anipunk 3 REWIND: EVANGELION:3.0+1.11 THRICE UPON A TIME",
+      "url": "https://www.kinot.fi/elokuva/anipunk-3-rewind-evangelion3-01-11-thrice-upon-a-time/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/07/A3-Evangelion-Thrice-Upon-A-Time-scaled-1.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "WHS Union",
+          "url": "",
+          "html": "WHS Union"
+        }
+      ],
+      "year": "2021",
+      "plot": "Legendaarisen ohjaajan Hideaki Annon EVANGELION:3.0+1.11 THRICE UPON A TIME on REBUILD OF EVANGELION -elokuvasarjan neljäs ja viimeinen osa. Se tuo eeppisen päätöksen Shinjin ja muiden EVA-ohjaajien tarinaan upeilla visuaaleilla ja ajatuksia herättävällä tarinankerronnalla, jotka ovat tehneet EVANGELIONista maailmanlaajuisen popkulttuuri-ilmiön. Misato ja hänen NERV:n vastainen ryhmänsä Wille saapuvat Pariisiin...",
+      "genre": "Animaatio, Toiminta, Science fiction, Draama",
+      "runtime": "155 min",
+      "imdb_id": "tt2458948",
+      "imdb_rating": "8.0",
+      "imdb_votes": "19423"
     },
     {
       "title": "Club kid",
@@ -362,109 +460,11 @@
       ],
       "year": "2026",
       "plot": "Juhlintaa rakastavan New Yorkin kuumimman klubipromoottorin, Peterin (Jordan Firstman), elämä on valojen, musiikin ja aamuun asti kestävien bileiden loputon pyörremyrsky – kunnes kaiken keskelle ilmestyy hänen 10-vuotias poikansa, jonka olemassaolosta Peter ei ole tiennyt. Yhtäkkiä isyyteen pakotettuna Peterin on kohdattava elämä, jota hän on paennut, ja selvitettävä, voiko aikuiseksi kasvaminen tarkoittaa aivan...",
-      "genre": "Komedia, Draama",
+      "genre": "Draama, Komedia",
       "runtime": "122 min",
       "imdb_id": "tt38058097",
-      "imdb_rating": "8.1",
-      "imdb_votes": "8286"
-    },
-    {
-      "title": "The Royal Opera: Götterdämmerung",
-      "search_title": "The Royal Opera: Götterdämmerung",
-      "url": "https://www.kinot.fi/elokuva/the-royal-opera-gotterdammerung/",
-      "source": "Kinot.fi",
-      "poster_url": "https://image.tmdb.org/t/p/w500/A4qmBpN4szs0Rw7t9S5LOnUIVHP.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://www.kinotapiola.fi/",
-          "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        }
-      ],
-      "year": "1990",
-      "plot": "Kino Tapiolassa ooppera- ja baletti-iltoihin kuuluu laadukkaan ohjelmiston lisäksi myös oikea oopperatunnelma: Takit jätetään narikkaan, saliin otetaan mukaan käsiohjelma ja väliajalle saa ennakkotilattua haluamansa herkut! Viinibaarimme palvelee ennen näytöstä sekä väliajalla, ja myös alkoholijuomat saa ottaa mukaan saliin kaikissa näytöksissämme. The Royal Opera: Götterdämmerung Kesto: 5h 50min / 350min, kaksi...",
-      "genre": "Musiikki",
-      "runtime": "281 min",
-      "imdb_id": "tt0285164",
-      "imdb_rating": "8.1",
-      "imdb_votes": "150"
-    },
-    {
-      "title": "La Bola Negra",
-      "search_title": "La Bola Negra",
-      "url": "https://www.kinot.fi/elokuva/la-bola-negra/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/11/ce798799-a499-4fc7-b9eb-bb11170e7d74.jpeg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        },
-        {
-          "nimi": "Gilda",
-          "url": "",
-          "html": "Gilda"
-        },
-        {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
-        },
-        {
-          "nimi": "RIVIERA Kallio",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
-        },
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://www.kinotapiola.fi/",
-          "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        },
-        {
-          "nimi": "Kino Töölö",
-          "url": "https://korjaamokino.fi/",
-          "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
-        },
-        {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "Cannesin pääkilpasarjan parhaan ohjauksen palkinnon voittanut La bola negra on kansainvälisen lehdistön mukaan ”vaikuttava”, ”tyrmäävä”, ”kautta aikojen tärkein historiallinen queer-kuvaelma”. Elokuvan taustalla on Espanjan sisällissodassa teloitetun runoilijan Federico García Lorcan hahmo ja hänen keskeneräiseksi jäänyt romaaninsa. Tarinassa kuvataan kolmen homoseksuaalin kohtaloita vuosina 1932, 1937 ja 2017...",
-      "genre": "Draama, Sota",
-      "runtime": "159 min",
-      "imdb_id": "tt35511966",
       "imdb_rating": "8.0",
-      "imdb_votes": "25113"
-    },
-    {
-      "title": "Anipunk 3 REWIND: EVANGELION:3.0+1.11 THRICE UPON A TIME",
-      "search_title": "Anipunk 3 REWIND: EVANGELION:3.0+1.11 THRICE UPON A TIME",
-      "url": "https://www.kinot.fi/elokuva/anipunk-3-rewind-evangelion3-01-11-thrice-upon-a-time/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/07/A3-Evangelion-Thrice-Upon-A-Time-scaled-1.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "WHS Union",
-          "url": "",
-          "html": "WHS Union"
-        }
-      ],
-      "year": "2021",
-      "plot": "Legendaarisen ohjaajan Hideaki Annon EVANGELION:3.0+1.11 THRICE UPON A TIME on REBUILD OF EVANGELION -elokuvasarjan neljäs ja viimeinen osa. Se tuo eeppisen päätöksen Shinjin ja muiden EVA-ohjaajien tarinaan upeilla visuaaleilla ja ajatuksia herättävällä tarinankerronnalla, jotka ovat tehneet EVANGELIONista maailmanlaajuisen popkulttuuri-ilmiön. Misato ja hänen NERV:n vastainen ryhmänsä Wille saapuvat Pariisiin...",
-      "genre": "Animaatio, Toiminta, Science fiction, Draama",
-      "runtime": "155 min",
-      "imdb_id": "tt2458948",
-      "imdb_rating": "8.0",
-      "imdb_votes": "19382"
+      "imdb_votes": "9680"
     },
     {
       "title": "The Royal Ballet: Alice’s Adventures in Wonderland",
@@ -488,27 +488,6 @@
       "imdb_votes": "125"
     },
     {
-      "title": "Hannah ja sisaret",
-      "search_title": "Hannah ja sisaret",
-      "url": "https://www.kinot.fi/elokuva/hannah-ja-sisaret/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/hXDPnHuwwSTsfO5VT7emQQnNLau7kM-metaU2NyZWVuc2hvdCAyMDI2LTEyLTAyIGF0IDE2LjQwLjQwLnBuZw-.png",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        }
-      ],
-      "year": "1986",
-      "plot": "Hannah ja sisaret (Hannah and Her Sisters) on vuoden 1986 romanttinen komedia, jonka on ohjannut Woody Allen. Elokuva kertoo yhden suurperheen yhteenkietoutuneista tarinoista vuoden ajalta kahden kiitospäiväaterian välissä. Elokuvan pääosia esittävät Mia Farrow Hannahina ja Barbara Hershey sekä Dianne Wiest tämän siskoina.Hannah ja sisaret on lipputuloissa mitattuna Allenin parhaiten menestynyt elokuva. Pohjois-Amerikassa se on tuottanut yhteensä 41 miljoonaa dollaria, tosin otettaessa inflaatio huomioon Annie Hall ja Manhattan ovat olleet tuottoisampia.Hannah ja sisaret oli ehdolla seitsemässä Oscar-palkintokategoriassa. Se voitti niistä kolme, kun Michael Caine palkittiin parhaasta miessivuosasta, Dianne Wiest naissivuosasta ja Woody Allen alkuperäisestä käsikirjoituksesta. Oscarien lisäksi elokuva on saanut kaksi BAFTA-palkintoa ja parhaan draamaelokuvan Golden Globen.",
-      "genre": "Komedia, Draama",
-      "runtime": "107 min",
-      "imdb_id": "tt0091167",
-      "imdb_rating": "7.8",
-      "imdb_votes": "83251"
-    },
-    {
       "title": "Dyyni: Osa kolme",
       "search_title": "Dyyni: Osa kolme",
       "url": "https://www.kinot.fi/elokuva/dyyni-osa-kolme/",
@@ -519,16 +498,6 @@
           "nimi": "Gilda",
           "url": "",
           "html": "Gilda"
-        },
-        {
-          "nimi": "RIVIERA Kallio",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
-        },
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
         },
         {
           "nimi": "Kino Konepaja",
@@ -546,14 +515,29 @@
           "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
         },
         {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
           "nimi": "Kino Töölö",
           "url": "https://korjaamokino.fi/",
           "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
         },
         {
+          "nimi": "RIVIERA Kallio",
+          "url": "https://www.rivieracinemas.fi/",
+          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Kallio</a>"
+        },
+        {
           "nimi": "RIVIERA Punavuori",
           "url": "https://www.rivieracinemas.fi/",
           "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+        },
+        {
+          "nimi": "Cinema Sheryl",
+          "url": "",
+          "html": "Cinema Sheryl"
         }
       ],
       "year": "2026",
@@ -562,7 +546,28 @@
       "runtime": "150 min",
       "imdb_id": "tt31378509",
       "imdb_rating": "7.8",
-      "imdb_votes": "73232"
+      "imdb_votes": "100222"
+    },
+    {
+      "title": "Clint Eastwood in memoriam: The Outlaw Josey Wales",
+      "search_title": "Clint Eastwood in memoriam: The Outlaw Josey Wales",
+      "url": "https://www.kinot.fi/elokuva/clint-eastwood-in-memoriam-the-outlaw-josey-wales/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/Clint2.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "WHS Union",
+          "url": "",
+          "html": "WHS Union"
+        }
+      ],
+      "year": "1976",
+      "plot": "Josey Wales on maanviljelijä, jonka elämä kääntyy ylösalaisin kun farmille saapuu joukko pohjoisvaltioiden sotilaita, jotka käyttävät sotaa hyvänä tekosyynä ryöstää ja raiskata kaikki vastaan tuleva. Joukko polttaa Joseyn kodin ja tappaa tämän vaimon ja pojan. Josey vannoo kostoa ja suuntaa kulkunsa pois kotisijoiltaan, liittyen etelävaltioiden joukkoihin. Kostettuaan perheensä raa'an murhan Wales joutuu itse tappajien takaa-ajamaksi ja hänestä tulee lainsuojaton. Hän ratsastaa mieluiten yksin, mutta muutama nukkavieru hylkiö lyöttäytyy hänen matkaansa, eikä Wales voi jättää heitä oman onnensa nojaan.",
+      "genre": "Lännenelokuva",
+      "runtime": "135 min",
+      "imdb_id": "tt0075029",
+      "imdb_rating": "7.8",
+      "imdb_votes": "89052"
     },
     {
       "title": "The Devils",
@@ -583,7 +588,7 @@
       "runtime": "112 min",
       "imdb_id": "tt0066993",
       "imdb_rating": "7.8",
-      "imdb_votes": "28323"
+      "imdb_votes": "28424"
     },
     {
       "title": "Vauvakino: Pikku naisia",
@@ -604,7 +609,7 @@
       "runtime": "135 min",
       "imdb_id": "tt3281548",
       "imdb_rating": "7.7",
-      "imdb_votes": "292585"
+      "imdb_votes": "292741"
     },
     {
       "title": "Fleetwood Mac ‘Rumours’ (Dolby Atmos Mix) (50th Anniversary)",
@@ -645,8 +650,8 @@
       "genre": "Dokumentti",
       "runtime": "95 min",
       "imdb_id": "tt40754698",
-      "imdb_rating": "7.7",
-      "imdb_votes": "58"
+      "imdb_rating": "7.6",
+      "imdb_votes": "59"
     },
     {
       "title": "The Royal Ballet: Romeo and Juliet",
@@ -666,50 +671,8 @@
       "genre": "Draama, Romanssi",
       "runtime": "138 min",
       "imdb_id": "tt0063518",
-      "imdb_rating": "7.6",
-      "imdb_votes": "38135"
-    },
-    {
-      "title": "Everest: The Other Side",
-      "search_title": "Everest: The Other Side",
-      "url": "https://www.kinot.fi/elokuva/everest-the-other-side/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/11/everest-the-other-side_poster.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "",
-      "genre": "Dokumentti",
-      "runtime": "115 min",
-      "imdb_id": "tt38691481",
-      "imdb_rating": "7.6",
-      "imdb_votes": "1008"
-    },
-    {
-      "title": "WANDA",
-      "search_title": "WANDA",
-      "url": "https://www.kinot.fi/elokuva/wanda/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2021/07/Wanda-julkka.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        }
-      ],
-      "year": "1988",
-      "plot": "Ujo asianajaja ihastuu amerikkalaiseen kaunottareen ja sotkeutuu tämän suorittamaan timanttivarkauteen. Naisen suunnitelmia sotkevat myös mielipuolisen macho poikaystävä ja änkyttävä eläintenystävä.",
-      "genre": "Komedia, Rikos",
-      "runtime": "109 min",
-      "imdb_id": "tt0095159",
       "imdb_rating": "7.5",
-      "imdb_votes": "168335"
+      "imdb_votes": "38146"
     },
     {
       "title": "Anipunk 4 FAST FORWARD: Mobile Suit Gundam 3",
@@ -733,6 +696,27 @@
       "imdb_votes": "2002"
     },
     {
+      "title": "Everest: The Other Side",
+      "search_title": "Everest: The Other Side",
+      "url": "https://www.kinot.fi/elokuva/everest-the-other-side/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/11/everest-the-other-side_poster.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Dokumentti",
+      "runtime": "115 min",
+      "imdb_id": "tt38691481",
+      "imdb_rating": "7.5",
+      "imdb_votes": "1011"
+    },
+    {
       "title": "Bram Stoker’s Dracula",
       "search_title": "Bram Stoker’s Dracula",
       "url": "https://www.kinot.fi/elokuva/bram-stokers-dracula/",
@@ -751,7 +735,7 @@
       "runtime": "128 min",
       "imdb_id": "tt0103874",
       "imdb_rating": "7.4",
-      "imdb_votes": "274525"
+      "imdb_votes": "274581"
     },
     {
       "title": "Nälkäpeli: Elonkorjuun sarastus",
@@ -782,7 +766,7 @@
       "runtime": "159 min",
       "imdb_id": "tt32558705",
       "imdb_rating": "7.4",
-      "imdb_votes": "73450"
+      "imdb_votes": "75001"
     },
     {
       "title": "Vuono",
@@ -808,7 +792,7 @@
       "runtime": "147 min",
       "imdb_id": "tt35410859",
       "imdb_rating": "7.4",
-      "imdb_votes": "16015"
+      "imdb_votes": "16558"
     },
     {
       "title": "The Lighthouse",
@@ -829,7 +813,7 @@
       "runtime": "110 min",
       "imdb_id": "tt7984734",
       "imdb_rating": "7.3",
-      "imdb_votes": "316011"
+      "imdb_votes": "316233"
     },
     {
       "title": "The Invite",
@@ -855,7 +839,7 @@
       "runtime": "107 min",
       "imdb_id": "tt14173636",
       "imdb_rating": "7.3",
-      "imdb_votes": "122027"
+      "imdb_votes": "123350"
     },
     {
       "title": "La Grazia",
@@ -876,7 +860,7 @@
       "runtime": "133 min",
       "imdb_id": "tt34886821",
       "imdb_rating": "7.3",
-      "imdb_votes": "12564"
+      "imdb_votes": "12590"
     },
     {
       "title": "Fatherland",
@@ -885,16 +869,6 @@
       "source": "Kinot.fi",
       "poster_url": "https://www.kinot.fi/app/uploads/2026/11/a8e6c143-7c1a-40e3-a193-be6128c19431.jpeg",
       "esityspaikat": [
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        },
-        {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        },
         {
           "nimi": "Gilda",
           "url": "",
@@ -906,9 +880,19 @@
           "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
         },
         {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
+        },
+        {
           "nimi": "Kino Myyri",
           "url": "",
           "html": "Kino Myyri"
+        },
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         },
         {
           "nimi": "Kino Konepaja",
@@ -927,7 +911,7 @@
       "runtime": "82 min",
       "imdb_id": "tt37304295",
       "imdb_rating": "7.3",
-      "imdb_votes": "7824"
+      "imdb_votes": "8013"
     },
     {
       "title": "The Royal Opera: Tosca",
@@ -974,7 +958,7 @@
       "runtime": "145 min",
       "imdb_id": "tt0114558",
       "imdb_rating": "7.2",
-      "imdb_votes": "87741"
+      "imdb_votes": "87779"
     },
     {
       "title": "Tony",
@@ -995,7 +979,7 @@
       "runtime": "107 min",
       "imdb_id": "tt33095251",
       "imdb_rating": "7.2",
-      "imdb_votes": "33188"
+      "imdb_votes": "33676"
     },
     {
       "title": "Wicker – Intohimosta punottu",
@@ -1021,7 +1005,7 @@
       "runtime": "105 min",
       "imdb_id": "tt29611136",
       "imdb_rating": "7.2",
-      "imdb_votes": "20424"
+      "imdb_votes": "20784"
     },
     {
       "title": "BEHEMOTH!",
@@ -1057,7 +1041,7 @@
       "runtime": "127 min",
       "imdb_id": "tt36415529",
       "imdb_rating": "7.2",
-      "imdb_votes": "6165"
+      "imdb_votes": "6392"
     },
     {
       "title": "Among the Wolves",
@@ -1099,7 +1083,7 @@
       "runtime": "122 min",
       "imdb_id": "tt9231040",
       "imdb_rating": "7.1",
-      "imdb_votes": "25148"
+      "imdb_votes": "25154"
     },
     {
       "title": "Järki ja tunteet",
@@ -1108,16 +1092,6 @@
       "source": "Kinot.fi",
       "poster_url": "https://www.kinot.fi/app/uploads/2026/10/sense-and-sensibility_poster-717x1024-1.jpg",
       "esityspaikat": [
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
-        },
-        {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
-        },
         {
           "nimi": "Gilda",
           "url": "",
@@ -1135,7 +1109,7 @@
       "runtime": "132 min",
       "imdb_id": "tt13609648",
       "imdb_rating": "7.1",
-      "imdb_votes": "16464"
+      "imdb_votes": "16608"
     },
     {
       "title": "Viskiä, viskiä!",
@@ -1156,28 +1130,7 @@
       "runtime": "82 min",
       "imdb_id": "tt0042040",
       "imdb_rating": "7.1",
-      "imdb_votes": "7542"
-    },
-    {
-      "title": "Maan Laulu",
-      "search_title": "Maan Laulu",
-      "url": "https://www.kinot.fi/elokuva/maan-laulu/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/51834c9a-8a18-4d0a-a1eb-81849c2eff33.jpeg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        }
-      ],
-      "year": "2023",
-      "plot": "Kurdilais-suomalainen lääkäri Rojin (Dilan Gwyn) on omistanut elämänsä humanitaariselle työlle, usein perheensä kustannuksella. Jatkuva poissaolo koettelee avioliittoa Ferhatin (Feyyaz Duman) kanssa, ja suhde teini-ikäiseen tyttäreen Azadiin (Zenan Tünc) kaipaa läheisyyttä. Tytär ei vielä tiedä olevansa adoptoitu, ja Rojin pohtii, kuinka kertoa tyttärelleen totuus. Kun Rojinin isä Nizam (Ali Seçkiner Alıcı)...",
-      "genre": "Dokumentti",
-      "runtime": "99 min",
-      "imdb_id": "tt23638508",
-      "imdb_rating": "7.1",
-      "imdb_votes": "1266"
+      "imdb_votes": "7544"
     },
     {
       "title": "Lapin sota",
@@ -1213,7 +1166,43 @@
       "runtime": "155 min",
       "imdb_id": "tt11947656",
       "imdb_rating": "7.1",
-      "imdb_votes": "972"
+      "imdb_votes": "976"
+    },
+    {
+      "title": "Arne lähtee avaruuteen",
+      "search_title": "Arne lähtee avaruuteen",
+      "url": "https://www.kinot.fi/elokuva/arne-lahtee-avaruuteen/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/97556cbd-c933-4b93-8405-dafd6950b0f1.jpeg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://www.kinotapiola.fi/",
+          "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        },
+        {
+          "nimi": "Gilda",
+          "url": "",
+          "html": "Gilda"
+        },
+        {
+          "nimi": "Kino Myyri",
+          "url": "",
+          "html": "Kino Myyri"
+        }
+      ],
+      "year": "2026",
+      "plot": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi.",
+      "genre": "Science fiction, Komedia, Draama",
+      "runtime": "100 min",
+      "imdb_id": "tt36958806",
+      "imdb_rating": "7.1",
+      "imdb_votes": "258"
     },
     {
       "title": "Kana",
@@ -1260,7 +1249,7 @@
       "runtime": "81 min",
       "imdb_id": "tt36841161",
       "imdb_rating": "7.0",
-      "imdb_votes": "4810"
+      "imdb_votes": "4915"
     },
     {
       "title": "Kerro kaikille",
@@ -1284,42 +1273,6 @@
       "imdb_votes": "298"
     },
     {
-      "title": "Arne lähtee avaruuteen",
-      "search_title": "Arne lähtee avaruuteen",
-      "url": "https://www.kinot.fi/elokuva/arne-lahtee-avaruuteen/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/97556cbd-c933-4b93-8405-dafd6950b0f1.jpeg",
-      "esityspaikat": [
-        {
-          "nimi": "Gilda",
-          "url": "",
-          "html": "Gilda"
-        },
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
-        },
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
-        },
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://www.kinotapiola.fi/",
-          "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "Veljekset Arne ja Stefan elelevät pohjoisruotsalaisessa Brobyn kylässä halkojen hakkuun ja metsästysporukan nokittelun merkeissä. Kun eriskummallinen avaruusolento tekee puuliiterin taakse pakkolaskun, arki kääntyy päälaelleen – Stefan ei halua kattonsa alle yhtäkään siivellä elävää avaruusukkoa, kun taas Arne toivottaa metrinmittaisen otuksen tervetulleeksi ja nimeää tämän Rolandiksi.",
-      "genre": "Science fiction, Komedia, Draama",
-      "runtime": "100 min",
-      "imdb_id": "tt36958806",
-      "imdb_rating": "7.0",
-      "imdb_votes": "253"
-    },
-    {
       "title": "Me olemme Pariisin orkesteri",
       "search_title": "Me olemme Pariisin orkesteri",
       "url": "https://www.kinot.fi/elokuva/me-olemme-pariisin-orkesteri/",
@@ -1338,38 +1291,7 @@
       "runtime": "90 min",
       "imdb_id": "tt39183481",
       "imdb_rating": "7.0",
-      "imdb_votes": "107"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "search_title": "Avengers: Doomsday",
-      "url": "https://www.kinot.fi/elokuva/avengers-doomsday/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/10/69edb2bc-fa63-40f4-9115-4d1b94254351.jpeg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
-        },
-        {
-          "nimi": "Gilda",
-          "url": "",
-          "html": "Gilda"
-        },
-        {
-          "nimi": "Kino Töölö",
-          "url": "https://korjaamokino.fi/",
-          "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony...",
-      "genre": "Science fiction, Toiminta, Seikkailu",
-      "runtime": "152 min",
-      "imdb_id": "tt21357150",
-      "imdb_rating": "6.8",
-      "imdb_votes": "184651"
+      "imdb_votes": "108"
     },
     {
       "title": "Primetime",
@@ -1400,33 +1322,7 @@
       "runtime": "110 min",
       "imdb_id": "tt34206385",
       "imdb_rating": "6.8",
-      "imdb_votes": "61361"
-    },
-    {
-      "title": "Paper Tiger",
-      "search_title": "Paper Tiger",
-      "url": "https://www.kinot.fi/elokuva/paper-tiger/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/11/1edY2XE5Y6ibQP9hJzGLx9z14cXzTT-metaUGFwZXJUaWdlcl83MHgxMDBfUG9zdGVyX0ZJLmpwZw-.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Tapiola",
-          "url": "https://www.kinotapiola.fi/",
-          "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
-        {
-          "nimi": "RIVIERA Punavuori",
-          "url": "https://www.rivieracinemas.fi/",
-          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
-        }
-      ],
-      "year": "2026",
-      "plot": "Cannesin elokuvajuhlien kilpasarjassa ensi-iltansa saanut Paper Tiger on intensiivinen ja koskettava rikosdraama kahdesta veljeksestä, jotka tavoittelevat amerikkalaista unelmaa, mutta ajautuvat vaaralliseen juoneen. Kun veljekset yrittävät selviytyä venäläismafian vaarallisessa maailmassa, perhesiteet alkavat rakoilla kohtalokkain seurauksin. Tapahtumat uhkaavat heidän perhettään ja koettelevat veljesten välistä...",
-      "genre": "Rikos, Draama, Trilleri",
-      "runtime": "115 min",
-      "imdb_id": "tt34385689",
-      "imdb_rating": "6.8",
-      "imdb_votes": "10158"
+      "imdb_votes": "62215"
     },
     {
       "title": "Two Seasons, Two Strangers",
@@ -1447,7 +1343,38 @@
       "runtime": "89 min",
       "imdb_id": "tt37538491",
       "imdb_rating": "6.8",
-      "imdb_votes": "1052"
+      "imdb_votes": "1090"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "search_title": "Avengers: Doomsday",
+      "url": "https://www.kinot.fi/elokuva/avengers-doomsday/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/10/69edb2bc-fa63-40f4-9115-4d1b94254351.jpeg",
+      "esityspaikat": [
+        {
+          "nimi": "Gilda",
+          "url": "",
+          "html": "Gilda"
+        },
+        {
+          "nimi": "Kino Myyri",
+          "url": "",
+          "html": "Kino Myyri"
+        },
+        {
+          "nimi": "Kino Töölö",
+          "url": "https://korjaamokino.fi/",
+          "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "Elokuvassa Avengers: Doomsday kolmen eri universumin rakastetut sankarit ajautuvat kohtalokkaalle törmäyskurssille ja kohtaavat koko olemassaoloaan uhkaavan vaaran, jollaista he eivät ole koskaan ennen kohdanneet. Avengers: Doomsday saa ensi-iltansa vain elokuvateattereissa 16. joulukuuta 2026. Elokuvan näyttelijäkaartiin kuuluvat Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony...",
+      "genre": "Science fiction, Toiminta, Seikkailu",
+      "runtime": "152 min",
+      "imdb_id": "tt21357150",
+      "imdb_rating": "6.7",
+      "imdb_votes": "225691"
     },
     {
       "title": "Asterix: Nubian valtakunta",
@@ -1473,7 +1400,7 @@
       "runtime": "104 min",
       "imdb_id": "tt0250223",
       "imdb_rating": "6.7",
-      "imdb_votes": "64575"
+      "imdb_votes": "64595"
     },
     {
       "title": "Benedetta",
@@ -1494,7 +1421,33 @@
       "runtime": "131 min",
       "imdb_id": "tt6823148",
       "imdb_rating": "6.7",
-      "imdb_votes": "31035"
+      "imdb_votes": "31046"
+    },
+    {
+      "title": "Paper Tiger",
+      "search_title": "Paper Tiger",
+      "url": "https://www.kinot.fi/elokuva/paper-tiger/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/11/1edY2XE5Y6ibQP9hJzGLx9z14cXzTT-metaUGFwZXJUaWdlcl83MHgxMDBfUG9zdGVyX0ZJLmpwZw-.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Tapiola",
+          "url": "https://www.kinotapiola.fi/",
+          "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        },
+        {
+          "nimi": "RIVIERA Punavuori",
+          "url": "https://www.rivieracinemas.fi/",
+          "html": "<a href=\"https://www.rivieracinemas.fi/\" target=\"_blank\">RIVIERA Punavuori</a>"
+        }
+      ],
+      "year": "2026",
+      "plot": "Cannesin elokuvajuhlien kilpasarjassa ensi-iltansa saanut Paper Tiger on intensiivinen ja koskettava rikosdraama kahdesta veljeksestä, jotka tavoittelevat amerikkalaista unelmaa, mutta ajautuvat vaaralliseen juoneen. Kun veljekset yrittävät selviytyä venäläismafian vaarallisessa maailmassa, perhesiteet alkavat rakoilla kohtalokkain seurauksin. Tapahtumat uhkaavat heidän perhettään ja koettelevat veljesten välistä...",
+      "genre": "Rikos, Draama, Trilleri",
+      "runtime": "115 min",
+      "imdb_id": "tt34385689",
+      "imdb_rating": "6.7",
+      "imdb_votes": "11256"
     },
     {
       "title": "ChaO",
@@ -1515,7 +1468,7 @@
       "runtime": "90 min",
       "imdb_id": "tt36592916",
       "imdb_rating": "6.7",
-      "imdb_votes": "515"
+      "imdb_votes": "516"
     },
     {
       "title": "Pikkuli ja Tähtipeura",
@@ -1567,7 +1520,7 @@
       "runtime": "110 min",
       "imdb_id": "tt0082869",
       "imdb_rating": "6.6",
-      "imdb_votes": "36404"
+      "imdb_votes": "36405"
     },
     {
       "title": "The Royal Ballet: Joutsenlampi",
@@ -1588,7 +1541,7 @@
       "runtime": "83 min",
       "imdb_id": "tt0383206",
       "imdb_rating": "6.6",
-      "imdb_votes": "9982"
+      "imdb_votes": "9989"
     },
     {
       "title": "Billie maailmojen välissä",
@@ -1609,7 +1562,7 @@
       "runtime": "103 min",
       "imdb_id": "tt38077943",
       "imdb_rating": "6.6",
-      "imdb_votes": "6671"
+      "imdb_votes": "6932"
     },
     {
       "title": "Anipunk 4 FAST FORWARD: Mobile Suit Gundam 2",
@@ -1630,7 +1583,7 @@
       "runtime": "115 min",
       "imdb_id": "tt32915652",
       "imdb_rating": "6.6",
-      "imdb_votes": "990"
+      "imdb_votes": "992"
     },
     {
       "title": "Dry Leaf",
@@ -1651,33 +1604,7 @@
       "runtime": "187 min",
       "imdb_id": "tt37537636",
       "imdb_rating": "6.6",
-      "imdb_votes": "441"
-    },
-    {
-      "title": "Jumanji: Open World",
-      "search_title": "Jumanji: Open World",
-      "url": "https://www.kinot.fi/elokuva/jumanji-open-world/",
-      "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/jumanji-open-world_poster.jpg",
-      "esityspaikat": [
-        {
-          "nimi": "Kino Töölö",
-          "url": "https://korjaamokino.fi/",
-          "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
-        },
-        {
-          "nimi": "Kino Myyri",
-          "url": "",
-          "html": "Kino Myyri"
-        }
-      ],
-      "year": "2020",
-      "plot": "",
-      "genre": "Dokumentti",
-      "runtime": "10 min",
-      "imdb_id": "tt12228364",
-      "imdb_rating": "6.6",
-      "imdb_votes": "36"
+      "imdb_votes": "442"
     },
     {
       "title": "Hope",
@@ -1698,7 +1625,7 @@
       "runtime": "157 min",
       "imdb_id": "tt27369017",
       "imdb_rating": "6.5",
-      "imdb_votes": "43044"
+      "imdb_votes": "43695"
     },
     {
       "title": "The Diary of a Chambermaid",
@@ -1719,7 +1646,7 @@
       "runtime": "91 min",
       "imdb_id": "tt0038477",
       "imdb_rating": "6.5",
-      "imdb_votes": "1680"
+      "imdb_votes": "1681"
     },
     {
       "title": "Lumikuningatar",
@@ -1740,7 +1667,7 @@
       "runtime": "93 min",
       "imdb_id": "tt0091449",
       "imdb_rating": "6.5",
-      "imdb_votes": "584"
+      "imdb_votes": "585"
     },
     {
       "title": "BARNSÖNDAGAR: Asterix: Kungariket Nubien",
@@ -1761,7 +1688,7 @@
       "runtime": "86 min",
       "imdb_id": "tt32243339",
       "imdb_rating": "6.5",
-      "imdb_votes": "474"
+      "imdb_votes": "547"
     },
     {
       "title": "Katti hatussa",
@@ -1787,29 +1714,19 @@
       "runtime": "108 min",
       "imdb_id": "tt2321555",
       "imdb_rating": "6.4",
-      "imdb_votes": "3462"
+      "imdb_votes": "3707"
     },
     {
-      "title": "Perhekino: Angry Birds 3",
-      "search_title": "Perhekino: Angry Birds 3",
-      "url": "https://www.kinot.fi/elokuva/perhekino-angry-birds-3/",
+      "title": "Angry Birds -elokuva 3 (dub)",
+      "search_title": "Angry Birds -elokuva 3 (dub)",
+      "url": "https://www.kinot.fi/elokuva/angry-birds-elokuva-3-dub/",
       "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/1600.jpg",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/AB3_INTL_1984x2835_Online_Teaser1Sht_Birds_FI.jpg",
       "esityspaikat": [
-        {
-          "nimi": "Kino Kulttuurimylly",
-          "url": "",
-          "html": "Kino Kulttuurimylly"
-        },
         {
           "nimi": "Kino Tapiola",
           "url": "https://www.kinotapiola.fi/",
           "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
-        },
-        {
-          "nimi": "Kino Engel",
-          "url": "https://kinoengel.fi/",
-          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         }
       ],
       "year": "2016",
@@ -1818,7 +1735,7 @@
       "runtime": "97 min",
       "imdb_id": "tt1985949",
       "imdb_rating": "6.3",
-      "imdb_votes": "122877"
+      "imdb_votes": "122996"
     },
     {
       "title": "Scifi-Hyams: TV-terrori",
@@ -1839,7 +1756,7 @@
       "runtime": "87 min",
       "imdb_id": "tt0105466",
       "imdb_rating": "6.3",
-      "imdb_votes": "14452"
+      "imdb_votes": "14455"
     },
     {
       "title": "Uusin painajainen perheessä",
@@ -1860,7 +1777,7 @@
       "runtime": "105 min",
       "imdb_id": "tt34966140",
       "imdb_rating": "6.3",
-      "imdb_votes": "11499"
+      "imdb_votes": "11763"
     },
     {
       "title": "Berliinin sankari",
@@ -1886,7 +1803,7 @@
       "runtime": "112 min",
       "imdb_id": "tt35010081",
       "imdb_rating": "6.3",
-      "imdb_votes": "729"
+      "imdb_votes": "731"
     },
     {
       "title": "Lahjakas murhaaja",
@@ -1937,7 +1854,33 @@
       "runtime": "106 min",
       "imdb_id": "tt14129116",
       "imdb_rating": "6.2",
-      "imdb_votes": "4279"
+      "imdb_votes": "4390"
+    },
+    {
+      "title": "Jumanji: Open World",
+      "search_title": "Jumanji: Open World",
+      "url": "https://www.kinot.fi/elokuva/jumanji-open-world/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/jumanji-open-world_poster.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "Kino Töölö",
+          "url": "https://korjaamokino.fi/",
+          "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
+        },
+        {
+          "nimi": "Kino Myyri",
+          "url": "",
+          "html": "Kino Myyri"
+        }
+      ],
+      "year": "2026",
+      "plot": "",
+      "genre": "Seikkailu, Komedia, Fantasia, Toiminta",
+      "runtime": "121 min",
+      "imdb_id": "tt26735127",
+      "imdb_rating": "6.2",
+      "imdb_votes": "348"
     },
     {
       "title": "Rakastettu",
@@ -1958,7 +1901,7 @@
       "runtime": "172 min",
       "imdb_id": "tt0120603",
       "imdb_rating": "6.1",
-      "imdb_votes": "8908"
+      "imdb_votes": "8910"
     },
     {
       "title": "Anipunk 3 REWIND: Mobile Suit Gundam 1",
@@ -1979,7 +1922,7 @@
       "runtime": "81 min",
       "imdb_id": "tt2328145",
       "imdb_rating": "6.1",
-      "imdb_votes": "197"
+      "imdb_votes": "198"
     },
     {
       "title": "Scifi-Hyams: Timecop",
@@ -2000,7 +1943,7 @@
       "runtime": "99 min",
       "imdb_id": "tt0111438",
       "imdb_rating": "6.0",
-      "imdb_votes": "71350"
+      "imdb_votes": "71363"
     },
     {
       "title": "Verenimijät 2: Countess Dracula",
@@ -2021,7 +1964,7 @@
       "runtime": "93 min",
       "imdb_id": "tt0065580",
       "imdb_rating": "5.9",
-      "imdb_votes": "5704"
+      "imdb_votes": "5705"
     },
     {
       "title": "Scifi-Hyams: End of Days",
@@ -2042,7 +1985,7 @@
       "runtime": "122 min",
       "imdb_id": "tt0146675",
       "imdb_rating": "5.8",
-      "imdb_votes": "124565"
+      "imdb_votes": "124592"
     },
     {
       "title": "Matka Piemonteen",
@@ -2073,49 +2016,54 @@
       "runtime": null,
       "imdb_id": "tt38890302",
       "imdb_rating": "5.8",
-      "imdb_votes": "129"
+      "imdb_votes": "135"
     },
     {
-      "title": "The Royal Ballet: Pähkinänsärkijä",
-      "search_title": "The Royal Ballet: Pähkinänsärkijä",
-      "url": "https://www.kinot.fi/elokuva/the-royal-ballet-pahkinansarkija/",
+      "title": "Kuukauden eastern: Bandit Queen",
+      "search_title": "Kuukauden eastern: Bandit Queen",
+      "url": "https://www.kinot.fi/elokuva/kuukauden-eastern-bandit-queen/",
       "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2018/12/cDWxTZzA.jpeg",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/Bandit-Queen.jpg",
       "esityspaikat": [
         {
-          "nimi": "Gilda",
+          "nimi": "WHS Union",
           "url": "",
-          "html": "Gilda"
+          "html": "WHS Union"
         }
       ],
-      "year": "2018",
-      "plot": "Kun Clara  huomaa joutuneensa outoon ja salaperäiseen rinnakkaismaailmaan, jossa sijaitsee Lumihiutaleiden maa, Kukkasten maa ja Makeisten maa, hänen tulee todistaa urheutensa ja uhmata Neljättä valtakuntaa ja sen valtiasta palauttaakseen tasapainon tuohon epävakaaseen maailmaan.",
-      "genre": "Perhe, Fantasia, Seikkailu",
-      "runtime": "99 min",
-      "imdb_id": "tt5523010",
-      "imdb_rating": "5.6",
-      "imdb_votes": "41439"
+      "year": "1950",
+      "plot": "Uuden vuoden kunniaksi Kuukauden eastern etenee yhä kauemmaksi uusille metsästysmaille ja valloittaa kruununjalokivekseen Intian! Currywestern BANDIT QUEEN (1994 / 35mm) on aasialainen sensuuriklassikko ja antibollywoodilainen kannanotto, joka kuvittaa 1970-luvun lopussa ja 1980-luvun alussa jyllänneen “dacoit”- eli rosvojohtaja Phoolan Devin tarinan. – – – KUUKAUDEN EASTERN: BANDIT QUEEN (Intia 1994) WHS...",
+      "genre": "Lännenelokuva, Seikkailu",
+      "runtime": "70 min",
+      "imdb_id": "tt0042224",
+      "imdb_rating": "5.7",
+      "imdb_votes": "155"
     },
     {
-      "title": "Punaista lunta",
-      "search_title": "Punaista lunta",
-      "url": "https://www.kinot.fi/elokuva/punaista-lunta/",
+      "title": "Perhekino: Angry Birds 3",
+      "search_title": "Perhekino: Angry Birds 3",
+      "url": "https://www.kinot.fi/elokuva/perhekino-angry-birds-3/",
       "source": "Kinot.fi",
-      "poster_url": "https://www.kinot.fi/app/uploads/2026/11/67535465-7b9f-4cd9-b5b3-9cf4a7d4cf14.jpeg",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/1600.jpg",
       "esityspaikat": [
         {
-          "nimi": "Kino Töölö",
-          "url": "https://korjaamokino.fi/",
-          "html": "<a href=\"https://korjaamokino.fi/\" target=\"_blank\">Kino Töölö</a>"
+          "nimi": "Kino Kulttuurimylly",
+          "url": "",
+          "html": "Kino Kulttuurimylly"
+        },
+        {
+          "nimi": "Kino Engel",
+          "url": "https://kinoengel.fi/",
+          "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
         }
       ],
       "year": "2026",
-      "plot": "Ikuista keski-iän kriisiä poteva Martti on yksinäinen vampyyri, joka on keksinyt keinon tyydyttää loputonta verenhimoaan. Joka joulu hän kutsuu itsensä joulupukiksi pukeutuneena viattomien perheiden kotiin, jättäen jälkeensä täydellisen tuhon iloisten joululaulujen soidessa taustalla. Kunnes koittaa joulu, jolloin Martti tulee kutsutuksi goottiromantiikasta unelmoivan Johannan ja tämän perheen luo isoäidin kartanoon. Johannan ja Martin elämäntavoitteet kohtaavat mitä oudoimmalla tavalla, mutta yhteisen päämäärän edessä on esteitä: isävitsejä laukova Tapparan mies, kyseenalaisesti pätevä kotihoitaja sekä kostonhimoinen majuri. Seuraa aattoyön armoton ajojahti, jonka jokainen saa vuorollaan tuntea nahoissaan.",
-      "genre": "Kauhu, Komedia",
-      "runtime": "92 min",
-      "imdb_id": "tt36119435",
+      "plot": "Tänä jouluna yksi vihainen lintu kohtaa suurimman haasteensa koskaan. Vanhemmuudesta selviäminen… samalla kun pelastaa koko maailman!",
+      "genre": "Seikkailu, Animaatio, Komedia, Perhe, Science fiction",
+      "runtime": "98 min",
+      "imdb_id": "tt32557122",
       "imdb_rating": "5.6",
-      "imdb_votes": "490"
+      "imdb_votes": "231"
     },
     {
       "title": "Pieni elokuvakerho: Die Hard 2 – Die Harder",
@@ -2181,6 +2129,27 @@
       "imdb_votes": "1116"
     },
     {
+      "title": "¡Lucha!: Doctor of Doom 2",
+      "search_title": "¡Lucha!: Doctor of Doom 2",
+      "url": "https://www.kinot.fi/elokuva/lucha-doctor-of-doom-2/",
+      "source": "Kinot.fi",
+      "poster_url": "https://www.kinot.fi/app/uploads/2026/12/luchadoras-medico.jpg",
+      "esityspaikat": [
+        {
+          "nimi": "WHS Union",
+          "url": "",
+          "html": "WHS Union"
+        }
+      ],
+      "year": "2026",
+      "plot": "Uuden meksikolaiselokuvien sarjan avauselokuvassa kehään ja valkokankaalle nousevat naispainijat. Taistelijattaret vastaan tappajalääkäri on tiukka ottelu. Tohtorin tavoitteena on luoda ylivoimainen olento aivokirurgian avulla. Ihmisapinoilla ja ihmisillä kokeita tekevä tohtori etsii vahvinta mahdollista uhria. Katse kääntyy tietenkin painikehään. Fantasiaelokuvien kuningatarena tunnettu Lorena Velázquez esittää...",
+      "genre": "Draama",
+      "runtime": "92 min",
+      "imdb_id": "tt31948486",
+      "imdb_rating": "5.2",
+      "imdb_votes": "122"
+    },
+    {
       "title": "Verenimijät 2: Hannah, Queen of the Vampires",
       "search_title": "Verenimijät 2: Hannah, Queen of the Vampires",
       "url": "https://www.kinot.fi/elokuva/verenimijat-2-hannah-queen-of-the-vampires/",
@@ -2199,7 +2168,7 @@
       "runtime": "85 min",
       "imdb_id": "tt0069933",
       "imdb_rating": "4.7",
-      "imdb_votes": "1243"
+      "imdb_votes": "1244"
     },
     {
       "title": "Verenimijät 2: Dracula’s Fiancee",
@@ -2241,7 +2210,7 @@
       "runtime": "92 min",
       "imdb_id": "tt35669717",
       "imdb_rating": "4.6",
-      "imdb_votes": "938"
+      "imdb_votes": "939"
     },
     {
       "title": "The Human Centipede (First Sequence)",
@@ -2262,7 +2231,7 @@
       "runtime": "92 min",
       "imdb_id": "tt1467304",
       "imdb_rating": "4.4",
-      "imdb_votes": "99799"
+      "imdb_votes": "99833"
     },
     {
       "title": "Minotaur",
@@ -2272,24 +2241,19 @@
       "poster_url": "https://www.kinot.fi/app/uploads/2026/11/minotaur_poster.jpg",
       "esityspaikat": [
         {
-          "nimi": "Cinema Orion",
-          "url": "https://cinemaorion.fi/",
-          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
-        },
-        {
           "nimi": "Gilda",
           "url": "",
           "html": "Gilda"
         },
         {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        },
-        {
           "nimi": "Kino Engel",
           "url": "https://kinoengel.fi/",
           "html": "<a href=\"https://kinoengel.fi/\" target=\"_blank\">Kino Engel</a>"
+        },
+        {
+          "nimi": "Cinema Orion",
+          "url": "https://cinemaorion.fi/",
+          "html": "<a href=\"https://cinemaorion.fi/\" target=\"_blank\">Cinema Orion</a>"
         },
         {
           "nimi": "Kino Myyri",
@@ -2300,6 +2264,11 @@
           "nimi": "Kino Tapiola",
           "url": "https://www.kinotapiola.fi/",
           "html": "<a href=\"https://www.kinotapiola.fi/\" target=\"_blank\">Kino Tapiola</a>"
+        },
+        {
+          "nimi": "Kino Konepaja",
+          "url": "https://kinokonepaja.fi/",
+          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
         },
         {
           "nimi": "Kino Töölö",
@@ -2313,7 +2282,7 @@
       "runtime": "93 min",
       "imdb_id": "tt0415160",
       "imdb_rating": "3.7",
-      "imdb_votes": "5667"
+      "imdb_votes": "5668"
     },
     {
       "title": "Athimanoharam",
@@ -2330,7 +2299,7 @@
       ],
       "year": "2026",
       "plot": "A police Sub-Inspector faces mounting pressures at work while struggling with personal difficulties, forcing him to balance the demands of his duty with challenges in his private life.",
-      "genre": "Rikos, Draama, Trilleri, Toiminta",
+      "genre": "Draama, Trilleri, Komedia, Rikos, Toiminta",
       "runtime": "180 min",
       "imdb_id": "tt37539458",
       "imdb_rating": "N/A",
@@ -2392,11 +2361,6 @@
       "source": "Kinot.fi",
       "poster_url": "https://www.kinot.fi/app/uploads/2026/11/julenissens-verksted_poster.jpg",
       "esityspaikat": [
-        {
-          "nimi": "Kino Konepaja",
-          "url": "https://kinokonepaja.fi/",
-          "html": "<a href=\"https://kinokonepaja.fi/\" target=\"_blank\">Kino Konepaja</a>"
-        },
         {
           "nimi": "Kino Myyri",
           "url": "",
